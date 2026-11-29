@@ -1,0 +1,36 @@
+name: Mantenimiento automático
+
+on:
+  schedule:
+    - cron: "15 */6 * * *"      # cada 6 horas
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: equity-data
+  cancel-in-progress: false
+
+jobs:
+  mantener:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 20
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Revisar y arreglar
+        env:
+          GH_TOKEN: ${{ github.token }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python scripts/mantenimiento.py
+      - name: Guardar cambios
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: python scripts/subir.py "Mantenimiento automático" data/mantenimiento.json scripts/auditoria.py index.html en/index.html
