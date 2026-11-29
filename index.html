@@ -1337,7 +1337,7 @@ function accPanel(){
   <div class="sm" style="margin:8px 0"><b>Mi plan:</b> ${esPremium()?"Premium":"Gratis"} · <a href="#" onclick="accOpen=false;accPanel();planesModal();return false">Ver planes</a></div>
   <div class="sm" style="margin:8px 0"><b>Canal de Telegram:</b> ${TELEGRAM_URL?`<a href="#" onclick="tgJoin();return false">Unirme al canal</a>`:"muy pronto"}</div>
   ${EMAIL_FORM?`<details><summary>Resumen diario por correo</summary><div id="accEm" style="margin-top:6px">${fEmailForm("accEm",FBU.email)}</div></details>`:""}
-  <div class="row" style="margin:10px 0 0"><button class="btn" onclick="accSalir()">Cerrar sesión</button></div>
+  <div class="row" style="margin:10px 0 0"><button class="btn on" onclick="accOpen=false;accPanel();espacioModal()">Mi espacio</button> <button class="btn" onclick="accSalir()">Cerrar sesión</button></div>
   <p class="sm" style="margin-top:8px">Para borrar tu cuenta y tus datos, escribe al contacto de la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a>.</p>`;
 }
 function accSalir(){accOpen=false;FBA.signOut()}
@@ -1400,6 +1400,76 @@ function accOlvido(){
   if(!e){accMsg("Escribe tu correo arriba y vuelve a pulsar.");return}
   FBA.sendPasswordResetEmail(e).then(()=>accMsg("Te hemos enviado un correo para cambiar la contraseña.",true)).catch(x=>accMsg(accErr(x)));
 }
+/* ---------- MI ESPACIO + ASISTENTE ---------- */
+let ESPTAB="resumen";
+function espCuentas(){
+  const cu={COMPRAR:0,REVISAR:0,ESPERAR:0,CARO:0},tp={};let tot=0;
+  tickers().forEach(t=>{const c=calc(t);if(!c)return;tot++;cu[c.verdict]=(cu[c.verdict]||0)+1;const ty=(D.v.items?.[t]?.type)||"ACCIONES";tp[ty]=(tp[ty]||0)+1});
+  return{cu,tp,tot,lista:tickers().length};
+}
+function espTab(k){ESPTAB=k;espacioModal(true)}
+function espacioModal(keep){
+  if(!FBU){accModal("entrar");return}
+  let m=document.getElementById("espModal");if(m&&!keep){m.remove();m=null}
+  if(!m){m=document.createElement("div");m.id="espModal";m.style.cssText="position:fixed;inset:0;background:var(--bg,#0b0f14);z-index:9998;overflow:auto;padding:16px";document.body.appendChild(m)}
+  const S=espCuentas(),prem=esPremium();
+  const tabs=[["resumen","Mi espacio"],["favs","Mis favoritos"],["avisos","Mis avisos"],["ajustes","Ajustes"]];
+  let body="";
+  if(ESPTAB==="resumen"){
+    const sin=S.lista-S.tot;
+    body=`<h3>Estado del motor</h3>
+    <div class="grid"><div class="m"><small>Activos con análisis</small><strong>${S.tot}</strong></div><div class="m"><small>Oportunidades de compra</small><strong class="up">${S.cu.COMPRAR}</strong></div><div class="m"><small>Mejor esperar</small><strong>${S.cu.ESPERAR}</strong></div><div class="m"><small>Caros ahora</small><strong class="dn">${S.cu.CARO}</strong></div></div>
+    <div class="box"><p class="sm"><b>Última actualización del motor:</b> ${esc(D.v.updated||"sin datos")}</p>
+    <p class="sm"><b>Activos en la lista sin análisis:</b> ${sin}</p>
+    <p class="sm"><b>Por tipo:</b> ${Object.entries(S.tp).map(([k,v])=>esc(k)+" "+v).join(" · ")||"—"}</p>
+    <p class="sm">El motor se actualiza solo cada día. Los precios son del último cierre de mercado.</p></div>
+    <div class="box"><h3 style="margin-top:0">Tu cuenta</h3>
+    <p class="sm"><b>Correo:</b> ${esc(FBU.email||"")}</p>
+    <p class="sm"><b>Plan:</b> ${prem?"Premium":"Gratis"} · <a href="#" onclick="planesModal();return false">Ver planes</a></p>
+    <p class="sm"><b>Favoritas guardadas:</b> ${fFavs().length}</p></div>`;
+  }else if(ESPTAB==="favs"){
+    const F=fFavs().filter(t=>D.v.items?.[t]);
+    body=`<h3>Mis favoritos (${F.length})</h3>`+(F.length?`<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">${F.map(t=>{const c=calc(t),v=D.v.items[t];return `<div class="m" style="text-align:left;cursor:pointer" onclick="document.getElementById('espModal').remove();fichaIr('${esc(t)}')"><b>${esc(t)}</b> <span class="sm">${esc((v.name||"").slice(0,26))}</span><div class="${c&&c.verdict==="COMPRAR"?"up":""}">${c?esc(VT[c.verdict]||c.verdict):"Sin análisis"}</div></div>`}).join("")}</div>`:`<div class="box"><p class="sm">Aún no tienes favoritos. Abre la ficha de una empresa y pulsa la estrella para guardarla aquí.</p></div>`);
+  }else if(ESPTAB==="avisos"){
+    body=`<h3>Mis avisos</h3><div class="box"><p class="sm"><b>Telegram:</b> ${prem?(TELEGRAM_URL?`<a href="${esc(TELEGRAM_URL)}" target="_blank" rel="noopener">Unirme al canal de avisos</a>`:"muy pronto"):"es parte del plan Premium"}</p>
+    <p class="sm"><b>Resumen diario por correo:</b> ${prem?"":"es parte del plan Premium"}</p>
+    ${prem&&EMAIL_FORM?`<div id="espEm">${fEmailForm("espEm",FBU.email)}</div>`:`<div class="row"><button class="btn on" onclick="planesModal()">Ver planes</button></div>`}</div>`;
+  }else{
+    body=`<h3>Ajustes</h3><div class="box"><p class="sm"><b>Correo:</b> ${esc(FBU.email||"")}</p>
+    <div class="row"><button class="btn" onclick="document.getElementById('espModal').remove();accSalir()">Cerrar sesión</button></div>
+    <p class="sm" style="margin-top:8px">Para borrar tu cuenta y tus datos, escribe al contacto de la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a>.</p></div>`;
+  }
+  m.innerHTML=`<div style="max-width:1100px;margin:0 auto"><div class="flex" style="margin-bottom:10px"><h2 style="margin:0">Mi espacio</h2><button class="btn" onclick="document.getElementById('espModal').remove()">Cerrar</button></div>
+  <div class="row" style="flex-wrap:wrap;gap:8px;margin-bottom:12px">${tabs.map(t=>`<button class="btn ${ESPTAB===t[0]?"on":""}" onclick="espTab('${t[0]}')">${t[1]}</button>`).join("")}</div>${body}</div>`;
+}
+/* Asistente virtual */
+function asiResp(q){
+  const s=q.toLowerCase().trim();
+  const tk=(q.toUpperCase().match(/\b[A-Z]{1,5}(?:\.[A-Z])?\b/g)||[]).find(x=>D.v.items?.[x]);
+  if(tk){const c=calc(tk),v=D.v.items[tk];return c?`${tk} (${v.name||""}): ${VT[c.verdict]||c.verdict}. Precio último cierre: ${num(c.p)} $.`+(c.iv?` Valor estimado: ${num(c.iv)} $.`:"")+` <a href="#" onclick="fichaIr('${tk}');return false">Abrir la ficha</a>`:`${tk} está en la lista pero aún no tiene análisis.`}
+  if(/precio|premium|plan|pagar|cuesta|suscri/.test(s))return `Hay dos planes: Gratis (0 €) con todas las valoraciones, y Premium (5 € al mes) con resumen diario por correo y avisos por Telegram. <a href="#" onclick="planesModal();return false">Ver planes</a>`;
+  if(/telegram|aviso/.test(s))return "Los avisos por Telegram y el correo diario son parte del plan Premium.";
+  if(/correo|email|mail/.test(s))return "El resumen diario por correo es parte del plan Premium.";
+  if(/favorit/.test(s))return "Crea una cuenta gratis y pulsa la estrella en la ficha de una empresa. Tus favoritos están en Mi espacio.";
+  if(/como funciona|metodo|valor|valora|calcul/.test(s))return `Valoramos cada empresa con varios métodos y datos oficiales. <a href="como-funciona.html">Cómo funciona</a>`;
+  if(/riesgo|consejo|asesor|recomend/.test(s))return `Esto no es asesoramiento financiero. <a href="riesgo.html">Aviso de riesgo</a>`;
+  if(/cuenta|entrar|registr/.test(s))return `Crear una cuenta es gratis. <a href="#" onclick="accModal('crear');return false">Crear cuenta</a>`;
+  return "Escribe el símbolo de una empresa (por ejemplo AAPL) o pregúntame por los planes, Telegram, favoritos o cómo funciona.";
+}
+function asiToggle(){
+  let b=document.getElementById("asiBox");
+  if(b){b.remove();return}
+  b=document.createElement("div");b.id="asiBox";b.style.cssText="position:fixed;right:16px;bottom:70px;width:min(340px,92vw);max-height:60vh;display:flex;flex-direction:column;background:var(--bg2,#111);border:1px solid var(--gold,#d4a72c);border-radius:12px;z-index:9997;overflow:hidden";
+  b.innerHTML=`<div style="padding:10px;border-bottom:1px solid var(--gold,#d4a72c)"><b>Asistente de Equity Intrinsic</b></div><div id="asiMsgs" class="sm" style="padding:10px;overflow:auto;flex:1"><p>Hola. Escribe el símbolo de una empresa o pregúntame por los planes.</p></div><div style="display:flex;gap:6px;padding:8px"><input id="asiIn" class="in" style="flex:1;padding:8px" placeholder="Escribe aquí" onkeydown="if(event.key==='Enter')asiEnviar()"><button class="btn on" onclick="asiEnviar()">Enviar</button></div>`;
+  document.body.appendChild(b);document.getElementById("asiIn").focus();
+}
+function asiEnviar(){
+  const i=document.getElementById("asiIn"),q=i.value.trim();if(!q)return;i.value="";
+  const m=document.getElementById("asiMsgs");
+  m.insertAdjacentHTML("beforeend",`<p style="text-align:right"><b>${esc(q)}</b></p><p>${asiResp(q)}</p>`);m.scrollTop=m.scrollHeight;
+}
+(function(){const b=document.createElement("button");b.className="btn on";b.type="button";b.textContent="💬 Asistente";b.style.cssText="position:fixed;right:16px;bottom:16px;z-index:9997";b.onclick=asiToggle;document.body.appendChild(b)})();
+
 fbCargar();
 
 /* aviso tras confirmar la suscripción por correo (Brevo redirige aquí con ?suscrito=1) */
