@@ -916,7 +916,7 @@ async function ficha(){
 }
 /* --- favoritas (se guardan en este navegador; con cuenta se sincronizarán) --- */
 function fFavs(){try{const a=JSON.parse(fStore("ei_fav")||"[]");return Array.isArray(a)?a.filter(x=>typeof x==="string").slice(0,100):[]}catch(e){return[]}}
-function fFavToggle(t){const a=fFavs(),i=a.indexOf(t);if(i>=0)a.splice(i,1);else a.unshift(t);fStore("ei_fav",JSON.stringify(a));if(typeof fAccSync==="function")fAccSync(a);ficha()}
+function fFavToggle(t){const a=fFavs(),i=a.indexOf(t);if(i>=0)a.splice(i,1);else{if(!esPremium()&&a.length>=5){planesModal();return}a.unshift(t)}fStore("ei_fav",JSON.stringify(a));if(typeof fAccSync==="function")fAccSync(a);ficha()}
 function fFavBox(){
   const L=fFavs().filter(t=>D.v.items?.[t]&&D.m[t]);
   if(!L.length)return `<div class="box"><h3>Tus favoritas</h3><p class="sm">Aún no has guardado ninguna. Abre la ficha de una empresa y pulsa «☆ Seguir» para tenerla aquí con su precio y su veredicto al día.</p></div>`;
@@ -1298,9 +1298,9 @@ function planesModal(){
   <h3 style="margin-top:0">Planes de Equity Intrinsic</h3>
   <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px">
     <div class="box" style="margin:0"><h3 style="margin-top:0">Gratis</h3><p><b style="font-size:22px">0 €</b></p>
-      <ul class="sm" style="padding-left:18px;margin:8px 0 12px"><li>La valoración de cada empresa con tres métodos</li><li>Estados financieros de 10 años y compras de directivos</li><li>Comparador de empresas y favoritas en todos tus dispositivos</li><li>Historial público de aciertos</li></ul>${btnGratis}</div>
+      <ul class="sm" style="padding-left:18px;margin:8px 0 12px"><li>Veredicto y valor estimado de cada empresa</li><li>Mercados, noticias y grandes fondos</li><li>Hasta 5 favoritas en todos tus dispositivos</li><li>Guías para aprender y historial público de aciertos</li></ul>${btnGratis}</div>
     <div class="box" style="margin:0;border-color:var(--gold)"><h3 style="margin-top:0">Premium</h3><p><b style="font-size:22px">5 €</b> <span class="sm">al mes</span></p>
-      <ul class="sm" style="padding-left:18px;margin:8px 0 12px"><li>Todo lo del plan Gratis</li><li>Resumen diario por correo, en tu idioma</li><li>Canal de Telegram con avisos de nuevas oportunidades</li></ul>${btnPrem}</div>
+      <ul class="sm" style="padding-left:18px;margin:8px 0 12px"><li>Todo lo del plan Gratis</li><li>Estados financieros de 10 años de cada empresa</li><li>Compras y ventas de directivos</li><li>Comparador de empresas</li><li>Favoritas ilimitadas</li><li>Resumen diario por correo, en tu idioma</li><li>Canal de Telegram con avisos de nuevas oportunidades</li></ul>${btnPrem}</div>
   </div>
   <p class="sm" style="margin-top:12px">Premium abre muy pronto. Apúntate a la lista de espera: ahora no se cobra nada y te avisamos antes de abrir.</p>
   <p id="planMsg" class="sm"></p>
@@ -1313,11 +1313,12 @@ function accRefresh(){
 }
 function accLocked(tit){
   /* devuelve "" si el apartado está abierto; si no, el aviso para crear la cuenta gratis */
-  if(!FB_CFG||!FB_CFG.apiKey||FBU)return"";
-  if(FBU===undefined)return `<div class="box"><p class="sm">Comprobando tu cuenta…</p></div>`;
-  return `<div class="box" style="border-color:var(--gold)"><h3>🔒 ${esc(tit)}: gratis con tu cuenta</h3>
-  <p class="sm">Crea una cuenta gratuita en unos segundos (con Google o con tu correo) y desbloqueas: los estados financieros completos de 10 años, las compras y ventas de directivos, el comparador de empresas y tus favoritas en cualquier dispositivo.</p>
-  <div class="row"><button class="btn on" onclick="accModal('crear')">Crear cuenta gratis o entrar</button></div></div>`;
+  if(!FB_CFG||!FB_CFG.apiKey)return"";
+  if(FBU&&typeof esPremium==="function"&&esPremium())return"";
+  if(FBU===undefined||(FBU&&PLAN===null))return `<div class="box"><p class="sm">Comprobando tu cuenta…</p></div>`;
+  return `<div class="box" style="border-color:var(--gold)"><h3>🔒 ${esc(tit)}: plan Premium</h3>
+  <p class="sm">El plan Premium incluye los estados financieros de 10 años, las compras y ventas de directivos, el comparador de empresas, favoritas ilimitadas, el resumen diario por correo y los avisos por Telegram.</p>
+  <div class="row"><button class="btn on" onclick="planesModal()">Ver planes</button>${FBU?"":'<button class="btn" onclick="accModal(\'crear\')">Crear cuenta gratis o entrar</button>'}</div></div>`;
 }
 let accOpen=false;
 function accBtn(){
@@ -1372,7 +1373,7 @@ function accModal(modo){
   const nuevo=accModo==="crear";
   m.innerHTML=`<div class="box" style="max-width:400px;width:100%;margin:0;max-height:92vh;overflow:auto">
     <div class="acct"><button class="btn ${nuevo?"":"on"}" onclick="accModal('entrar')">Entrar</button><button class="btn ${nuevo?"on":""}" onclick="accModal('crear')">Crear cuenta</button></div>
-    <p class="sm">${nuevo?"Gratis. Desbloquea los estados financieros, las compras de directivos y el comparador, y guarda tus favoritas en cualquier dispositivo.":"Entra para ver tus favoritas y todo lo gratuito de tu cuenta."}</p>
+    <p class="sm">${nuevo?"Gratis. Guarda hasta 5 favoritas en cualquier dispositivo y sigue el mercado con nuestras valoraciones.":"Entra para ver tus favoritas y todo lo gratuito de tu cuenta."}</p>
     <button class="btn on" style="width:100%;margin:6px 0" onclick="accGoogle()">Continuar con Google</button>
     <p class="sm" style="text-align:center;margin:8px 0">— o con tu correo —</p>
     <input class="in" id="accMail" type="email" placeholder="tu@correo.com" autocomplete="email" style="width:100%;margin:4px 0;padding:9px">
