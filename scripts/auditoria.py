@@ -75,7 +75,7 @@ def web_completa(today):
             if any(c in (dest or '') + (anc or '') for c in "${}'+"):
                 continue   # enlace construido por el código al ejecutarse
             if dest and not dest.startswith(("http", "mailto", "javascript", "data")):
-                check((root / dest).exists(), f"{pg}: enlace o archivo que no existe: {dest}")
+                check((root / dest.lstrip("/")).exists(), f"{pg}: enlace o archivo que no existe: {dest}")
             if anc and len(anc) > 1:
                 objetivo = dest or pg
                 if objetivo in ids:
