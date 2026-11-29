@@ -31,9 +31,9 @@ def revisar(n=1):
 for p in PAGINAS:
     revisar()
     st, body = get(SITIO + p + ("?m=" + str(HOY) if p.endswith("/") else ""))
-    if st != 200 or len(body) < 300:
+    if st != 200 or len(body) < (20 if p.endswith(".txt") else 300):
         st2, body2 = get(SITIO + p)   # un segundo intento: a veces es un corte pasajero
-        if st2 != 200 or len(body2) < 300:
+        if st2 != 200 or len(body2) < (20 if p.endswith(".txt") else 300):
             estado["pendiente"].append(f"La página {p} no responde bien (código {st2}).")
             continue
     estado["ok"].append(p)
