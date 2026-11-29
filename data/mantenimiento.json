@@ -1,0 +1,31 @@
+{
+ "fecha": "2026-11-29",
+ "hora": "02:47 UTC",
+ "revisadas": 33,
+ "arreglado": [
+  "La revisión de enlaces daba falsos fallos con las páginas en inglés: corregida."
+ ],
+ "pendiente": [
+  "La página /robots.txt no responde bien (código 200).",
+  "Sin análisis en la lista principal: ABBV, BA"
+ ],
+ "ok": [
+  "/",
+  "/en/",
+  "/aprender.html",
+  "/como-funciona.html",
+  "/riesgo.html",
+  "/aviso-legal.html",
+  "/privacidad.html",
+  "/cookies.html",
+  "/sitemap.xml"
+ ],
+ "lista": 136,
+ "sin_analisis": [
+  "ABBV",
+  "BA"
+ ],
+ "analizados": 134,
+ "repetidos": [],
+ "resumen": "2 cosas por revisar"
+}
