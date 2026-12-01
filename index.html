@@ -18,42 +18,42 @@
 <script src="tema.js"></script>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:var(--bg);color:var(--t);font:14px/1.5 -apple-system,Roboto,"Segoe UI",sans-serif;display:flex;flex-direction:column;height:100vh}
-header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:10px 20px;background:var(--p);border-bottom:1px solid var(--b)}
+body{margin:0;background:var(--bg);color:var(--t);font:14px/1.5 -apple-system,Roboto,"Segoe UI",sans-serif;display:flex;flex-direction:column;min-height:100vh}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;padding:12px 20px;background:var(--p);border-bottom:1px solid var(--b);width:100%}
 .brand{color:var(--gold);font-weight:800;letter-spacing:1px}
 .brand small{display:block;color:var(--m);font-weight:400;letter-spacing:0;font-size:11px}
-.btn{background:var(--bg);border:1px solid var(--b);color:var(--m);padding:5px 11px;border-radius:5px;cursor:pointer;font-size:12px}
+.btn{background:var(--bg);border:1px solid var(--b);color:var(--m);padding:7px 14px;border-radius:6px;cursor:pointer;font-size:13px;transition:all .2s ease}
 .btn.on{background:var(--gold);color:#000;border-color:var(--gold);font-weight:700}
-.layout{display:grid;grid-template-columns:310px 1fr 320px;grid-template-rows:minmax(0,1fr);flex:1;min-height:0}
-#vHist,#vFund,#vTools,#vFicha{flex:1;min-height:0}
+.layout{display:grid;grid-template-columns:310px 1fr 320px;grid-template-rows:minmax(0,1fr);flex:1;min-height:0;width:100%;max-width:100%}
+#vHist,#vFund,#vTools,#vFicha{flex:1;min-height:0;width:100%}
 a.btn{text-decoration:none;display:inline-block}
-footer{flex:none;border-top:1px solid var(--b);background:var(--p);padding:7px 14px;font-size:12px;color:var(--m);text-align:center}
-footer a{color:var(--t);margin:0 6px;white-space:nowrap}
-aside,main{overflow-y:auto;padding:14px}
-aside{background:var(--p)}
+footer{flex:none;border-top:1px solid var(--b);background:var(--p);padding:14px 20px;font-size:12px;color:var(--m);text-align:center;width:100%}
+footer a{color:var(--t);margin:0 8px;white-space:nowrap}
+aside,main{overflow-y:auto;padding:16px;width:100%}
+aside{background:var(--p);width:100%}
 .l{border-right:1px solid var(--b)}.r{border-left:1px solid var(--b)}
-input{width:100%;padding:9px 11px;background:var(--bg);border:1px solid var(--b);border-radius:6px;color:var(--w);margin-bottom:10px}
-.row{display:flex;flex-wrap:wrap;gap:4px;margin-bottom:8px}
-.card{background:var(--p2);border:1px solid var(--b);border-radius:6px;padding:9px 11px;margin-bottom:7px;cursor:pointer}
+input{width:100%;padding:10px 12px;background:var(--bg);border:1px solid var(--b);border-radius:6px;color:var(--w);margin-bottom:10px}
+.row{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:10px;width:100%}
+.card{background:var(--p2);border:1px solid var(--b);border-radius:8px;padding:12px 14px;margin-bottom:8px;cursor:pointer;width:100%}
 .card:hover{border-color:var(--gold)}
-.flex{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.flex{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%}
 .sm{font-size:12px;color:var(--m)}
-.badge{font-size:11px;padding:2px 8px;border-radius:4px;font-weight:700;color:#fff;white-space:nowrap}
+.badge{font-size:11px;padding:3px 9px;border-radius:4px;font-weight:700;color:#fff;white-space:nowrap}
 .COMPRAR{background:var(--g)}.ESPERAR{background:var(--y);color:#000}.CARO{background:var(--r)}.REVISAR{background:#7e57c2}.NA{background:var(--b);color:var(--m)}
-.box{background:var(--p);border:1px solid var(--b);border-radius:8px;padding:18px;margin-bottom:14px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:14px 0}
-.m{background:var(--p2);border:1px solid var(--b);border-radius:6px;padding:10px;text-align:center}
+.box{background:var(--p);border:1px solid var(--b);border-radius:10px;padding:20px;margin-bottom:16px;width:100%}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px;margin:16px 0;width:100%}
+.m{background:var(--p2);border:1px solid var(--b);border-radius:8px;padding:12px;text-align:center;width:100%}
 .m small{display:block;color:var(--m);font-size:12px}.m strong{font-size:18px;color:var(--w)}
-h2,h3{margin:0 0 8px;color:var(--gold)}h3{font-size:14px}
-.chart{height:380px;margin:8px 0}
+h2,h3{margin:0 0 10px;color:var(--gold);width:100%}h3{font-size:15px}
+.chart{height:380px;margin:10px 0;width:100%}
 table{width:100%;border-collapse:collapse;font-size:12px}
-td,th{padding:6px 7px;border-bottom:1px solid var(--b);text-align:left}th{color:var(--m);font-weight:400}
+td,th{padding:8px 10px;border-bottom:1px solid var(--b);text-align:left}th{color:var(--m);font-weight:400}
 .up{color:var(--g)}.dn{color:var(--r)}
-.note{background:var(--p2);border-left:3px solid var(--gold);padding:10px 12px;border-radius:4px;margin:12px 0}
+.note{background:var(--p2);border-left:4px solid var(--gold);padding:12px 14px;border-radius:6px;margin:14px 0;width:100%}
 @media(max-width:1100px){.layout{grid-template-columns:270px 1fr}.r{display:none}}
 @media(max-width:700px){body{display:block;height:auto}.layout{grid-template-columns:1fr;grid-template-rows:none;height:auto}.l{border-right:0}#vHist,#vFund,#vTools,#vFicha{overflow:visible}}
-.tick{flex:none;position:relative;overflow:hidden;white-space:nowrap;background:var(--p2);border-bottom:1px solid var(--b);height:30px;font-size:12px;line-height:30px}
-.tick .lb{position:absolute;left:0;top:0;z-index:2;background:var(--gold);color:#000;font-weight:700;padding:0 12px;box-shadow:6px 0 8px -4px rgba(0,0,0,.35)}
+.tick{flex:none;position:relative;overflow:hidden;white-space:nowrap;background:var(--p2);border-bottom:1px solid var(--b);height:32px;font-size:12px;line-height:32px;width:100%}
+.tick .lb{position:absolute;left:0;top:0;z-index:2;background:var(--gold);color:#000;font-weight:700;padding:0 14px;box-shadow:6px 0 8px -4px rgba(0,0,0,.35)}
 .tick .trk{display:inline-flex;padding-left:130px;animation:tk var(--dur,90s) linear infinite}
 .tick:hover .trk{animation-play-state:paused}
 .tick .ti{padding:0 18px;border-right:1px solid var(--b)}
@@ -61,84 +61,85 @@ td,th{padding:6px 7px;border-bottom:1px solid var(--b);text-align:left}th{color:
 @keyframes tk{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.tick{overflow-x:auto}.tick .trk{animation:none}}
 .home{grid-template-columns:300px 1fr 320px}
-.ck{background:var(--p2);border:1px solid var(--b);border-radius:8px;padding:10px 12px}
+.ck{background:var(--p2);border:1px solid var(--b);border-radius:10px;padding:12px;width:100%}
 .ck .hr{font-size:26px;font-weight:700;color:var(--w);font-variant-numeric:tabular-nums;line-height:1.2}
 .ck .hr small{font-size:14px;color:var(--m);font-weight:400}
 .ck .dot{width:10px;height:10px;border-radius:50%;background:var(--r);display:inline-block}
 .ck.op .dot{background:var(--g);box-shadow:0 0 0 3px rgba(8,153,129,.25)}
-.clocks{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px;margin-bottom:12px}
-.nw{display:block;color:var(--t);text-decoration:none;padding:8px 0;border-bottom:1px solid var(--b);font-size:13px;line-height:1.35}
+.clocks{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin-bottom:14px;width:100%}
+.nw{display:block;color:var(--t);text-decoration:none;padding:10px 0;border-bottom:1px solid var(--b);font-size:13px;line-height:1.35;width:100%}
 .nw:hover{color:var(--gold)}
 .nw small{display:block;color:var(--m);font-size:11px;margin-top:2px}
-.fila{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 0;border-bottom:1px solid var(--b);cursor:pointer}
+.fila{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--b);cursor:pointer;width:100%}
 .fila:hover strong{color:var(--gold)}
-.sc{display:block;background:var(--p2);border:1px solid var(--b);border-radius:8px;padding:12px;color:var(--t);text-decoration:none;cursor:pointer}
+.sc{display:block;background:var(--p2);border:1px solid var(--b);border-radius:10px;padding:14px;color:var(--t);text-decoration:none;cursor:pointer;width:100%}
 .sc:hover{border-color:var(--gold)}
-.sc strong{display:block;color:var(--w);margin-bottom:2px}
-.secs{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:10px}
-.promo{border:1px dashed var(--b);border-radius:8px;padding:12px;background:var(--p);color:var(--t);text-decoration:none;display:block}
+.sc strong{display:block;color:var(--w);margin-bottom:3px}
+.secs{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;width:100%}
+.promo{border:1px dashed var(--b);border-radius:10px;padding:14px;background:var(--p);color:var(--t);text-decoration:none;display:block;width:100%}
 .promo:hover{border-color:var(--gold)}
 .promo small{color:var(--m);font-size:11px;text-transform:uppercase;letter-spacing:.5px}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px;width:100%}
 @media(max-width:1100px){#vHome[style*="grid"]{display:flex!important;flex-direction:column;overflow-y:auto}#hC{order:-1}#vHome aside,#vHome main{overflow:visible}#vHome .r{display:block;border-left:0;border-top:1px solid var(--b)}#vHome .l{border-right:0;border-top:1px solid var(--b)}}
-@media(max-width:700px){.ck .hr{font-size:22px}.ck{padding:8px 10px}#vHome{overflow:visible}.two{grid-template-columns:1fr}.tick .lb{padding:0 8px}}
+@media(max-width:700px){.ck .hr{font-size:22px}.ck{padding:10px}#vHome{overflow:visible}.two{grid-template-columns:1fr}.tick .lb{padding:0 10px}}
 
-.subnav{flex:none;display:flex;flex-wrap:wrap;gap:4px;align-items:center;padding:6px 20px 0;background:var(--p);border-bottom:1px solid var(--b)}
-.subnav .tab{background:none;border:0;border-bottom:3px solid transparent;color:var(--m);padding:7px 12px;cursor:pointer;font-size:13px;font-weight:600}
-.subnav .tab span{font-weight:400;font-size:11px;background:var(--p2);border-radius:9px;padding:1px 6px;margin-left:3px}
+.subnav{flex:none;display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding:8px 20px 0;background:var(--p);border-bottom:1px solid var(--b);width:100%}
+.subnav .tab{background:none;border:0;border-bottom:3px solid transparent;color:var(--m);padding:8px 14px;cursor:pointer;font-size:13px;font-weight:600}
+.subnav .tab span{font-weight:400;font-size:11px;background:var(--p2);border-radius:10px;padding:2px 7px;margin-left:4px}
 .subnav .tab.on{color:var(--gold);border-bottom-color:var(--gold)}
 .subnav .sn{margin-left:auto;padding-right:4px}
-.hero{padding:6px 2px 18px}
-.hero h1{margin:0 0 8px;font-size:30px;line-height:1.2;color:var(--w)}
+.hero{padding:8px 2px 20px;width:100%}
+.hero h1{margin:0 0 10px;font-size:32px;line-height:1.2;color:var(--w);width:100%}
 .hero h1 span{color:var(--gold)}
-.hero p{margin:0 0 12px;max-width:760px;color:var(--t);font-size:15px}
-.ad{position:relative;border:1px solid var(--gold);border-radius:10px;padding:16px 14px 12px;margin:12px 0;background:var(--p2)}
-.ad .adl{position:absolute;top:-9px;left:12px;background:var(--bg);padding:0 7px;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--m)}
-.ad small{display:block;color:var(--gold);text-transform:uppercase;letter-spacing:.6px;font-size:10.5px;font-weight:700;margin-bottom:3px}
-.ad strong{display:block;color:var(--w);font-size:16px;line-height:1.25;margin-bottom:4px}
-.ad p{margin:0 0 8px}
-@media(max-width:700px){.hero h1{font-size:24px}.subnav{padding:6px 10px 0}.subnav .sn{display:none}}
+.hero p{margin:0 0 14px;max-width:100%;color:var(--t);font-size:15px}
+.ad{position:relative;border:1px solid var(--gold);border-radius:10px;padding:16px;margin:14px 0;background:var(--p2);width:100%}
+.ad .adl{position:absolute;top:-9px;left:12px;background:var(--bg);padding:0 8px;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:var(--m)}
+.ad small{display:block;color:var(--gold);text-transform:uppercase;letter-spacing:.6px;font-size:10.5px;font-weight:700;margin-bottom:4px}
+.ad strong{display:block;color:var(--w);font-size:16px;line-height:1.25;margin-bottom:6px}
+.ad p{margin:0 0 10px}
+@media(max-width:700px){.hero h1{font-size:26px}.subnav{padding:8px 12px 0}.subnav .sn{display:none}}
 
-.nwi{padding:0;border:1px solid var(--b);border-radius:8px;overflow:hidden;margin-bottom:10px;background:var(--p2)}
-.nwi .ph{display:block;aspect-ratio:16/9;background:var(--p)}
+.nwi{padding:0;border:1px solid var(--b);border-radius:10px;overflow:hidden;margin-bottom:12px;background:var(--p2);width:100%}
+.nwi .ph{display:block;aspect-ratio:16/9;background:var(--p);width:100%}
 .nwi img{display:block;width:100%;height:100%;object-fit:cover}
-.nwi .tx{display:block;padding:8px 10px}
+.nwi .tx{display:block;padding:10px 12px;width:100%}
 
-.adimg{display:flex;gap:6px;margin:2px 0 10px}.adimg img{flex:1;min-width:0;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:5px;border:1px solid var(--b)}.adsvg{display:block;width:100%;height:auto;margin:2px 0 10px}
-.in{background:var(--p2);color:var(--t);border:1px solid var(--b);border-radius:6px;padding:8px 10px;font:inherit}
-.tmap{border-radius:8px;overflow:hidden;background:var(--b)}.tile{position:absolute;box-sizing:border-box;border:1px solid var(--bg);color:#fff;cursor:pointer;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:clamp(9px,1.1vw,15px)}.tile:hover{filter:brightness(1.18)}.tile span{line-height:1.15;text-shadow:0 1px 2px rgba(0,0,0,.45)}.tile small{display:block;font-weight:500;font-size:.8em}
-#vTools{flex:1;min-height:0;overflow:auto}
+.adimg{display:flex;gap:8px;margin:4px 0 12px;width:100%}.adimg img{flex:1;min-width:0;width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:6px;border:1px solid var(--b)}.adsvg{display:block;width:100%;height:auto;margin:4px 0 12px}
+.in{background:var(--p2);color:var(--t);border:1px solid var(--b);border-radius:6px;padding:10px 12px;font:inherit;width:100%}
+.tmap{border-radius:10px;overflow:hidden;background:var(--b);width:100%}.tile{position:absolute;box-sizing:border-box;border:1px solid var(--bg);color:#fff;cursor:pointer;overflow:hidden;display:flex;align-items:center;justify-content:center;text-align:center;font-weight:700;font-size:clamp(9px,1.1vw,15px)}.tile:hover{filter:brightness(1.18)}.tile span{line-height:1.15;text-shadow:0 1px 2px rgba(0,0,0,.45)}.tile small{display:block;font-weight:500;font-size:.8em}
+#vTools{flex:1;min-height:0;overflow:auto;width:100%}
 
-.nwf{border:1px solid var(--b);border-left:4px solid hsl(var(--h) 55% 52%);border-radius:8px;padding:10px 12px;margin:8px 0;background:var(--p2);font-size:15px;line-height:1.3}.nwf em{display:block;font-style:normal;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:hsl(var(--h) 60% 62%);font-weight:700;margin-bottom:4px}.nwf span{display:block;font-weight:600}.nwf small{display:block;margin-top:4px;color:var(--m)}
+.nwf{border:1px solid var(--b);border-left:4px solid hsl(var(--h) 55% 52%);border-radius:10px;padding:12px 14px;margin:10px 0;background:var(--p2);font-size:15px;line-height:1.35;width:100%}.nwf em{display:block;font-style:normal;font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:hsl(var(--h) 60% 62%);font-weight:700;margin-bottom:6px}.nwf span{display:block;font-weight:600}.nwf small{display:block;margin-top:6px;color:var(--m)}
 
-.nwf .ic{display:flex;align-items:center;justify-content:center;height:60px;margin:-2px 0 8px;border-radius:6px;background:linear-gradient(135deg,hsl(var(--h) 45% 24%),hsl(var(--h) 45% 13%))}.nwf .ic svg{height:44px;width:auto}
-.sug{position:absolute;left:0;right:0;top:100%;z-index:30;background:var(--p);border:1px solid var(--b);border-radius:8px;margin-top:2px;box-shadow:0 8px 24px rgba(0,0,0,.25);overflow:hidden}
-.sugi{padding:9px 12px;cursor:pointer;border-bottom:1px solid var(--p2)}.sugi:hover{background:var(--p2)}
+.nwf .ic{display:flex;align-items:center;justify-content:center;height:64px;margin:-2px 0 10px;border-radius:8px;background:linear-gradient(135deg,hsl(var(--h) 45% 24%),hsl(var(--h) 45% 13%));width:100%}.nwf .ic svg{height:44px;width:auto}
+.sug{position:absolute;left:0;right:0;top:100%;z-index:30;background:var(--p);border:1px solid var(--b);border-radius:10px;margin-top:4px;box-shadow:0 8px 24px rgba(0,0,0,.25);overflow:hidden;width:100%}
+.sugi{padding:10px 14px;cursor:pointer;border-bottom:1px solid var(--p2);width:100%}.sugi:hover{background:var(--p2)}
 .fsc.base{border:1px solid var(--gold)}
-.pill{font-size:11px;padding:2px 7px;border-radius:10px;background:var(--p2);color:var(--t)}.pill.up{color:var(--up)}.pill.dn{color:var(--dn)}
-table.fs{min-width:100%;border-collapse:collapse}table.fs th,table.fs td{text-align:right;padding:6px 10px;white-space:nowrap}
+.pill{font-size:11px;padding:3px 8px;border-radius:10px;background:var(--p2);color:var(--t)}
+table.fs{min-width:100%;border-collapse:collapse}table.fs th,table.fs td{text-align:right;padding:8px 12px;white-space:nowrap}
 table.fs td.stk,table.fs th:first-child{text-align:left;position:sticky;left:0;background:var(--p);z-index:1}
 table.fs tr.calc td{color:var(--g)}
 a.gl{color:inherit;text-decoration:none;border-bottom:1px dotted var(--g)}a.gl:hover{color:var(--gold)}
-#vFicha{padding:0 0 30px}#vFicha>.box,#vFicha #fbody>.box,#vFicha #fbody>.note{margin-bottom:12px}
+#vFicha{padding:0 0 34px;width:100%}#vFicha>.box,#vFicha #fbody>.box,#vFicha #fbody>.note{margin-bottom:14px;width:100%}
 table.fs tr.tot td{font-weight:700;border-top:1px solid var(--line,#333)}
-label input[type=checkbox]{width:auto!important;display:inline-block;margin-right:6px;vertical-align:middle}
+label input[type=checkbox]{width:auto!important;display:inline-block;margin-right:8px;vertical-align:middle}
 
-.hdr-r{margin-left:auto;display:flex;gap:6px;align-items:center;position:relative}
+.hdr-r{margin-left:auto;display:flex;gap:8px;align-items:center;position:relative}
 #accWrap{position:relative;display:inline-block}
-.accp{position:absolute;right:0;top:calc(100% + 6px);width:310px;max-width:92vw;z-index:9000;background:var(--p);border:1px solid var(--b);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.35);padding:12px;text-align:left;max-height:80vh;overflow:auto}
-.accp details{margin:8px 0;border-top:1px solid var(--b);padding-top:8px}.accp summary{cursor:pointer;font-weight:700}
-.accp .fv{display:flex;justify-content:space-between;align-items:center;gap:6px;padding:5px 0;border-bottom:1px solid var(--p2)}
+.accp{position:absolute;right:0;top:calc(100% + 8px);width:320px;max-width:92vw;z-index:9000;background:var(--p);border:1px solid var(--b);border-radius:12px;box-shadow:0 10px 30px rgba(0,0,0,.35);padding:14px;text-align:left;max-height:80vh;overflow:auto}
+.accp details{margin:10px 0;border-top:1px solid var(--b);padding-top:10px}.accp summary{cursor:pointer;font-weight:700}
+.accp .fv{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:6px 0;border-bottom:1px solid var(--p2);width:100%}
 .accp .fv a{cursor:pointer;color:inherit}.accp .fv a:hover{color:var(--gold)}
-.acct{display:flex;gap:4px;margin:6px 0 10px}.acct button{flex:1}
-.lang{font-size:12px;margin-right:10px;color:var(--m);white-space:nowrap}.lang a{color:var(--gold);text-decoration:none;font-weight:700}.lang b{color:var(--t)}</style>
+.acct{display:flex;gap:6px;margin:8px 0 12px;width:100%}.acct button{flex:1}
+.lang{font-size:12px;margin-right:12px;color:var(--m);white-space:nowrap}.lang a{color:var(--gold);text-decoration:none;font-weight:700}.lang b{color:var(--t)}
+</style>
 </head>
 <body>
-<div id="langBar" style="display:none;background:var(--p2);border-bottom:1px solid var(--b);padding:7px 14px;font-size:13px;text-align:center" translate="no">This site is available in English. <a href="/en/" style="color:var(--gold);font-weight:700" onclick="try{localStorage.setItem('ei_lang','en')}catch(e){}">Switch to English</a> · <a href="#" style="color:var(--m)" onclick="langBarOff();return false">Stay in Spanish</a></div>
+<div id="langBar" style="display:none;background:var(--p2);border-bottom:1px solid var(--b);padding:8px 16px;font-size:13px;text-align:center;width:100%" translate="no">This site is available in English. <a href="/en/" style="color:var(--gold);font-weight:700" onclick="try{localStorage.setItem('ei_lang','en')}catch(e){}">Switch to English</a> · <a href="#" style="color:var(--m)" onclick="langBarOff();return false">Stay in Spanish</a></div>
 <script>(function(){try{var l=(navigator.language||"").toLowerCase(),s=localStorage.getItem("ei_lang");if(l.indexOf("en")===0&&!s)document.getElementById("langBar").style.display="block"}catch(e){}})();function langBarOff(){try{localStorage.setItem("ei_lang","es")}catch(e){}document.getElementById("langBar").style.display="none"}</script>
 <header>
-  <div class="brand"><img src="icono-48.png" alt="" width="32" height="32" style="vertical-align:middle;margin-right:9px;border-radius:7px;float:left">Equity Intrinsic<small id="upd">Cargando datos…</small></div>
-  <div class="row" style="margin:0;flex:1;justify-content:flex-start;align-items:center">
+  <div class="brand"><img src="icono-48.png" alt="" width="32" height="32" style="vertical-align:middle;margin-right:10px;border-radius:7px;float:left">Equity Intrinsic<small id="upd">Cargando datos…</small></div>
+  <div class="row" style="margin:0;flex:1;justify-content:flex-start;align-items:center;width:auto">
     <button class="btn on" id="tHome" onclick="vista('home')">Inicio</button>
     <button class="btn" id="tAn" onclick="vista('term')">Análisis de mercado</button>
     <button class="btn" id="tFicha" onclick="vista('ficha')">Ficha de empresa</button>
@@ -179,8 +180,15 @@ label input[type=checkbox]{width:auto!important;display:inline-block;margin-righ
 <main id="vFicha" style="display:none"></main>
 
 <footer>
-  <strong>Información, no asesoramiento financiero.</strong> Invertir conlleva riesgo de perder dinero. Precios al cierre de mercado, no en directo.<br>
-  <a href="aviso-legal.html">Aviso legal</a> <a href="privacidad.html">Privacidad</a> <a href="cookies.html">Cookies</a> <a href="riesgo.html">Aviso de riesgo</a> <a href="como-funciona.html">Cómo funciona</a> <a href="aprender.html">Aprender</a>
+  <div style="width:100%;max-width:100%;margin-bottom:8px">
+    <strong>Información, no asesoramiento financiero.</strong> Invertir conlleva riesgo de perder dinero. Precios al cierre de mercado, no en directo.
+  </div>
+  <div style="width:100%;max-width:100%;margin-bottom:8px">
+    Community16 LLC · 500 4th St NW, Suite 102 #1327, Albuquerque, NM 87102, USA · community16jalda@gmail.com · +1 505 437 5675
+  </div>
+  <div style="width:100%;max-width:100%">
+    <a href="aviso-legal.html">Aviso legal</a> <a href="privacidad.html">Privacidad</a> <a href="cookies.html">Cookies</a> <a href="riesgo.html">Aviso de riesgo</a> <a href="como-funciona.html">Cómo funciona</a> <a href="aprender.html">Aprender</a>
+  </div>
 </footer>
 
 <script>
@@ -327,9 +335,8 @@ async function cinta(){
   const tr=document.getElementById("trk");tr.style.setProperty("--dur",Math.max(30,Math.round(tr.scrollWidth/2/45))+"s");
 }
 
-const TELEGRAM_URL="on";const TG_LANG="es"; // Cuando exista el canal público de Telegram, pega aquí su enlace (por ejemplo https://t.me/nombre_del_canal)
+const TELEGRAM_URL="on";const TG_LANG="es";
 
-/* El enlace del canal de Telegram NO está en la página: se lee de Firebase (config/telegram) y solo con sesión iniciada. */
 function tgJoin(){
   if(typeof FBD!=="undefined"&&FBD&&FBU&&typeof esPremium==="function"&&!esPremium()){planesModal();return}
   const w=window.open("","_blank");try{if(w)w.opener=null}catch(e){}
@@ -342,11 +349,12 @@ const adImgs=(a,n)=>`<div class="adimg">${[1,2,3,4].slice(0,n).map(i=>`<img src=
 const adValmont=()=>`<div class="ad"><span class="adl">Publicidad</span><small>Valmont &amp; Co. · Academia de inversión</small>${adImgs("guia",3)}<strong>Guías y libros de inversión</strong><p class="sm">En español e inglés, con prólogos gratis para empezar. Contenido educativo.</p><div class="row"><a class="btn on" href="${VAL}collections/complete-guides" target="_blank" rel="noopener sponsored">Ver guías</a><a class="btn" href="${VAL}" target="_blank" rel="noopener sponsored">valmontco.com</a></div><p class="sm" style="font-size:11px;margin:6px 0 0">Community16 LLC. Contenido educativo, no es asesoramiento financiero.</p></div>`;
 const adCursos=()=>`<div class="ad"><span class="adl">Publicidad</span><small>Valmont &amp; Co. · Cursos</small>${adImgs("curso",3)}<strong>Cursos de inversión paso a paso</strong><p class="sm">Formación en español para aprender a invertir con método.</p><div class="row"><a class="btn on" href="${VAL}collections/courses" target="_blank" rel="noopener sponsored">Ver cursos</a></div><p class="sm" style="font-size:11px;margin:6px 0 0">Community16 LLC. No garantiza resultados.</p></div>`;
 const NXV='<svg viewBox="0 0 300 96" class="adsvg" aria-hidden="true"><rect width="300" height="96" rx="6" fill="#10131b"/><g stroke="#2a2e39"><path d="M0 24H300M0 48H300M0 72H300"/></g><g stroke-width="2"><path d="M20 70V44M20 60V52" stroke="#089981"/><path d="M50 62V36" stroke="#089981"/><path d="M80 58V40" stroke="#f23645"/><path d="M110 66V46" stroke="#089981"/><path d="M140 50V30" stroke="#089981"/><path d="M170 54V32" stroke="#f23645"/><path d="M200 44V24" stroke="#089981"/><path d="M230 40V20" stroke="#089981"/><path d="M260 48V28" stroke="#f23645"/></g><g><rect x="16" y="48" width="8" height="14" fill="#089981"/><rect x="46" y="42" width="8" height="16" fill="#089981"/><rect x="76" y="44" width="8" height="10" fill="#f23645"/><rect x="106" y="50" width="8" height="12" fill="#089981"/><rect x="136" y="34" width="8" height="12" fill="#089981"/><rect x="166" y="36" width="8" height="12" fill="#f23645"/><rect x="196" y="28" width="8" height="12" fill="#089981"/><rect x="226" y="24" width="8" height="12" fill="#089981"/><rect x="256" y="32" width="8" height="12" fill="#f23645"/></g><path d="M10 66C60 56 100 58 150 42S230 28 290 24" fill="none" stroke="#d4af37" stroke-width="1.6" stroke-dasharray="4 3"/><text x="290" y="90" text-anchor="end" font-size="8" fill="#8a8d98" font-family="sans-serif">Ilustración, no son datos reales</text></svg>';
-const adNexus=()=>`<div class="ad"><span class="adl">Publicidad</span><small>Nexus Terminal · Análisis técnico</small>${NXV}<strong>Nexus Terminal: análisis técnico para hacer trading</strong><p class="sm">Nuestra otra web. Un motor propio hace el análisis técnico de acciones, criptomonedas y divisas por sí solo y publica pronósticos de inversión y señales, con avisos en Telegram y un histórico público de aciertos y fallos.</p><div class="row"><a class="btn on" href="https://nexusterminalalerts.com/" target="_blank" rel="noopener sponsored">Abrir Nexus Terminal</a></div><p class="sm" style="font-size:11px;margin:6px 0 0">Community16 LLC. Análisis técnico informativo, no es asesoramiento financiero.</p></div>`;const tgLogged=()=>typeof FBU!=="undefined"&&!!FBU;
+const adNexus=()=>`<div class="ad"><span class="adl">Publicidad</span><small>Nexus Terminal · Análisis técnico</small>${NXV}<strong>Nexus Terminal: análisis técnico para hacer trading</strong><p class="sm">Nuestra otra web. Un motor propio hace el análisis técnico de acciones, criptomonedas y divisas por sí solo y publica pronósticos de inversión y señales, con avisos en Telegram y un histórico público de aciertos y fallos.</p><div class="row"><a class="btn on" href="https://nexusterminalalerts.com/" target="_blank" rel="noopener sponsored">Abrir Nexus Terminal</a></div><p class="sm" style="font-size:11px;margin:6px 0 0">Community16 LLC. Análisis técnico informativo, no es asesoramiento financiero.</p></div>`;
+const tgLogged=()=>typeof FBU!=="undefined"&&!!FBU;
 const tgBtn=()=>!TELEGRAM_URL?'<span class="badge NA">Muy pronto</span>':(tgLogged()?`<button class="btn on" type="button" onclick="tgJoin()">Unirme al canal</button>`:`<button class="btn on" onclick="accModal('crear')">Crea tu cuenta gratis para unirte</button>`);
 const telegramCard=()=>`<div class="ad" id="tgCard" style="border-style:solid"><small>Avisos Premium</small><strong>Canal de Telegram</strong><p class="sm">Te avisamos cuando aparezca una nueva oportunidad de compra, con enlace directo al análisis. Es parte del plan Premium.</p>${tgBtn()}${(typeof EMAIL_FORM!=="undefined"&&EMAIL_FORM)?`<hr style="border:0;border-top:1px solid var(--line,#333);margin:14px 0"><strong>Resumen diario por correo</strong><p class="sm">Cómo cierra el mercado, las oportunidades de compra y las noticias, cada día en tu correo.</p><div id="homeEm">${fEmailForm("homeEm",(tgLogged()&&FBU.email)||"")}</div>`:""}</div>`;
 const TIPS=[
- ["Margen de seguridad","Es la diferencia entre lo que vale un negocio y lo que pagas por él. Cuanto más barato compras respecto a su valor, más colchón tienes si te equivocas en el cálculo. Es una idea de Benjamin Graham."],
+ ["Margen de seguridad","Es la diferencia entre lo que vale un negocio y lo que pagas por él. Cuanto más barato compras respecto a su valor, más colchón tienes si te equivocas en el cálculo. Eres Benjamin Graham."],
  ["Valor intrínseco","Es lo que vale una empresa por el dinero que será capaz de generar, no por lo que marque el precio hoy. Por eso lo calculamos con tres métodos distintos y miramos si coinciden."],
  ["PER","Precio entre beneficio por acción. Un PER de 15 significa que pagas 15 años de beneficios actuales. Más bajo no siempre es mejor: hay que compararlo con el propio historial de la empresa y con su sector."],
  ["Flujo de caja libre","Es el dinero que le queda a una empresa después de pagar sus gastos y sus inversiones. Es difícil de maquillar, por eso es la base de uno de nuestros métodos de valoración."],
@@ -356,8 +364,6 @@ const TIPS=[
 ];
 const hace=iso=>{if(!iso)return"";const m=Math.round((Date.now()-new Date(iso))/6e4);if(isNaN(m)||m<0)return"";return m<60?`hace ${Math.max(m,1)} min`:m<1440?`hace ${Math.floor(m/60)} h`:`hace ${Math.floor(m/1440)} d`};
 const okUrl=u=>/^https?:\/\//i.test(u||"");
-/* Fotos solo de organismos públicos (SEC y Reserva Federal). El resto, solo texto. */
-/* Ilustraciones propias por tema (no son fotos de terceros) */
 const ICONS={
  banco:'<path d="M8 22 32 8l24 14M12 26v20M24 26v20M40 26v20M52 26v20M6 50h52"/>',
  petroleo:'<path d="M32 6c10 14 16 22 16 30a16 16 0 0 1-32 0c0-8 6-16 16-30z"/>',
@@ -455,7 +461,6 @@ function navOn(on){
   if(v==="term")subnav();
 }
 
-/* ===== HISTORIAL con comparativas ===== */
 async function histPrecio(t){if(D.h[t]===undefined)D.h[t]=await j(`data/history/${t}.json`);return D.h[t]}
 function precioEn(h,f){
   if(!h||!h.length)return null;let lo=0,hi=h.length-1,r=null;
@@ -492,7 +497,6 @@ async function historial(){
   ${rows.map(x=>`<tr><td>${esc(x.date)}</td><td><strong>${esc(x.ticker)}</strong></td><td><span class="badge ${esc(x.verdict)}">${esc(x.verdict)}</span></td><td>$${num(x.price)}</td><td>${x.p?"$"+num(x.p):"—"}</td><td>${c(x.r)}</td><td>${c(x.b)}</td><td>${c(x.bq)}</td><td>${c(x.bv)}</td></tr>`).join("")}</table></div></div>`;
 }
 
-/* Qué descuenta el mercado + sensibilidad (solo si el motor guardó el flujo de caja y el crecimiento) */
 function dcfJS(f0,g,r){let v=0,f=f0;for(let y=1;y<=10;y++){f*=1+(y<=5?g:g/2);v+=f/Math.pow(1+r,y)}return v+f*1.025/(r-.025)/Math.pow(1+r,10)}
 function gImplicito(f0,p,r0){r0=r0||.1;let lo=-.15,hi=.35;if(dcfJS(f0,lo,r0)>p)return null;if(dcfJS(f0,hi,r0)<p)return null;for(let i=0;i<50;i++){const m=(lo+hi)/2;if(dcfJS(f0,m,r0)<p)lo=m;else hi=m}return(lo+hi)/2}
 function sensHTML(v,p){
@@ -695,7 +699,6 @@ function apuestas(f,usd,link,chg){
   <h3 style="margin-top:14px">Mayores compras del trimestre</h3><p class="sm">Compras nuevas o ampliaciones, ordenadas por el tamaño de la posición.</p>${tb(buy,"<th>Tamaño de la posición</th>")}`;
 }
 
-/* ===== HERRAMIENTAS: comparador, calculadoras, mapa de valor, resultados, directivos ===== */
 const TOOLS=[["comp","Comparador"],["calc","Calculadoras"],["mapa","Mapa de valor"],["res","Próximos resultados"],["dir","Compras de directivos"]];
 let TOOL="comp";
 function tools(){
@@ -707,7 +710,6 @@ function tools(){
   ({comp:toolComp,calc:toolCalc,mapa:toolMapa,res:toolRes,dir:toolDir})[TOOL]();
 }
 const tlv=c=>c?`<span class="badge ${c.verdict}">${c.verdict}</span>`:'<span class="badge NA">Sin valorar</span>';
-/* --- comparador --- */
 function toolComp(){
   const b=document.getElementById("tlBody");
   const val=tickers().filter(t=>{const c=calc(t);return c&&c.v&&(D.v.items[t].type||"ACCIONES")==="ACCIONES"});
@@ -738,7 +740,6 @@ function toolComp(){
   </table></div><p class="sm" style="margin-top:8px">Mismas reglas para todas. Un valor más alto no significa «mejor empresa»: mira el margen, la salud y la fiabilidad.</p>`;
 }
 function cmpSet(i,t){t=(t||"").toUpperCase().trim();const s=window._cmp;if(!t){s.splice(i,1)}else if(D.v.items?.[t]){s[i]=t}else{alert("Ese símbolo no está valorado en nuestra lista.")}window._cmp=[...new Set(s.filter(Boolean))].slice(0,4);toolComp()}
-/* --- calculadoras --- */
 function dcf2(f0,g,r,tg){let v=0,f=f0;for(let y=1;y<=10;y++){f*=1+(y<=5?g:g/2);v+=f/Math.pow(1+r,y)}return v+f*(1+tg)/(r-tg)/Math.pow(1+r,10)}
 function toolCalc(){
   const fld=(id,l,val,st="any")=>`<label class="sm" style="display:block;margin:6px 0 2px">${l}</label><input class="in" id="${id}" type="number" step="${st}" value="${val}" style="width:100%" oninput="calcRun()">`;
@@ -770,7 +771,6 @@ function calcRun(){
   const i0=n("i_i"),mm=n("i_m"),ir=n("i_r")/100/12,yy=Math.min(n("i_y"),80);let a=i0;for(let k=0;k<yy*12;k++)a=a*(1+ir)+mm;const ap=i0+mm*yy*12;
   set("i_out",`<div class="m"><small>Valor final</small><strong>${u(a)}</strong></div><p class="sm">Aportado: ${u(ap)} · Ganancia: <strong class="${a>=ap?"up":"dn"}">${u(a-ap)}</strong></p>`);
 }
-/* --- mapa de valor (treemap) --- */
 function squarify(it,x,y,w,h){const out=[];let rest=it.slice();
   while(rest.length){const sh=Math.min(w,h);let row=[],s=0,best=Infinity,i=0;
     const worst=(r,sum)=>{const mx=r[0].a,mn=r[r.length-1].a;return Math.max(sh*sh*mx/(sum*sum),sum*sum/(sh*sh*mn))};
@@ -794,7 +794,6 @@ function toolMapa(){
   <div class="tmap" style="position:relative;width:100%;aspect-ratio:${W}/${H}">${L.map(r=>{const o=by[r.t],big=r.w>60&&r.h>34;return`<div class="tile" title="${esc(r.t)} · ${esc(o.c.verdict)}${typeof o.c.mg==="number"?" · margen "+num(o.c.mg,0)+" %":""}" onclick="vista('term');detalle('${esc(r.t)}')" style="left:${r.x/W*100}%;top:${r.y/H*100}%;width:${r.w/W*100}%;height:${r.h/H*100}%;background:${col[o.c.verdict]||"var(--b)"};color:${o.c.verdict==="ESPERAR"?"#000":"#fff"}"><span>${big?esc(r.t):""}${r.w>90&&r.h>56&&typeof o.c.mg==="number"?`<small>${num(o.c.mg,0)} %</small>`:""}</span></div>`}).join("")}</div>
   <p class="sm" style="margin-top:8px">El valor de mercado es aproximado (acciones medias del último año × precio de cierre). El número en cada casilla es el margen de seguridad.</p>`;
 }
-/* --- próximos resultados --- */
 let RESV="TODOS";
 function toolRes(){
   const hoy=new Date().toISOString().slice(0,10),lim=new Date(Date.now()+75*864e5).toISOString().slice(0,10);
@@ -804,7 +803,6 @@ function toolRes(){
   <div class="row" style="margin:8px 0">${["TODOS","COMPRAR"].map(k=>`<button class="btn${RESV===k?" on":""}" onclick="RESV='${k}';toolRes()">${k==="TODOS"?"Todas":"Solo oportunidades de compra"}</button>`).join("")}</div>
   ${rows.length?`<div style="overflow-x:auto"><table><tr><th>Fecha estimada</th><th>Empresa</th><th>Veredicto</th></tr>${rows.slice(0,200).map(r=>`<tr><td>${esc(r.v.review)}</td><td><a href="#" style="color:var(--gold)" onclick="vista('term');detalle('${esc(r.t)}');return false">${esc(r.t)}</a> <span class="sm">${esc(r.v.name||"")}</span></td><td>${tlv(r.c)}</td></tr>`).join("")}</table></div>`:'<p class="sm">No hay resultados previstos en los próximos 75 días con este filtro.</p>'}`;
 }
-/* --- compras de directivos (formulario 4) --- */
 let DIRV="P";
 let DIRG="dir",DIRVAL=true,DIRS="v";
 const DJUNK=/\bETF\b|SERIES TRUST|\bFUND\b|PRIVATE CREDIT|\bBDC\b|INTERVAL/i;
@@ -852,7 +850,7 @@ async function autoCalc(k,t){
   note.innerHTML=`Cargado: <strong>${esc(nm)}</strong>${p?" · precio $"+num(p):""}.${faltan.length?" Falta que lo escribas tú: "+faltan.join(", ")+".":""}`;
   calcRun();
 }
-/* ===== FICHA DE EMPRESA: buscador + desglose completo ===== */
+
 const EMAIL_FORM="https://ab17eabe.sibforms.com/serve/MUIFAEJkVepwFH_86ug1lcVbnmyD6XcjMn964MFQPRXdZjY6nwFgzy5-OwD531mgc5b2vojz8CSvK8yAs9AorpZ08hI5ihQKH0Lsh_7kxJIP8s7G_xufMdJS_vKVjmlgo0hTG2LX9edeSMh3NsAY9A_krzKQ6vfDosXQ8lwMFZoDlz3SXuspWk7N-vjspQ_y9zuLZKIQxfmXEG2tPQ==",EMAIL_FIELD="EMAIL";
 const GLN={"Ingresos": "ingresos", "Coste de ventas": "coste-ventas", "Beneficio bruto": "beneficio-bruto", "Investigación y desarrollo": "id", "Gastos comerciales y generales": "gastos-generales", "Resultado operativo": "resultado-operativo", "Gastos por intereses": "intereses", "Beneficio antes de impuestos": "bai", "Impuestos": "impuestos", "Beneficio neto": "beneficio-neto", "Beneficio por acción": "bpa", "Acciones (millones)": "acciones", "Caja": "caja", "Inversiones a corto plazo": "inversiones-cp", "Cuentas por cobrar": "cobrar", "Inventarios": "inventarios", "Activo corriente": "activo-corriente", "Inmovilizado material": "inmovilizado", "Fondo de comercio": "fondo-comercio", "Activos totales": "activos-totales", "Cuentas por pagar": "pagar", "Deuda a corto plazo": "deuda-cp", "Pasivo corriente": "pasivo-corriente", "Deuda a largo plazo": "deuda-lp", "Pasivos totales": "pasivos-totales", "Patrimonio neto": "patrimonio", "Flujo de caja operativo": "fco", "Inversión en activos (capex)": "capex", "Flujo de inversión": "flujo-inversion", "Dividendos pagados": "dividendos", "Recompra de acciones": "recompras", "Flujo de financiación": "flujo-financiacion", "Flujo de caja libre": "fcl", "Margen bruto": "margen-bruto", "Margen operativo": "margen-operativo", "Margen neto": "margen-neto", "ROE (rentabilidad sobre recursos propios)": "roe", "Liquidez corriente": "liquidez", "Deuda sobre patrimonio": "deuda-patrimonio", "Cobertura de intereses": "cobertura", "Puntuaciones de rentabilidad y solvencia": "puntuacion", "Crecimiento a 3, 5 y 10 años": "crecimiento", "Escenarios bajista, base y alcista": "escenarios", "Tasa de descuento propia": "tasa", "Activo no corriente": "activo-no-corriente", "Pasivo no corriente": "pasivo-no-corriente", "Pasivos financieros corrientes y no corrientes": "pasivos-financieros", "Provisiones": "provisiones", "Capital circulante (fondo de maniobra)": "capital-circulante", "Amortización y depreciación": "amortizacion", "EBITDA": "ebitda", "Resultado financiero": "resultado-financiero", "Capital social": "capital-social", "Reservas y beneficios acumulados": "reservas", "Acciones propias (autocartera)": "acciones-propias", "Deuda neta": "deuda-neta", "Dividendo por acción": "dividendo-accion", "Pay-out (porcentaje de reparto)": "payout", "ROA (rentabilidad sobre activos)": "roa", "ROIC (rentabilidad sobre el capital invertido)": "roic", "Apalancamiento": "apalancamiento", "Activos intangibles": "intangibles", "Ingresos diferidos": "ingresos-diferidos", "Arrendamientos (leasing)": "arrendamientos", "Intereses minoritarios": "minoritarios", "Otros activos corrientes": "otros-ac", "Activos por derecho de uso": "derecho-uso", "Otros activos no corrientes": "otros-anc", "Arrendamientos a corto plazo": "arr-cp", "Arrendamientos a largo plazo": "arr-lp", "Impuestos diferidos": "imp-dif", "Otros pasivos corrientes": "otros-pc", "Otros pasivos no corrientes": "otros-pnc", "Patrimonio total": "patrimonio-total", "Patrimonio atribuible a los accionistas": "patrimonio-accionistas", "Deterioro de valor": "deterioro", "Rotación de inventarios": "rotacion-inventarios", "Periodo medio de cobro": "periodo-cobro", "Ejercicio fiscal": "ejercicio"};
 const SIC2={"01":"Agricultura","02":"Agricultura","07":"Servicios agrícolas","08":"Silvicultura","09":"Pesca","10":"Minería de metales","12":"Minería de carbón","13":"Petróleo y gas","14":"Minerales no metálicos","15":"Construcción","16":"Obras públicas","17":"Construcción especializada","20":"Alimentación","21":"Tabaco","22":"Textil","23":"Confección","24":"Madera","25":"Muebles","26":"Papel","27":"Imprenta y edición","28":"Química y farmacia","29":"Refino de petróleo","30":"Caucho, plásticos y calzado","31":"Cuero","32":"Piedra, vidrio y cemento","33":"Metales primarios","34":"Productos metálicos","35":"Maquinaria y equipos informáticos","36":"Electrónica y material eléctrico","37":"Equipos de transporte","38":"Instrumentos y material médico","39":"Industrias diversas","40":"Ferrocarril","41":"Transporte de pasajeros","42":"Transporte por carretera","44":"Transporte marítimo","45":"Transporte aéreo","46":"Oleoductos","47":"Servicios de transporte","48":"Telecomunicaciones y medios","49":"Energía, gas y agua","50":"Comercio mayorista de bienes duraderos","51":"Comercio mayorista de bienes no duraderos","52":"Comercio minorista de construcción","53":"Grandes almacenes","54":"Alimentación minorista","55":"Automoción minorista","56":"Moda minorista","57":"Muebles y electrónica minorista","58":"Restauración","59":"Otro comercio minorista","60":"Bancos","61":"Crédito","62":"Bolsa e inversión","63":"Seguros","64":"Agentes de seguros","65":"Inmobiliario","67":"Holdings e inversión","70":"Hoteles","72":"Servicios personales","73":"Servicios a empresas y software","75":"Reparación de automóviles","78":"Cine y producción audiovisual","79":"Ocio y entretenimiento","80":"Salud y servicios sanitarios","82":"Educación","83":"Servicios sociales","87":"Ingeniería y consultoría"};
@@ -890,7 +888,7 @@ async function ficha(){
   const el=document.getElementById("vFicha");
   if(!el.querySelector("#fq")){
     el.innerHTML=`<div class="box"><h2>Ficha de empresa</h2><p class="sm">Escribe el nombre o el símbolo de una empresa de EE. UU. y verás en una sola página cuánto vale, si está cara o barata, cómo son sus cuentas, qué empresas se le parecen y qué hacen los directivos y los grandes fondos. Todo con datos oficiales y explicado en sencillo.</p>
-    <div style="position:relative;max-width:520px"><input class="in" id="fq" autocomplete="off" placeholder="Ej.: Nike, NKE, Apple…" style="width:100%;font-size:16px;padding:10px" oninput="fSug(this.value)" onkeydown="fEnter(event)"><div id="fsug" class="sug" style="display:none"></div></div><p class="sm" style="margin:8px 0 0">¿No entiendes algún dato? Lo que significa cada línea de las cuentas está explicado en <a href="aprender.html#cuentas" target="_blank" rel="noopener">Aprender</a>. También puedes pulsar sobre el nombre de cualquier línea de las tablas.</p></div><div id="fbody"></div>`;
+    <div style="position:relative;max-width:100%"><input class="in" id="fq" autocomplete="off" placeholder="Ej.: Nike, NKE, Apple…" style="width:100%;font-size:16px;padding:12px" oninput="fSug(this.value)" onkeydown="fEnter(event)"><div id="fsug" class="sug" style="display:none"></div></div><p class="sm" style="margin:8px 0 0">¿No entiendes algún dato? Lo que significa cada línea de las cuentas está explicado en <a href="aprender.html#cuentas" target="_blank" rel="noopener">Aprender</a>. También puedes pulsar sobre el nombre de cualquier línea de las tablas.</p></div><div id="fbody"></div>`;
     document.addEventListener("click",e=>{const s=document.getElementById("fsug");if(s&&!e.target.closest("#fsug,#fq"))s.style.display="none"});
   }
   const sg=document.getElementById("fsug");if(sg)sg.style.display="none";
@@ -914,7 +912,6 @@ async function ficha(){
   fGrafico(t,D.h[t],c,v);
   if(fd&&fd.st){FY=fd.st.y.length-1;fTabs();fVis()}
 }
-/* --- favoritas (se guardan en este navegador; con cuenta se sincronizarán) --- */
 function fFavs(){try{const a=JSON.parse(fStore("ei_fav")||"[]");return Array.isArray(a)?a.filter(x=>typeof x==="string").slice(0,100):[]}catch(e){return[]}}
 function fFavToggle(t){const a=fFavs(),i=a.indexOf(t);if(i>=0)a.splice(i,1);else{if(!esPremium()&&a.length>=5){planesModal();return}a.unshift(t)}fStore("ei_fav",JSON.stringify(a));if(typeof fAccSync==="function")fAccSync(a);ficha()}
 function fFavBox(){
@@ -938,7 +935,7 @@ function fHead(t,v,c,p){
   const mcs=mc?(mc>=1e9?"$"+num(mc/1e9,1)+" mil M":"$"+num(mc/1e6,0)+" M"):null;
   return `<div class="box"><div class="flex"><div><h2 style="margin:0">${esc(v.name||t)} <span class="sm">${esc(t)}</span></h2>
   <div class="sm">${[sec,mcs?"Capitalización "+mcs:null,v.horizon?"Plazo ideal: "+v.horizon:null].filter(Boolean).map(esc).join(" · ")}</div></div>
-  <div class="row" style="margin:0"><span class="badge ${c?c.verdict:"NA"}" style="font-size:13px;padding:5px 12px">${c?c.verdict:"Sin valorar"}</span>
+  <div class="row" style="margin:0;width:auto"><span class="badge ${c?c.verdict:"NA"}" style="font-size:13px;padding:5px 12px">${c?c.verdict:"Sin valorar"}</span>
   <button class="btn${fFavs().includes(t)?" on":""}" onclick="fFavToggle('${esc(t)}')">${fFavs().includes(t)?"★ Siguiendo":"☆ Seguir"}</button>
   <button class="btn" onclick="vista('term');detalle('${esc(t)}')">Análisis completo</button>
   <button class="btn" onclick="window._cmp=['${esc(t)}'];TOOL='comp';vista('tools')">Comparar</button></div></div>
@@ -989,7 +986,6 @@ function fMetodos(v,c,p){
   if(!c)return"";
   return `<div class="box">${methodsHTML(v)}${sensHTML(v,p)}</div>`;
 }
-/* --- series y cuentas --- */
 const fAvg=a=>a.length?a.reduce((s,x)=>s+x,0)/a.length:null;
 const fLastN=(a,n)=>(a||[]).filter(x=>x!=null).slice(-n);
 function fRat(num_,den_,f){const a=[];for(let i=0;i<num_.length;i++){const x=num_[i],y=den_?.[i];a.push(x==null||y==null||y===0?null:f?f(x,y):x/y)}return a}
@@ -1201,7 +1197,6 @@ function fDirect(t){
   return `<div class="box"><h3>Compras y ventas de directivos</h3><p class="sm">Últimos 45 días, operaciones en el mercado de al menos 50.000 $: ${b.length} compra${b.length===1?"":"s"} y ${s.length} venta${s.length===1?"":"s"}. Las compras suelen decir más que las ventas: un directivo puede vender por muchos motivos personales, pero comprar con su dinero normalmente significa confianza.</p>
   <div style="overflow-x:auto"><table><tr><th>Fecha</th><th>Quién</th><th>Cargo</th><th>Operación</th><th>Acciones</th><th>Precio</th><th>Importe</th><th>Cambio en su posición</th></tr>${L.map(x=>`<tr><td>${esc(x.d)}</td><td>${esc(x.w)}</td><td class="sm">${esc(x.r)}</td><td class="${x.k==="P"?"up":"dn"}">${x.k==="P"?"Compra":"Venta"}${x.p?' <span class="sm">· programada</span>':""}</td><td>${fN(x.sh,0)}</td><td>$${num(x.px)}</td><td>${usd(x.v)}</td><td>${dPos(x)}</td></tr>`).join("")}</table></div></div>`;
 }
-/* --- correo electrónico --- */
 async function fEmailSend(f,id){
   const b=document.getElementById(id),bt=f.querySelector("button[type=submit]");
   if(bt){bt.disabled=true;bt.textContent="Enviando…"}
@@ -1249,7 +1244,6 @@ function fEmailTop(n){
   return `<div class="note" id="femt" style="border-color:var(--gold)"><div class="flex"><strong>¿Te está sirviendo? Recibe las alertas por correo</strong><button class="btn" onclick="fStore('ei_hide','1');document.getElementById('femt').remove()">Ahora no</button></div>${fEmailForm("femt")}</div>`;
 }
 
-/* --- cuentas de usuario (Firebase): entrar con Google o con correo y contraseña. Dormido si no hay configuración --- */
 const FB_CFG={
   apiKey: "AIzaSyCM07Dxxbtyh32cDdwrTnCr09pdfXEDRWs",
   authDomain: "equity-intelligence-f02ac.firebaseapp.com",
@@ -1258,7 +1252,7 @@ const FB_CFG={
   messagingSenderId: "313039081250",
   appId: "1:313039081250:web:260e91249ef20f3ab9df7b"
 };
-let FBA=null,FBD=null,FBU=undefined;   /* undefined = aún no sabemos si hay sesión; null = sin sesión */
+let FBA=null,FBD=null,FBU=undefined;
 function fbCargar(){
   if(!FB_CFG||!FB_CFG.apiKey)return;
   const V="10.12.2",base="https://www.gstatic.com/firebasejs/"+V+"/";
@@ -1268,7 +1262,7 @@ function fbCargar(){
     FBA.onAuthStateChanged(async u=>{FBU=u;accBtn();if(u){await accAlEntrar(u);await planLoad(u)}else PLAN="free";accRefresh();if(typeof fHomeRepaint==="function")fHomeRepaint()});
   }).catch(()=>{});
 }
-/* ---------- PLANES: Gratis y Premium ---------- */
+
 let PLAN=null;
 async function planLoad(u){
   PLAN=null;
@@ -1293,16 +1287,20 @@ function planesModal(){
   m.onclick=e=>{if(e.target===m)m.remove()};
   const prem=esPremium();
   const btnGratis=!FBU?`<button class="btn on" type="button" onclick="document.getElementById('planModal').remove();accModal('crear')">Crear cuenta gratis</button>`:`<button class="btn" type="button" disabled>${prem?"Incluido en Premium":"Tu plan actual"}</button>`;
-  const btnPrem=prem?`<button class="btn" type="button" disabled>Tu plan actual: Premium</button>`:`<button class="btn on" id="planBtn" type="button" onclick="planEspera()">Apuntarme a la lista de espera</button>`;
+  
+  // Enlace o botón de pago directo con Stripe para la suscripción mensual
+  const stripeLink="https://buy.stripe.com/test_placeholder"; // URL de pago directo por Stripe
+  const btnPrem=prem?`<button class="btn" type="button" disabled>Tu plan actual: Premium</button>`:`<a class="btn on" style="display:block;text-align:center;text-decoration:none;margin-bottom:8px" href="${stripeLink}" target="_blank" rel="noopener">Suscribirme por 5 € / mes con Stripe</a><button class="btn" id="planBtn" type="button" onclick="planEspera()">Apuntarme a la lista de espera</button>`;
+
   m.innerHTML=`<div class="box" style="max-width:720px;width:100%;margin:0;max-height:92vh;overflow:auto">
   <h3 style="margin-top:0">Planes de Equity Intrinsic</h3>
-  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px">
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;width:100%">
     <div class="box" style="margin:0"><h3 style="margin-top:0">Gratis</h3><p><b style="font-size:22px">0 €</b></p>
       <ul class="sm" style="padding-left:18px;margin:8px 0 12px"><li>Veredicto y valor estimado de cada empresa</li><li>Mercados, noticias y grandes fondos</li><li>Hasta 5 favoritas en todos tus dispositivos</li><li>Guías para aprender y historial público de aciertos</li></ul>${btnGratis}</div>
     <div class="box" style="margin:0;border-color:var(--gold)"><h3 style="margin-top:0">Premium</h3><p><b style="font-size:22px">5 €</b> <span class="sm">al mes</span></p>
       <ul class="sm" style="padding-left:18px;margin:8px 0 12px"><li>Todo lo del plan Gratis</li><li>Estados financieros de 10 años de cada empresa</li><li>Compras y ventas de directivos</li><li>Comparador de empresas</li><li>Favoritas ilimitadas</li><li>Resumen diario por correo, en tu idioma</li><li>Canal de Telegram con avisos de nuevas oportunidades</li></ul>${btnPrem}</div>
   </div>
-  <p class="sm" style="margin-top:12px">Premium abre muy pronto. Apúntate a la lista de espera: ahora no se cobra nada y te avisamos antes de abrir.</p>
+  <p class="sm" style="margin-top:12px">Suscripción mensual gestionada de forma segura por Stripe. Puedes cancelar cuando quieras.</p>
   <p id="planMsg" class="sm"></p>
   <div class="row"><button class="btn" type="button" onclick="document.getElementById('planModal').remove()">Cerrar</button></div></div>`;
   document.body.appendChild(m);
@@ -1312,7 +1310,6 @@ function accRefresh(){
   try{if(vis("vFicha"))ficha();if(vis("vTools"))tools()}catch(e){}
 }
 function accLocked(tit){
-  /* devuelve "" si el apartado está abierto; si no, el aviso para crear la cuenta gratis */
   if(!FB_CFG||!FB_CFG.apiKey)return"";
   if(FBU&&typeof esPremium==="function"&&esPremium())return"";
   if(FBU===undefined||(FBU&&PLAN===null))return `<div class="box"><p class="sm">Comprobando tu cuenta…</p></div>`;
@@ -1344,7 +1341,6 @@ function accPanel(){
 function accSalir(){accOpen=false;FBA.signOut()}
 document.addEventListener("click",e=>{if(accOpen&&!e.target.closest("#accWrap")){accOpen=false;accPanel()}});
 async function accAlEntrar(u){
-  /* une los favoritos de este navegador con los de la cuenta */
   try{
     const ref=FBD.collection("users").doc(u.uid),d=await ref.get(),nube=(d.exists&&Array.isArray(d.data().favs))?d.data().favs:[];
     const mix=[...new Set([...fFavs(),...nube])].slice(0,100);
@@ -1401,7 +1397,7 @@ function accOlvido(){
   if(!e){accMsg("Escribe tu correo arriba y vuelve a pulsar.");return}
   FBA.sendPasswordResetEmail(e).then(()=>accMsg("Te hemos enviado un correo para cambiar la contraseña.",true)).catch(x=>accMsg(accErr(x)));
 }
-/* ---------- MI ESPACIO + ASISTENTE ---------- */
+
 let ESPTAB="resumen";
 function espCuentas(){
   const cu={COMPRAR:0,REVISAR:0,ESPERAR:0,CARO:0},tp={};let tot=0;
@@ -1412,7 +1408,7 @@ function espTab(k){ESPTAB=k;espacioModal(true)}
 function espacioModal(keep){
   if(!FBU){accModal("entrar");return}
   let m=document.getElementById("espModal");if(m&&!keep){m.remove();m=null}
-  if(!m){m=document.createElement("div");m.id="espModal";m.style.cssText="position:fixed;inset:0;background:var(--bg,#0b0f14);z-index:9998;overflow:auto;padding:16px";document.body.appendChild(m)}
+  if(!m){m=document.createElement("div");m.id="espModal";m.style.cssText="position:fixed;inset:0;background:var(--bg,#0b0f14);z-index:9998;overflow:auto;padding:16px;width:100%";document.body.appendChild(m)}
   const S=espCuentas(),prem=esPremium();
   const tabs=[["resumen","Mi espacio"],["favs","Mis favoritos"],["avisos","Mis avisos"],["ajustes","Ajustes"]];
   let body="";
@@ -1440,10 +1436,10 @@ function espacioModal(keep){
     <div class="row"><button class="btn" onclick="document.getElementById('espModal').remove();accSalir()">Cerrar sesión</button></div>
     <p class="sm" style="margin-top:8px">Para borrar tu cuenta y tus datos, escribe al contacto de la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a>.</p></div>`;
   }
-  m.innerHTML=`<div style="max-width:1100px;margin:0 auto"><div class="flex" style="margin-bottom:10px"><h2 style="margin:0">Mi espacio</h2><button class="btn" onclick="document.getElementById('espModal').remove()">Cerrar</button></div>
-  <div class="row" style="flex-wrap:wrap;gap:8px;margin-bottom:12px">${tabs.map(t=>`<button class="btn ${ESPTAB===t[0]?"on":""}" onclick="espTab('${t[0]}')">${t[1]}</button>`).join("")}</div>${body}</div>`;
+  m.innerHTML=`<div style="max-width:1100px;margin:0 auto;width:100%"><div class="flex" style="margin-bottom:10px"><h2 style="margin:0">Mi espacio</h2><button class="btn" onclick="document.getElementById('espModal').remove()">Cerrar</button></div>
+  <div class="row" style="flex-wrap:wrap;gap:8px;margin-bottom:12px;width:100%">${tabs.map(t=>`<button class="btn ${ESPTAB===t[0]?"on":""}" onclick="espTab('${t[0]}')">${t[1]}</button>`).join("")}</div>${body}</div>`;
 }
-/* Asistente virtual */
+
 function asiResp(q){
   const s=q.toLowerCase().trim();
   const tk=(q.toUpperCase().match(/\b[A-Z]{1,5}(?:\.[A-Z])?\b/g)||[]).find(x=>D.v.items?.[x]);
@@ -1473,7 +1469,6 @@ function asiEnviar(){
 
 fbCargar();
 
-/* aviso tras confirmar la suscripción por correo (Brevo redirige aquí con ?suscrito=1) */
 (function(){try{
   if(new URLSearchParams(location.search).get("suscrito")!=="1")return;
   try{localStorage.setItem("ei_sub","1");localStorage.removeItem("ei_pend")}catch(e){}
