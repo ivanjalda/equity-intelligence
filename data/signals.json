@@ -558,5 +558,19 @@
   "verdict": "COMPRAR",
   "price": 5.85,
   "spy": 716.7
+ },
+ {
+  "date": "2026-12-02",
+  "ticker": "RJF",
+  "verdict": "COMPRAR",
+  "price": 162.87,
+  "spy": 739.05
+ },
+ {
+  "date": "2026-12-02",
+  "ticker": "CPA",
+  "verdict": "COMPRAR",
+  "price": 149.81,
+  "spy": 739.05
  }
 ]
