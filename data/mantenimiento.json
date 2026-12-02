@@ -1,8 +1,10 @@
 {
- "fecha": "2026-12-01",
- "hora": "01:56 UTC",
+ "fecha": "2026-12-02",
+ "hora": "02:15 UTC",
  "revisadas": 33,
- "arreglado": [],
+ "arreglado": [
+  "Las valoraciones tenían 4 días: he lanzado el motor."
+ ],
  "pendiente": [
   "Sin análisis en la lista principal: ABBV, BA"
  ],
