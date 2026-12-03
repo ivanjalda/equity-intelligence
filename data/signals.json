@@ -572,5 +572,12 @@
   "verdict": "COMPRAR",
   "price": 149.81,
   "spy": 739.05
+ },
+ {
+  "date": "2026-12-03",
+  "ticker": "HRMY",
+  "verdict": "COMPRAR",
+  "price": 36.17,
+  "spy": 738.86
  }
 ]
