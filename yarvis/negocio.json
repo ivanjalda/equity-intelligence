@@ -1,0 +1,69 @@
+{
+  "version": 1,
+  "repo": "equity-intelligence",
+  "url": "https://ivanjalda.github.io/equity-intelligence/",
+  "nombre": "Equity Intrinsic",
+  "marca": {
+    "nombre": "Equity Intrinsic",
+    "logo": "https://equityintrinsic.com/logo-completo.png",
+    "colores": [
+      "#10131b",
+      "#d4af37",
+      "#089981",
+      "#f23645"
+    ]
+  },
+  "tipo": "suscripcion",
+  "descripcion": "Análisis gratuito del valor intrínseco de acciones de EE. UU., margen de seguridad, salud financiera y grandes fondos para inversores.",
+  "productos": [
+    {
+      "nombre": "Plan Premium / Avisos Premium",
+      "precio": null,
+      "moneda": "USD",
+      "periodo": "mes",
+      "enlace_pago": "https://buy.stripe.com/test_placeholder"
+    }
+  ],
+  "enlaces_pago": [
+    "https://buy.stripe.com/test_placeholder"
+  ],
+  "idiomas": [
+    "es",
+    "en"
+  ],
+  "paises": [
+    "US",
+    "ES"
+  ],
+  "publico": "Inversores particulares interesados en acciones de EE. UU. y análisis fundamental",
+  "llamada_a_la_accion": "Planes",
+  "objetivo_mensual_eur": null,
+  "stripe": {
+    "productos": [],
+    "palabras": [
+      "equity-intelligence"
+    ]
+  },
+  "autonomia": {
+    "mejora_diaria": true,
+    "arreglos_automaticos": true,
+    "cambios_grandes": "pedir_permiso",
+    "publicar_redes": "pedir_permiso"
+  },
+  "motores_propios": [
+    "auditoria.yml",
+    "correo.yml",
+    "engine.yml",
+    "fondos.yml",
+    "insiders.yml",
+    "macro.yml",
+    "mantenimiento.yml",
+    "market-data.yml",
+    "mejora.yml",
+    "noticias.yml",
+    "prueba.yml",
+    "weekly.yml"
+  ],
+  "creada": "2026-12-04",
+  "revisada_por_dueno": false
+}
