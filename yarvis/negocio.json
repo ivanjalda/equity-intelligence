@@ -17,16 +17,14 @@
   "descripcion": "Análisis gratuito del valor intrínseco de acciones de EE. UU., margen de seguridad, salud financiera y grandes fondos para inversores.",
   "productos": [
     {
-      "nombre": "Plan Premium / Avisos Premium",
-      "precio": null,
-      "moneda": "USD",
+      "nombre": "Equity Intrinsic Premium (lista de espera, abre muy pronto)",
+      "precio": 5,
+      "moneda": "EUR",
       "periodo": "mes",
-      "enlace_pago": "https://buy.stripe.com/test_placeholder"
+      "enlace_pago": null
     }
   ],
-  "enlaces_pago": [
-    "https://buy.stripe.com/test_placeholder"
-  ],
+  "enlaces_pago": [],
   "idiomas": [
     "es",
     "en"
@@ -65,5 +63,11 @@
     "weekly.yml"
   ],
   "creada": "2026-12-04",
-  "revisada_por_dueno": false
+  "revisada_por_dueno": false,
+  "planes": {
+    "gratis": "Veredicto y valor estimado, mercados, noticias, grandes fondos, hasta 5 favoritas",
+    "premium": "Estados financieros de 10 años, directivos, comparador, favoritas ilimitadas, resumen diario por correo, avisos por Telegram"
+  },
+  "telegram_personal": "preparado en cloudflare/telegram-worker.js; falta crear el bot con BotFather y desplegarlo (ver autorizaciones)",
+  "nota_legal": "Información general; sin promesa de rentabilidad ni consejo personalizado"
 }
