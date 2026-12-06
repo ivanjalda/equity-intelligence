@@ -1,0 +1,40 @@
+name: Director (informa a YARVIS)
+
+on:
+  schedule:
+    - cron: "11 */3 * * *"   # cada 3 horas
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: director-yarvis
+  cancel-in-progress: false
+
+jobs:
+  director:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Director (solo lectura; escribe yarvis/estado.json)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python yarvis/director.py
+      - name: Guardar solo los archivos del director
+        run: |
+          git config user.name "director-yarvis"
+          git config user.email "director-yarvis@users.noreply.github.com"
+          git add yarvis/estado.json
+          if [ -f yarvis/resultados.json ]; then git add yarvis/resultados.json; fi
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Director: estado para YARVIS"
+          for i in 1 2 3 4 5; do
+            git pull -q --rebase origin "$GITHUB_REF_NAME" && git push -q && break
+            sleep $((i * 7))
+          done
