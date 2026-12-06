@@ -1,0 +1,139 @@
+{
+ "negocio": "Equity Intrinsic",
+ "repo": "equity-intelligence",
+ "director": "comun",
+ "director_version": 1,
+ "actualizado": "2026-12-06T20:16:19+00:00",
+ "dominio": "equityintrinsic.com",
+ "web": {
+  "responde": true,
+  "codigo": 200,
+  "boton_cobro_en_portada": true,
+  "redes_enlazadas": {
+   "instagram": false,
+   "facebook": false,
+   "tiktok": false,
+   "youtube": false,
+   "pinterest": false,
+   "threads": false
+  },
+  "url": "https://equityintrinsic.com/"
+ },
+ "canales": {
+  "stripe": false,
+  "meta": false,
+  "threads": false,
+  "tiktok": false,
+  "youtube": false,
+  "pinterest": false,
+  "bing": false,
+  "amazon": false,
+  "google_merchant": false,
+  "correo": true,
+  "telegram": true
+ },
+ "automatizaciones": {
+  "auditoria.yml": [
+   "30 11 * * 2-6"
+  ],
+  "correo.yml": [
+   "30 8 * * 2-6"
+  ],
+  "director-yarvis.yml": [
+   "11 */3 * * *"
+  ],
+  "engine.yml": [
+   "30 6 * * 2-6"
+  ],
+  "fondos.yml": [
+   "0 5 * * 1"
+  ],
+  "insiders.yml": [
+   "45 8 * * 2-6"
+  ],
+  "macro.yml": [],
+  "mantenimiento.yml": [
+   "15 */6 * * *"
+  ],
+  "market-data.yml": [
+   "0 0 * * *"
+  ],
+  "mejora.yml": [
+   "40 7 * * *"
+  ],
+  "noticias.yml": [
+   "15 */3 * * *"
+  ],
+  "prueba.yml": [
+   "0 6 1 * *"
+  ],
+  "weekly.yml": [
+   "0 3 * * 0"
+  ]
+ },
+ "ejecuciones": {
+  "noticias.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T17:55:33Z",
+   "fallos_recientes": 0
+  },
+  "mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T16:34:10Z",
+   "fallos_recientes": 0
+  },
+  "weekly.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T12:20:01Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T07:27:05Z",
+   "fallos_recientes": 0
+  },
+  "auditoria.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-05T19:26:51Z",
+   "fallos_recientes": 0
+  },
+  "insiders.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-05T17:31:35Z",
+   "fallos_recientes": 0
+  },
+  "correo.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-05T17:24:53Z",
+   "fallos_recientes": 0
+  },
+  "engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-05T16:28:44Z",
+   "fallos_recientes": 0
+  }
+ },
+ "problemas": [],
+ "pendientes": [
+  {
+   "codigo": "meta",
+   "texto": "Falta publicación automática en Instagram y Facebook"
+  },
+  {
+   "codigo": "tiktok",
+   "texto": "Falta publicación automática en TikTok"
+  },
+  {
+   "codigo": "youtube",
+   "texto": "Falta publicación automática en YouTube"
+  },
+  {
+   "codigo": "pinterest",
+   "texto": "Falta publicación automática en Pinterest"
+  },
+  {
+   "codigo": "bing",
+   "texto": "Falta publicación automática en Bing"
+  }
+ ]
+}
