@@ -404,6 +404,10 @@ function homeRender(){
   document.getElementById("hL").innerHTML=`<h3>Noticias de mercado</h3>${noticias("es",14,[adValmont()])}<p class="sm" style="margin-top:8px">Solo mostramos el titular y la fuente. Al pulsar se abre la noticia en el medio original.</p>`;
   document.getElementById("hC").innerHTML=`
   <div class="hero"><h1>El valor de cada empresa,<br><span>calculado con datos oficiales.</span></h1><p>Tres métodos de valoración, salud financiera, grandes fondos y un historial público de aciertos. Sin promesas: con los límites a la vista. Los precios son del último cierre, no en directo.</p><div class="row"><button class="btn on" onclick="vista('term')">Ver el análisis de mercado</button><a class="btn" href="aprender.html">Aprender a leer el análisis</a></div></div>
+  <div class="box" id="homePlanes"><div class="flex"><h3 style="margin:0">Elige tu plan</h3><span class="sm">Información, no asesoramiento personalizado</span></div>
+   <div class="two" style="margin-top:8px"><div class="box" style="margin:0"><strong>Gratis · 0 €</strong><p class="sm" style="margin:6px 0 10px">Veredicto y valor estimado de cada empresa, mercados, noticias, grandes fondos y hasta 5 favoritas.</p>${typeof FBU!=="undefined"&&FBU?"":`<button class="btn on" type="button" onclick="accModal('crear')">Crear cuenta gratis</button>`}</div>
+   <div class="box" style="margin:0;border-color:var(--gold)"><strong>Premium · 5 € al mes</strong><p class="sm" style="margin:6px 0 10px">Estados financieros de 10 años, compras y ventas de directivos, comparador de empresas, favoritas ilimitadas, resumen diario por correo y avisos por Telegram.</p><button class="btn" type="button" onclick="planesModal()">Ver planes y lista de espera</button></div></div>
+   <p class="sm" style="margin:8px 0 0">Premium abre muy pronto. No prometemos rentabilidad: valoramos empresas con datos públicos y mostramos los límites.</p></div>
   <div class="flex" style="margin-bottom:8px"><h3 style="margin:0">Los mercados ahora</h3><span class="sm">Calculado con el horario habitual de cada bolsa</span></div>
   <div class="clocks" id="clocks"></div>
   <p class="sm" style="margin:-4px 0 14px">Incluye los festivos de Nueva York. No incluye los de Madrid, Londres ni Tokio: consulta el calendario oficial de cada bolsa.</p>
@@ -1289,8 +1293,7 @@ function planesModal(){
   const btnGratis=!FBU?`<button class="btn on" type="button" onclick="document.getElementById('planModal').remove();accModal('crear')">Crear cuenta gratis</button>`:`<button class="btn" type="button" disabled>${prem?"Incluido en Premium":"Tu plan actual"}</button>`;
   
   // Enlace o botón de pago directo con Stripe para la suscripción mensual
-  const stripeLink="https://buy.stripe.com/test_placeholder"; // URL de pago directo por Stripe
-  const btnPrem=prem?`<button class="btn" type="button" disabled>Tu plan actual: Premium</button>`:`<a class="btn on" style="display:block;text-align:center;text-decoration:none;margin-bottom:8px" href="${stripeLink}" target="_blank" rel="noopener">Suscribirme por 5 € / mes con Stripe</a><button class="btn" id="planBtn" type="button" onclick="planEspera()">Apuntarme a la lista de espera</button>`;
+  const btnPrem=prem?`<button class="btn" type="button" disabled>Tu plan actual: Premium</button>`:`<button class="btn on" id="planBtn" type="button" onclick="planEspera()">Apuntarme a la lista de espera</button>`;
 
   m.innerHTML=`<div class="box" style="max-width:720px;width:100%;margin:0;max-height:92vh;overflow:auto">
   <h3 style="margin-top:0">Planes de Equity Intrinsic</h3>
@@ -1300,7 +1303,7 @@ function planesModal(){
     <div class="box" style="margin:0;border-color:var(--gold)"><h3 style="margin-top:0">Premium</h3><p><b style="font-size:22px">5 €</b> <span class="sm">al mes</span></p>
       <ul class="sm" style="padding-left:18px;margin:8px 0 12px"><li>Todo lo del plan Gratis</li><li>Estados financieros de 10 años de cada empresa</li><li>Compras y ventas de directivos</li><li>Comparador de empresas</li><li>Favoritas ilimitadas</li><li>Resumen diario por correo, en tu idioma</li><li>Canal de Telegram con avisos de nuevas oportunidades</li></ul>${btnPrem}</div>
   </div>
-  <p class="sm" style="margin-top:12px">Suscripción mensual gestionada de forma segura por Stripe. Puedes cancelar cuando quieras.</p>
+  <p class="sm" style="margin-top:12px">Premium abre muy pronto. Apúntate a la lista de espera: ahora no se cobra nada y te avisamos antes de abrir.</p>
   <p id="planMsg" class="sm"></p>
   <div class="row"><button class="btn" type="button" onclick="document.getElementById('planModal').remove()">Cerrar</button></div></div>`;
   document.body.appendChild(m);
@@ -1429,6 +1432,7 @@ function espacioModal(keep){
     body=`<h3>Mis favoritos (${F.length})</h3>`+(F.length?`<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">${F.map(t=>{const c=calc(t),v=D.v.items[t];return `<div class="m" style="text-align:left;cursor:pointer" onclick="document.getElementById('espModal').remove();fichaIr('${esc(t)}')"><b>${esc(t)}</b> <span class="sm">${esc((v.name||"").slice(0,26))}</span><div class="${c&&c.verdict==="COMPRAR"?"up":""}">${c?esc(VT[c.verdict]||c.verdict):"Sin análisis"}</div></div>`}).join("")}</div>`:`<div class="box"><p class="sm">Aún no tienes favoritos. Abre la ficha de una empresa y pulsa la estrella para guardarla aquí.</p></div>`);
   }else if(ESPTAB==="avisos"){
     body=`<h3>Mis avisos</h3><div class="box"><p class="sm"><b>Telegram:</b> ${prem?(TELEGRAM_URL?`<a href="${esc(TELEGRAM_URL)}" target="_blank" rel="noopener">Unirme al canal de avisos</a>`:"muy pronto"):"es parte del plan Premium"}</p>
+    <p class="sm"><b>Telegram personal:</b> muy pronto. Cada suscriptor recibirá sus avisos en privado.</p>
     <p class="sm"><b>Resumen diario por correo:</b> ${prem?"":"es parte del plan Premium"}</p>
     ${prem&&EMAIL_FORM?`<div id="espEm">${fEmailForm("espEm",FBU.email)}</div>`:`<div class="row"><button class="btn on" onclick="planesModal()">Ver planes</button></div>`}</div>`;
   }else{
@@ -1444,7 +1448,7 @@ function asiResp(q){
   const s=q.toLowerCase().trim();
   const tk=(q.toUpperCase().match(/\b[A-Z]{1,5}(?:\.[A-Z])?\b/g)||[]).find(x=>D.v.items?.[x]);
   if(tk){const c=calc(tk),v=D.v.items[tk];return c?`${tk} (${v.name||""}): ${VT[c.verdict]||c.verdict}. Precio último cierre: ${num(c.p)} $.`+(c.iv?` Valor estimado: ${num(c.iv)} $.`:"")+` <a href="#" onclick="fichaIr('${tk}');return false">Abrir la ficha</a>`:`${tk} está en la lista pero aún no tiene análisis.`}
-  if(/precio|premium|plan|pagar|cuesta|suscri/.test(s))return `Hay dos planes: Gratis (0 €) con todas las valoraciones, y Premium (5 € al mes) con resumen diario por correo y avisos por Telegram. <a href="#" onclick="planesModal();return false">Ver planes</a>`;
+  if(/precio|premium|plan|pagar|cuesta|suscri/.test(s))return `Hay dos planes: Gratis (0 €) con todas las valoraciones, y Premium (5 € al mes, abre muy pronto: puedes apuntarte a la lista de espera) con resumen diario por correo y avisos por Telegram. Es información general, no asesoramiento personalizado. <a href="#" onclick="planesModal();return false">Ver planes</a>`;
   if(/telegram|aviso/.test(s))return "Los avisos por Telegram y el correo diario son parte del plan Premium.";
   if(/correo|email|mail/.test(s))return "El resumen diario por correo es parte del plan Premium.";
   if(/favorit/.test(s))return "Crea una cuenta gratis y pulsa la estrella en la ficha de una empresa. Tus favoritos están en Mi espacio.";
