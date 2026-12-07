@@ -1,0 +1,62 @@
+name: Motores del kit (suscriptores y viralidad)
+
+# Cada día: cuenta suscriptores reales (Brevo), mide qué publicaciones funcionan (viralidad)
+# y deja la línea que carga analitica.js en las páginas (apagada hasta que el dueño la active).
+# Prueba en seco: Actions > este flujo > Run workflow > marcar "seco" (no avisa ni guarda nada).
+on:
+  schedule:
+    - cron: "41 6 * * *"
+  workflow_dispatch:
+    inputs:
+      seco:
+        description: "Prueba en seco: no avisa ni guarda nada"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: kit-c16-diario
+  cancel-in-progress: false
+
+jobs:
+  diario:
+    runs-on: ubuntu-latest
+    env:
+      SECO: ${{ inputs.seco && '1' || '' }}
+      TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+      TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+      TELEGRAM_OWNER_CHAT: ${{ secrets.TELEGRAM_OWNER_CHAT }}
+      BREVO_API_KEY: ${{ secrets.BREVO_API_KEY }}
+      BREVO_LIST_ID: ${{ secrets.BREVO_LIST_ID }}
+      BREVO_LIST_ID_EN: ${{ secrets.BREVO_LIST_ID_EN }}
+      FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+      IG_USER_ID: ${{ secrets.IG_USER_ID }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Pruebas del kit (sin conexión)
+        continue-on-error: true
+        run: python tests/test_kit_motores.py
+      - name: Suscriptores (gratis + Premium)
+        continue-on-error: true
+        run: python scripts/suscriptores.py
+      - name: Viralidad (qué publicaciones funcionan)
+        continue-on-error: true
+        run: python scripts/viralidad.py
+      - name: Analítica con consentimiento (línea que carga analitica.js)
+        if: ${{ true }}
+        continue-on-error: true
+        run: python scripts/inyectar_analitica.py
+      - name: Guardar
+        if: ${{ !inputs.seco }}
+        run: |
+          git config user.name "kit-c16-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet && exit 0
+          git commit -m "Kit de motores: registro diario"
+          for i in 1 2 3; do git pull --rebase --autostash origin main && git push origin HEAD:main && break || sleep 5; done
