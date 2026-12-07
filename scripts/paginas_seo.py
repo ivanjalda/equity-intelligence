@@ -1,0 +1,256 @@
+# -*- coding: utf-8 -*-
+"""Páginas de búsqueda por empresa (ES y EN) con los datos reales de data/valuations.json y data/market-data.json.
+Una página por acción de la lista principal: /valor-intrinseco/AAPL.html y /en/intrinsic-value/AAPL.html,
+más un índice de cada idioma. Pone también las direcciones en sitemap.xml. Información, no asesoramiento."""
+import json, re, html
+from datetime import date
+from pathlib import Path
+
+SITIO = "https://equityintrinsic.com"
+HOY = str(date.today())
+raiz = Path(".")
+V = json.loads((raiz / "data/valuations.json").read_text(encoding="utf-8"))
+M = json.loads((raiz / "data/market-data.json").read_text(encoding="utf-8"))
+ITEMS = V.get("items", {})
+ACT = V.get("updated", "")
+
+lista = []
+for l in (raiz / "tickers.txt").read_text(encoding="utf-8").splitlines():
+    l = l.strip()
+    if not l or l.startswith("#"):
+        continue
+    p = l.split()
+    t = p[0].upper()
+    tipo = p[1].upper() if len(p) > 1 and p[1].upper() in ("ETFS", "COMMODITIES", "BONOS", "ACCIONES") else "ACCIONES"
+    if tipo == "ACCIONES":
+        lista.append(t)
+
+MET = [("dcf", "Flujo de caja descontado", "Discounted cash flow"), ("graham", "Fórmula de Graham", "Graham formula"),
+       ("multiples", "Múltiplos de sectores parecidos", "Peer multiples"), ("pb", "Valor contable", "Book value"),
+       ("gnum", "Número de Graham", "Graham number"), ("ps", "Ventas por acción", "Sales per share")]
+VER = {"COMPRAR": ("Oportunidad según el modelo", "Opportunity per the model"),
+       "REVISAR": ("Barata, pero con datos por revisar", "Cheap, but data to review"),
+       "ESPERAR": ("Mejor esperar", "Better to wait"), "CARO": ("Cara ahora", "Expensive right now")}
+SALUD = {"Sólida": "Strong", "Media": "Fair", "Frágil": "Weak"}
+
+
+def calc(t):
+    v = ITEMS.get(t)
+    m = M.get(t, {})
+    p = m.get("c")
+    if not v or not p:
+        return None
+    ms = [(k, v[k]) for k, _, _ in MET if isinstance(v.get(k), (int, float)) and v[k] > 0]
+    if v.get("assess"):
+        a = v["assess"]
+        return {"p": p, "v": v, "verdict": a.get("verdict"), "iv": None, "mg": None, "ms": ms, "assess": a}
+    if not ms:
+        return None
+    iv = sum(x for _, x in ms) / len(ms)
+    mg = (iv - p) / iv * 100
+    weak = mg >= 25 and v.get("health") == "Frágil"
+    ver = ("REVISAR" if v.get("fiab") == "baja" else "COMPRAR") if (mg >= 25 and not weak) else ("ESPERAR" if mg >= 0 else "CARO")
+    return {"p": p, "v": v, "verdict": ver, "iv": iv, "mg": mg, "ms": ms, "assess": None}
+
+
+def n(x, en, d=2):
+    s = f"{x:,.{d}f}"
+    return s if en else s.replace(",", "X").replace(".", ",").replace("X", ".")
+
+
+def cabecera(en, titulo, desc, canon, alt_es, alt_en, nav_extra=""):
+    rel = "/en/" if en else "/"
+    lang = ('<a href="%s" hreflang="es" onclick="try{localStorage.setItem(\'ei_lang\',\'es\')}catch(e){}">ES</a> | <b>EN</b>' % alt_es) if en else \
+           ('<b>ES</b> | <a href="%s" hreflang="en" onclick="try{localStorage.setItem(\'ei_lang\',\'en\')}catch(e){}">EN</a>' % alt_en)
+    return f'''<!DOCTYPE html>
+<html lang="{'en' if en else 'es'}">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{html.escape(titulo)}</title>
+<meta name="description" content="{html.escape(desc)}">
+<link rel="canonical" href="{SITIO}{canon}">
+<link rel="alternate" hreflang="es" href="{SITIO}{alt_es}">
+<link rel="alternate" hreflang="en" href="{SITIO}{alt_en}">
+<link rel="alternate" hreflang="x-default" href="{SITIO}{alt_es}">
+<link rel="icon" type="image/png" href="/favicon-32.png">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/estilo.css">
+<script src="/tema.js"></script>
+<style>.lang{{font-size:12px;margin-right:10px;color:var(--m);white-space:nowrap}}.lang a{{color:var(--gold);text-decoration:none;font-weight:700}}.lang b{{color:var(--t)}}.tb{{width:100%;border-collapse:collapse;margin:10px 0}}.tb td,.tb th{{border-bottom:1px solid var(--b,#333);padding:8px 6px;text-align:left}}.cta{{display:inline-block;margin:6px 8px 6px 0;padding:10px 16px;border-radius:8px;background:var(--gold,#d4af37);color:#10131b;font-weight:700;text-decoration:none}}</style>
+</head>
+<body class="texto">
+<header class="cab">
+  <a class="marca" href="{rel}"><img src="/icono-48.png" alt="" width="30" height="30"> Equity Intrinsic</a>
+  <div class="acc">
+    <span class="lang" translate="no">{lang}</span>
+    <a class="bt" href="{'/en/learn.html' if en else '/aprender.html'}">{'Learn' if en else 'Aprender'}</a>
+    <a class="bt" href="{'/en/how-it-works.html' if en else '/como-funciona.html'}">{'How it works' if en else 'Cómo funciona'}</a>
+    <a class="bt" href="{rel}">{'← Back to the site' if en else '← Volver a la web'}</a>
+    <button class="bt" type="button" data-tema-btn onclick="cambiarTema()" title="Theme">☀</button>
+  </div>
+</header>
+<main class="pag ancha"><div class="cont">
+'''
+
+
+def pie(en):
+    if en:
+        return '''</div></main>
+<footer class="pie">
+  <p><strong>Information, not financial advice.</strong> Investing involves the risk of losing money. Estimates come from public data and a simplified model; they are not a promise of returns.</p>
+  <p><a href="/en/legal-notice.html">Legal notice</a> <a href="/en/privacy.html">Privacy</a> <a href="/en/cookies.html">Cookies</a> <a href="/en/risk-warning.html">Risk warning</a> <a href="/en/how-it-works.html">How it works</a> <a href="/en/learn.html">Learn</a></p>
+  <p>© Community16 LLC. New Mexico, USA.</p>
+</footer>
+</body>
+</html>
+'''
+    return '''</div></main>
+<footer class="pie">
+  <p><strong>Información, no asesoramiento financiero.</strong> Invertir conlleva riesgo de perder dinero. Las estimaciones salen de datos públicos y un modelo simplificado; no son una promesa de rentabilidad.</p>
+  <p><a href="/aviso-legal.html">Aviso legal</a> <a href="/privacidad.html">Privacidad</a> <a href="/cookies.html">Cookies</a> <a href="/riesgo.html">Aviso de riesgo</a> <a href="/como-funciona.html">Cómo funciona</a> <a href="/aprender.html">Aprender</a></p>
+  <p>© Community16 LLC. Nuevo México, EE. UU.</p>
+</footer>
+</body>
+</html>
+'''
+
+
+def jsonld(en, nombre, t, url, desc):
+    d = {"@context": "https://schema.org", "@graph": [
+        {"@type": "WebPage", "name": nombre, "url": url, "description": desc, "inLanguage": "en" if en else "es",
+         "dateModified": HOY, "publisher": {"@type": "Organization", "name": "Equity Intrinsic", "url": SITIO + "/", "parentOrganization": {"@type": "Organization", "name": "Community16 LLC"}}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Equity Intrinsic", "item": SITIO + ("/en/" if en else "/")},
+            {"@type": "ListItem", "position": 2, "name": "Intrinsic value" if en else "Valor intrínseco", "item": SITIO + ("/en/intrinsic-value/" if en else "/valor-intrinseco/")},
+            {"@type": "ListItem", "position": 3, "name": t, "item": url}]}]}
+    return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>\n"
+
+
+def pagina(t, c, en):
+    v = c["v"]; p = c["p"]; nom = v.get("name") or t
+    ver = VER.get(c["verdict"], ("Sin etiqueta", "No label"))[0 if not en else 1]
+    fecha_p = M.get(t, {}).get("d", "")
+    ruta_es, ruta_en = f"/valor-intrinseco/{t}.html", f"/en/intrinsic-value/{t}.html"
+    canon = ruta_en if en else ruta_es
+    if en:
+        titulo = f"{nom} ({t}) intrinsic value: estimate and margin of safety | Equity Intrinsic"
+        if c["iv"]:
+            desc = f"{t} intrinsic value estimate: ${n(c['iv'], True)} per share against a last close of ${n(p, True)}, from {len(c['ms'])} valuation methods and official SEC accounts. Information, not advice."
+        else:
+            desc = f"{nom} ({t}) valuation read from official SEC accounts and market prices. Information, not advice."
+        h1 = f"{nom} ({t}): intrinsic value estimate"
+    else:
+        titulo = f"Valor intrínseco de {nom} ({t}): estimación y margen de seguridad | Equity Intrinsic"
+        if c["iv"]:
+            desc = f"Estimación del valor intrínseco de {t}: {n(c['iv'], False)} $ por acción frente a un último cierre de {n(p, False)} $, con {len(c['ms'])} métodos y cuentas oficiales de la SEC. Información, no asesoramiento."
+        else:
+            desc = f"Valoración de {nom} ({t}) a partir de cuentas oficiales de la SEC y precios de mercado. Información, no asesoramiento."
+        h1 = f"Valor intrínseco de {nom} ({t}): estimación"
+    o = cabecera(en, titulo, desc, canon, ruta_es, ruta_en)
+    o = o.replace("</head>", jsonld(en, h1, t, SITIO + canon, desc) + "</head>", 1)
+    o += f"<h1>{html.escape(h1)}</h1>\n"
+    if en:
+        o += f"<p>Last close: <b>${n(p, True)}</b>{(' (' + fecha_p + ')') if fecha_p else ''}. Model label: <b>{html.escape(ver)}</b>.</p>\n"
+    else:
+        o += f"<p>Último cierre: <b>{n(p, False)} $</b>{(' (' + fecha_p + ')') if fecha_p else ''}. Etiqueta del modelo: <b>{html.escape(ver)}</b>.</p>\n"
+    if c["iv"]:
+        mg = c["mg"]
+        if en:
+            rel = f"{abs(mg):.0f}% below" if mg >= 0 else f"{abs(mg):.0f}% above"
+            o += f"<p>Average of {len(c['ms'])} methods: <b>${n(c['iv'], True)}</b> per share. The last close sits {rel} that estimate (margin of safety {mg:.0f}%).</p>\n"
+            o += '<table class="tb"><tr><th>Method</th><th>Estimate per share</th></tr>'
+        else:
+            rel = f"un {abs(mg):.0f} % por debajo de" if mg >= 0 else f"un {abs(mg):.0f} % por encima de"
+            o += f"<p>Media de {len(c['ms'])} métodos: <b>{n(c['iv'], False)} $</b> por acción. El último cierre está {rel} esa estimación (margen de seguridad {mg:.0f} %).</p>\n"
+            o += '<table class="tb"><tr><th>Método</th><th>Estimación por acción</th></tr>'
+        nm = {k: (a, b) for k, a, b in MET}
+        for k, x in c["ms"]:
+            o += f"<tr><td>{nm[k][1 if en else 0]}</td><td>{n(x, en)} $</td></tr>" if not en else f"<tr><td>{nm[k][1]}</td><td>${n(x, True)}</td></tr>"
+        o += "</table>\n"
+        esc = v.get("esc")
+        if esc and len(esc) == 3:
+            o += (f"<p>Scenarios (pessimistic / base / optimistic): ${n(esc[0], True)} / ${n(esc[1], True)} / ${n(esc[2], True)}.</p>\n" if en else
+                  f"<p>Escenarios (pesimista / base / optimista): {n(esc[0], False)} $ / {n(esc[1], False)} $ / {n(esc[2], False)} $.</p>\n")
+    elif c["assess"]:
+        a = c["assess"]
+        o += f"<p>{html.escape(a.get('summary', ''))}</p>\n"
+    sal = v.get("health")
+    rat = v.get("ratios") or {}
+    if sal or rat:
+        o += "<h2>" + ("Financial health and key ratios" if en else "Salud financiera y ratios clave") + "</h2>\n<ul>\n"
+        if sal:
+            o += f"<li>{'Financial health' if en else 'Salud financiera'}: <b>{html.escape(SALUD.get(sal, sal) if en else sal)}</b></li>\n"
+        if not en:
+            for k, x in rat.items():
+                o += f"<li>{html.escape(k)}: {html.escape(str(x).replace('.', ','))}</li>\n"
+        else:
+            tr = {"PER": "P/E", "Crecimiento beneficio (5 años)": "Earnings growth (5 years)", "Rentab. flujo de caja libre": "Free cash flow yield"}
+            for k, x in rat.items():
+                o += f"<li>{html.escape(tr.get(k, k))}: {html.escape(str(x).replace(',', '.'))}</li>\n"
+        o += "</ul>\n"
+    if v.get("review"):
+        o += (f"<p>Next scheduled review: {html.escape(v['review'])}.</p>\n" if en else f"<p>Próxima revisión prevista: {html.escape(v['review'])}.</p>\n")
+    if en:
+        o += f'''<h2>How to read this</h2>
+<p>Intrinsic value is an estimate of what a business is worth from its own numbers, not from its daily price. We combine several methods because each has blind spots, and we show the spread so you can see how much they disagree. Our data comes from official SEC filings and market prices; it can be wrong or out of date. This page is general information, not personalized financial advice, and it does not promise any return.</p>
+<p><a class="cta" href="/en/">See the full analysis of {html.escape(t)} and 1,000+ assets</a> <a class="cta" href="/en/how-it-works.html">How it works</a></p>
+<p>Free account: verdict and estimated value of every company, markets, news and up to 5 favorites. Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts.</p>
+<p><a href="/en/intrinsic-value/">All companies</a> · <a href="{ruta_es}">Ver en español</a></p>
+'''
+    else:
+        o += f'''<h2>Cómo leer esto</h2>
+<p>El valor intrínseco es una estimación de lo que vale un negocio por sus propias cifras, no por su precio del día. Combinamos varios métodos porque cada uno tiene puntos ciegos, y mostramos la distancia entre ellos para que veas cuánto discrepan. Los datos salen de las cuentas oficiales de la SEC y de precios de mercado; pueden ser erróneos o estar desfasados. Esta página es información general, no asesoramiento personalizado, y no promete ninguna rentabilidad.</p>
+<p><a class="cta" href="/">Ver el análisis completo de {html.escape(t)} y más de 1.000 activos</a> <a class="cta" href="/como-funciona.html">Cómo funciona</a></p>
+<p>Cuenta gratis: veredicto y valor estimado de cada empresa, mercados, noticias y hasta 5 favoritas. Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram.</p>
+<p><a href="/valor-intrinseco/">Todas las empresas</a> · <a href="{ruta_en}">View in English</a></p>
+'''
+    o += pie(en)
+    return o
+
+
+def indice(en, filas):
+    ruta_es, ruta_en = "/valor-intrinseco/", "/en/intrinsic-value/"
+    canon = ruta_en if en else ruta_es
+    titulo = "Intrinsic value of 130+ U.S. stocks | Equity Intrinsic" if en else "Valor intrínseco de más de 130 acciones de EE. UU. | Equity Intrinsic"
+    desc = ("Intrinsic value estimates for the main U.S. stocks, from official SEC accounts, with margin of safety and financial health. Information, not advice." if en else
+            "Estimaciones del valor intrínseco de las principales acciones de EE. UU., con cuentas oficiales de la SEC, margen de seguridad y salud financiera. Información, no asesoramiento.")
+    o = cabecera(en, titulo, desc, canon, ruta_es, ruta_en)
+    o += f"<h1>{'Intrinsic value of U.S. stocks' if en else 'Valor intrínseco de acciones de EE. UU.'}</h1>\n"
+    o += ("<p>Pick a company to see its estimate, the methods behind it and its financial health. Updated with each daily and weekly data run.</p>\n" if en else
+          "<p>Elige una empresa para ver su estimación, los métodos que la forman y su salud financiera. Se actualiza con cada cálculo diario y semanal.</p>\n")
+    o += '<table class="tb"><tr><th>' + ("Company" if en else "Empresa") + "</th><th>" + ("Last close" if en else "Último cierre") + "</th><th>" + ("Model label" if en else "Etiqueta del modelo") + "</th></tr>\n"
+    for t, nom, c in filas:
+        pre = f"/en/intrinsic-value/{t}.html" if en else f"/valor-intrinseco/{t}.html"
+        pr = f"${n(c['p'], True)}" if en else f"{n(c['p'], False)} $"
+        o += f'<tr><td><a href="{pre}">{html.escape(nom)} ({t})</a></td><td>{pr}</td><td>{html.escape(VER.get(c["verdict"], ("-", "-"))[1 if en else 0])}</td></tr>\n'
+    o += "</table>\n"
+    o += f'<p><a class="cta" href="{"/en/" if en else "/"}">{"Open the full analysis" if en else "Abrir el análisis completo"}</a></p>\n'
+    o += pie(en)
+    return o
+
+
+filas = []
+for t in lista:
+    c = calc(t)
+    if c:
+        filas.append((t, ITEMS[t].get("name") or t, c))
+(raiz / "valor-intrinseco").mkdir(exist_ok=True)
+(raiz / "en/intrinsic-value").mkdir(parents=True, exist_ok=True)
+urls = []
+for t, nom, c in filas:
+    (raiz / f"valor-intrinseco/{t}.html").write_text(pagina(t, c, False), encoding="utf-8")
+    (raiz / f"en/intrinsic-value/{t}.html").write_text(pagina(t, c, True), encoding="utf-8")
+    urls += [f"/valor-intrinseco/{t}.html", f"/en/intrinsic-value/{t}.html"]
+(raiz / "valor-intrinseco/index.html").write_text(indice(False, filas), encoding="utf-8")
+(raiz / "en/intrinsic-value/index.html").write_text(indice(True, filas), encoding="utf-8")
+urls = ["/valor-intrinseco/", "/en/intrinsic-value/"] + urls
+
+# mapa del sitio: se quitan las líneas generadas antes y se ponen las de hoy
+sm = raiz / "sitemap.xml"
+tx = sm.read_text(encoding="utf-8")
+tx = re.sub(r"<url><loc>[^<]*/(?:valor-intrinseco|intrinsic-value)/[^<]*</loc>.*?</url>\n?", "", tx)
+nuevo = "".join(f"<url><loc>{SITIO}{u}</loc><lastmod>{HOY}</lastmod><priority>0.6</priority></url>\n" for u in urls)
+tx = tx.replace("</urlset>", nuevo + "</urlset>")
+sm.write_text(tx, encoding="utf-8")
+print(f"{len(filas)} empresas, {len(urls)} direcciones")
