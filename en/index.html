@@ -23,6 +23,7 @@ function fill(v,nums){var i=0;return v.replace(/\{n(\d*)\}/g,function(m,d){if(d)
 function plur(s){return s.replace(/\{p:(\d+)\|([^|]*)\|([^}]*)\}/g,function(m,n,a,b){return n==="1"?a:b})}
 function has(k){return Object.prototype.hasOwnProperty.call(DICT,k)}
 function whole(seg){
+  if(has(seg))return DICT[seg];
   var nk=norm(seg);
   if(has(nk[0]))return fill(DICT[nk[0]],nk[1]);
   for(var i=0;i<RX.length;i++){if(RX[i][0].test(seg))return plur(seg.replace(RX[i][0],RX[i][1]))}
