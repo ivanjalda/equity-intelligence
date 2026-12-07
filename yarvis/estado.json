@@ -3,12 +3,12 @@
  "repo": "equity-intelligence",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-06T20:16:19+00:00",
+ "actualizado": "2026-12-07T02:30:59+00:00",
  "dominio": "equityintrinsic.com",
  "web": {
   "responde": true,
   "codigo": 200,
-  "boton_cobro_en_portada": true,
+  "boton_cobro_en_portada": false,
   "redes_enlazadas": {
    "instagram": false,
    "facebook": false,
@@ -74,7 +74,17 @@
  "ejecuciones": {
   "noticias.yml": {
    "resultado": "success",
-   "fecha": "2026-12-06T17:55:33Z",
+   "fecha": "2026-12-07T00:18:18Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T20:27:28Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-06T20:16:26Z",
    "fallos_recientes": 0
   },
   "mejora.yml": {
@@ -85,11 +95,6 @@
   "weekly.yml": {
    "resultado": "success",
    "fecha": "2026-12-06T12:20:01Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-06T07:27:05Z",
    "fallos_recientes": 0
   },
   "auditoria.yml": {
@@ -115,6 +120,10 @@
  },
  "problemas": [],
  "pendientes": [
+  {
+   "codigo": "cobro",
+   "texto": "Falta un sistema de cobro"
+  },
   {
    "codigo": "meta",
    "texto": "Falta publicación automática en Instagram y Facebook"
