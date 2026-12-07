@@ -1,0 +1,197 @@
+{
+ "aviso": "Cartera de prueba con dinero FICTICIO. No es dinero real ni asesoramiento financiero.",
+ "reglas": {
+  "capital_inicial_usd": 10000.0,
+  "por_senal_usd": 100.0,
+  "coste_supuesto_pct": 0.1,
+  "reinvertir": false,
+  "mantener": true,
+  "fuente": "data/signals.json"
+ },
+ "fecha": "2026-12-07",
+ "posiciones": 83,
+ "valor_cartera_usd": 10088.01,
+ "beneficio_total_usd": 88.01,
+ "beneficio_total_pct": 0.88,
+ "beneficio_medio_por_posicion_pct": 1.06,
+ "aciertos_pct": 39.8,
+ "ganan_al_sp500_pct": 83.1,
+ "mismo_dinero_en_sp500_usd": -305.52,
+ "perdida_maxima_pct": -0.34,
+ "mejores": [
+  {
+   "ticker": "BRBR",
+   "desde": "2026-11-14",
+   "ret_pct": 58.8
+  },
+  {
+   "ticker": "COLM",
+   "desde": "2026-10-28",
+   "ret_pct": 23.39
+  },
+  {
+   "ticker": "ALSN",
+   "desde": "2026-10-29",
+   "ret_pct": 22.62
+  },
+  {
+   "ticker": "G",
+   "desde": "2026-10-28",
+   "ret_pct": 16.51
+  },
+  {
+   "ticker": "LKQ",
+   "desde": "2026-10-28",
+   "ret_pct": 12.41
+  }
+ ],
+ "peores": [
+  {
+   "ticker": "ODD",
+   "desde": "2026-10-28",
+   "ret_pct": -39.84
+  },
+  {
+   "ticker": "SFM",
+   "desde": "2026-10-28",
+   "ret_pct": -20.17
+  },
+  {
+   "ticker": "NICE",
+   "desde": "2026-11-05",
+   "ret_pct": -20.1
+  },
+  {
+   "ticker": "OTEX",
+   "desde": "2026-10-28",
+   "ret_pct": -17.33
+  },
+  {
+   "ticker": "ADBE",
+   "desde": "2026-10-28",
+   "ret_pct": -12.08
+  }
+ ],
+ "historial": [
+  {
+   "fecha": "2026-12-07",
+   "valor_usd": 10088.01,
+   "aciertos_pct": 39.8,
+   "posiciones": 83
+  }
+ ],
+ "curva": [
+  {
+   "fecha": "2026-10-28",
+   "valor_usd": 9996.72
+  },
+  {
+   "fecha": "2026-10-29",
+   "valor_usd": 9996.61
+  },
+  {
+   "fecha": "2026-10-30",
+   "valor_usd": 10005.62
+  },
+  {
+   "fecha": "2026-11-02",
+   "valor_usd": 9999.11
+  },
+  {
+   "fecha": "2026-11-03",
+   "valor_usd": 9993.58
+  },
+  {
+   "fecha": "2026-11-04",
+   "valor_usd": 10015.32
+  },
+  {
+   "fecha": "2026-11-05",
+   "valor_usd": 10011.76
+  },
+  {
+   "fecha": "2026-11-06",
+   "valor_usd": 10009.42
+  },
+  {
+   "fecha": "2026-11-09",
+   "valor_usd": 10024.43
+  },
+  {
+   "fecha": "2026-11-10",
+   "valor_usd": 10021.27
+  },
+  {
+   "fecha": "2026-11-11",
+   "valor_usd": 10023.38
+  },
+  {
+   "fecha": "2026-11-12",
+   "valor_usd": 10013.83
+  },
+  {
+   "fecha": "2026-11-13",
+   "valor_usd": 10008.97
+  },
+  {
+   "fecha": "2026-11-16",
+   "valor_usd": 10001.6
+  },
+  {
+   "fecha": "2026-11-17",
+   "valor_usd": 10001.76
+  },
+  {
+   "fecha": "2026-11-18",
+   "valor_usd": 10003.34
+  },
+  {
+   "fecha": "2026-11-19",
+   "valor_usd": 9990.22
+  },
+  {
+   "fecha": "2026-11-20",
+   "valor_usd": 10004.75
+  },
+  {
+   "fecha": "2026-11-23",
+   "valor_usd": 10051.29
+  },
+  {
+   "fecha": "2026-11-24",
+   "valor_usd": 10058.91
+  },
+  {
+   "fecha": "2026-11-25",
+   "valor_usd": 10063.9
+  },
+  {
+   "fecha": "2026-11-27",
+   "valor_usd": 10072.2
+  },
+  {
+   "fecha": "2026-11-30",
+   "valor_usd": 10063.67
+  },
+  {
+   "fecha": "2026-12-01",
+   "valor_usd": 10052.0
+  },
+  {
+   "fecha": "2026-12-02",
+   "valor_usd": 10053.63
+  },
+  {
+   "fecha": "2026-12-03",
+   "valor_usd": 10049.85
+  },
+  {
+   "fecha": "2026-12-04",
+   "valor_usd": 10039.69
+  },
+  {
+   "fecha": "2026-12-07",
+   "valor_usd": 10088.01
+  }
+ ]
+}
