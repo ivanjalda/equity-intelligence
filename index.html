@@ -215,8 +215,18 @@ async function init(){
   document.getElementById("q").oninput=()=>lista();
   lista();panel13f();
   window._best=tickers().map(t=>[t,calc(t)]).filter(x=>x[1]&&x[1].verdict==="COMPRAR").sort((a,b)=>rkOf(b[1])-rkOf(a[1]))[0];
-  homeRender();cinta();vista("home");
+  homeRender();cinta();vista("home");abrirDesdeEnlace();
 }
+/* enlaces directos desde las páginas de valor intrínseco: ?t=AAPL abre la ficha, ?cuenta=crear abre el alta gratis, ?planes=1 abre los planes */
+function abrirDesdeEnlace(){try{
+  const q=new URLSearchParams(location.search);let usado=false;
+  const t=(q.get("t")||"").toUpperCase().replace(/[^A-Z0-9.\-]/g,"");
+  if(t&&tickers().includes(t)){fichaIr(t);usado=true}
+  if(q.get("cuenta")==="crear"&&typeof accModal==="function"){accModal("crear");usado=true}
+  else if(q.get("planes")==="1"&&typeof planesModal==="function"){planesModal();usado=true}
+  if(usado)history.replaceState(null,"",location.pathname);
+}catch(e){}}
+
 function mk(id,arr,get,set){const e=document.getElementById(id);e.innerHTML="";arr.forEach(k=>{const b=document.createElement("button");b.className="btn"+(get()===k?" on":"");b.textContent=LBL[k];b.onclick=()=>{set(k);buildFilters();lista();navOn()};e.appendChild(b)})}
 function buildFilters(){mk("fVer",VERS,()=>ver,k=>ver=k);mk("fHor",HORS,()=>hor,k=>hor=k)}
 function toggleCic(){cic=!cic;document.getElementById("fCic").classList.toggle("on",cic);lista()}

@@ -2,7 +2,7 @@
 """Páginas de búsqueda por empresa (ES y EN) con los datos reales de data/valuations.json y data/market-data.json.
 Una página por acción de la lista principal: /valor-intrinseco/AAPL.html y /en/intrinsic-value/AAPL.html,
 más un índice de cada idioma. Pone también las direcciones en sitemap.xml. Información, no asesoramiento."""
-import json, re, html
+import json, re, html, urllib.parse
 from datetime import date
 from pathlib import Path
 
@@ -77,7 +77,7 @@ def cabecera(en, titulo, desc, canon, alt_es, alt_en, nav_extra=""):
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/estilo.css">
 <script src="/tema.js"></script>
-<style>.lang{{font-size:12px;margin-right:10px;color:var(--m);white-space:nowrap}}.lang a{{color:var(--gold);text-decoration:none;font-weight:700}}.lang b{{color:var(--t)}}.tb{{width:100%;border-collapse:collapse;margin:10px 0}}.tb td,.tb th{{border-bottom:1px solid var(--b,#333);padding:8px 6px;text-align:left}}.cta{{display:inline-block;margin:6px 8px 6px 0;padding:10px 16px;border-radius:8px;background:var(--gold,#d4af37);color:#10131b;font-weight:700;text-decoration:none}}</style>
+<style>.lang{{font-size:12px;margin-right:10px;color:var(--m);white-space:nowrap}}.lang a{{color:var(--gold);text-decoration:none;font-weight:700}}.lang b{{color:var(--t)}}.tb{{width:100%;border-collapse:collapse;margin:10px 0}}.tb td,.tb th{{border-bottom:1px solid var(--b,#333);padding:8px 6px;text-align:left}}.cta{{display:inline-block;margin:6px 8px 6px 0;padding:10px 16px;border-radius:8px;background:var(--gold,#d4af37);color:#10131b;font-weight:700;text-decoration:none}}a.cta,.pag a.cta{{color:#10131b}}a.cta2,.pag a.cta2{{background:transparent;color:var(--gold,#d4af37);border:1px solid var(--gold,#d4af37)}}.pag.ancha{{grid-template-columns:minmax(0,1fr);max-width:920px;margin:0 auto}}.planbox{{border:1px solid var(--gold,#d4af37);border-radius:12px;padding:6px 16px 10px;margin:18px 0}}.planbox h2{{margin-top:10px}}</style>
 </head>
 <body class="texto">
 <header class="cab">
@@ -191,18 +191,23 @@ def pagina(t, c, en):
         o += "</ul>\n"
     if v.get("review"):
         o += (f"<p>Next scheduled review: {html.escape(v['review'])}.</p>\n" if en else f"<p>Próxima revisión prevista: {html.escape(v['review'])}.</p>\n")
+    qt = urllib.parse.quote(t)
     if en:
         o += f'''<h2>How to read this</h2>
 <p>Intrinsic value is an estimate of what a business is worth from its own numbers, not from its daily price. We combine several methods because each has blind spots, and we show the spread so you can see how much they disagree. Our data comes from official SEC filings and market prices; it can be wrong or out of date. This page is general information, not personalized financial advice, and it does not promise any return.</p>
-<p><a class="cta" href="/en/">See the full analysis of {html.escape(t)} and 1,000+ assets</a> <a class="cta" href="/en/how-it-works.html">How it works</a></p>
-<p>Free account: verdict and estimated value of every company, markets, news and up to 5 favorites. Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts.</p>
+<div class="planbox"><h2>Follow {html.escape(t)} for free</h2>
+<p>Free account: verdict and estimated value of every company, markets, news and up to 5 favorites.</p>
+<p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/?t={qt}">See the full analysis of {html.escape(t)}</a></p>
+<p class="sm">Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a> · <a href="/en/how-it-works.html">How it works</a></p></div>
 <p><a href="/en/intrinsic-value/">All companies</a> · <a href="{ruta_es}">Ver en español</a></p>
 '''
     else:
         o += f'''<h2>Cómo leer esto</h2>
 <p>El valor intrínseco es una estimación de lo que vale un negocio por sus propias cifras, no por su precio del día. Combinamos varios métodos porque cada uno tiene puntos ciegos, y mostramos la distancia entre ellos para que veas cuánto discrepan. Los datos salen de las cuentas oficiales de la SEC y de precios de mercado; pueden ser erróneos o estar desfasados. Esta página es información general, no asesoramiento personalizado, y no promete ninguna rentabilidad.</p>
-<p><a class="cta" href="/">Ver el análisis completo de {html.escape(t)} y más de 1.000 activos</a> <a class="cta" href="/como-funciona.html">Cómo funciona</a></p>
-<p>Cuenta gratis: veredicto y valor estimado de cada empresa, mercados, noticias y hasta 5 favoritas. Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram.</p>
+<div class="planbox"><h2>Sigue {html.escape(t)} gratis</h2>
+<p>Cuenta gratis: veredicto y valor estimado de cada empresa, mercados, noticias y hasta 5 favoritas.</p>
+<p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/?t={qt}">Ver el análisis completo de {html.escape(t)}</a></p>
+<p class="sm">Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a> · <a href="/como-funciona.html">Cómo funciona</a></p></div>
 <p><a href="/valor-intrinseco/">Todas las empresas</a> · <a href="{ruta_en}">View in English</a></p>
 '''
     o += pie(en)
