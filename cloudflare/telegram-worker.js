@@ -32,6 +32,7 @@ const enviar = (env, chat, texto) => fetch(`https://api.telegram.org/bot${env.BO
 export default {
   async fetch(req, env) {
     const u = new URL(req.url);
+    if (u.pathname === "/evento" || u.pathname === "/resumen") return c16Analitica(req, env, u, env.VINCULOS, "https://equityintrinsic.com");
     if (req.method === "OPTIONS") return new Response(null, { headers: CORS });
     if (req.method !== "POST") return json({ ok: false }, 405);
 
@@ -78,3 +79,50 @@ export default {
     return json({ ok: false }, 404);
   }
 };
+
+// ================= ANALÍTICA ANÓNIMA CON CONSENTIMIENTO (kit Community16) =================
+// Rutas: POST /evento (lo manda analitica.js solo si la persona pulsa «Aceptar») y
+//        GET /resumen?dias=14 (solo con la clave ANALITICA_CLAVE; la lee el motor semanal).
+// Guarda solo contadores por día en el espacio KV que ya tiene este worker (clave "an:AAAA-MM-DD").
+// No guarda IP, ni cookies, ni datos personales, ni el texto que escribe nadie.
+const C16_EVENTOS = ["pagina_vista", "registro", "clic_premium", "pago", "registro_abandonado"];
+const C16_ORIGENES = ["directo", "buscador", "social", "otro", "interno"];
+
+async function c16Analitica(req, env, url, kv, site) {
+  const cors = { "Access-Control-Allow-Origin": site, "Access-Control-Allow-Methods": "POST, GET, OPTIONS", "Access-Control-Allow-Headers": "Content-Type, Authorization" };
+  const fin = (txt, status) => new Response(txt, { status, headers: cors });
+  if (!kv) return fin("sin almacenamiento", 503);
+  if (url.pathname === "/evento" && req.method === "POST") {
+    const origen = req.headers.get("Origin") || "";
+    if (origen !== site && origen !== site.replace("://", "://www.")) return fin("no", 403);
+    let b;
+    try { b = JSON.parse((await req.text()).slice(0, 600)); } catch (e) { return fin("mal", 400); }
+    if (!b || C16_EVENTOS.indexOf(b.e) < 0) return fin("mal", 400);
+    const dia = new Date().toISOString().slice(0, 10), clave = "an:" + dia;
+    let d;
+    try { d = JSON.parse((await kv.get(clave)) || "{}"); } catch (e) { d = {}; }
+    d.e = d.e || {}; d.p = d.p || {}; d.o = d.o || {}; d.c = d.c || {};
+    d.e[b.e] = (d.e[b.e] || 0) + 1;
+    if (b.e === "pagina_vista") {
+      if (/^\/[A-Za-z0-9._~\-\/]{0,119}$/.test(b.p || "") && (d.p[b.p] || Object.keys(d.p).length < 300)) d.p[b.p] = (d.p[b.p] || 0) + 1;
+      if (C16_ORIGENES.indexOf(b.o) >= 0) d.o[b.o] = (d.o[b.o] || 0) + 1;
+      if (/^social-\d{4}-\d{2}-\d{2}$/.test(b.c || "")) d.c[b.c] = (d.c[b.c] || 0) + 1;
+    }
+    await kv.put(clave, JSON.stringify(d), { expirationTtl: 60 * 60 * 24 * 400 });
+    return fin(null, 204);
+  }
+  if (url.pathname === "/resumen" && req.method === "GET") {
+    if (!env.ANALITICA_CLAVE || req.headers.get("Authorization") !== "Bearer " + env.ANALITICA_CLAVE) return fin("no", 403);
+    const n = Math.min(31, Math.max(1, parseInt(url.searchParams.get("dias") || "14", 10) || 14));
+    const dias = {};
+    for (let i = 0; i < n; i++) {
+      const dia = new Date(Date.now() - i * 864e5).toISOString().slice(0, 10);
+      const raw = await kv.get("an:" + dia);
+      if (!raw) continue;
+      let d; try { d = JSON.parse(raw); } catch (e) { continue; }
+      dias[dia] = { eventos: d.e || {}, paginas: d.p || {}, origenes: d.o || {}, campanas: d.c || {} };
+    }
+    return new Response(JSON.stringify({ dias }), { status: 200, headers: { ...cors, "content-type": "application/json" } });
+  }
+  return fin("no", 404);
+}
