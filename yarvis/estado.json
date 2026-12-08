@@ -3,7 +3,7 @@
  "repo": "equity-intelligence",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-08T04:20:43+00:00",
+ "actualizado": "2026-12-08T18:14:15+00:00",
  "dominio": "equityintrinsic.com",
  "web": {
   "responde": true,
@@ -44,6 +44,9 @@
   ],
   "engine.yml": [
    "30 6 * * 2-6"
+  ],
+  "enlaces.yml": [
+   "25 9 * * *"
   ],
   "fondos.yml": [
    "0 5 * * 1"
@@ -87,6 +90,31 @@
   ]
  },
  "ejecuciones": {
+  "enlaces.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T15:55:13Z",
+   "fallos_recientes": 0
+  },
+  "tesoreria.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T07:53:35Z",
+   "fallos_recientes": 0
+  },
+  "social-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T06:06:06Z",
+   "fallos_recientes": 0
+  },
+  "noticias.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T04:25:46Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-08T04:20:49Z",
+   "fallos_recientes": 0
+  },
   "mantenimiento.yml": {
    "resultado": "success",
    "fecha": "2026-12-08T01:56:10Z",
@@ -102,11 +130,6 @@
    "fecha": "2026-12-07T20:58:46Z",
    "fallos_recientes": 0
   },
-  "tesoreria.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-07T18:19:42Z",
-   "fallos_recientes": 0
-  },
   "motores-diarios.yml": {
    "resultado": "success",
    "fecha": "2026-12-07T18:06:26Z",
@@ -115,16 +138,6 @@
   "fondos.yml": {
    "resultado": "success",
    "fecha": "2026-12-07T16:33:51Z",
-   "fallos_recientes": 0
-  },
-  "noticias.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-07T13:33:54Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-07T13:12:22Z",
    "fallos_recientes": 0
   }
  },
