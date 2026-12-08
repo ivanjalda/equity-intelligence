@@ -8,7 +8,7 @@ from pathlib import Path
 
 SITIO = "https://equityintrinsic.com"
 tx = Path("sitemap.xml").read_text(encoding="utf-8")
-urls = re.findall(r"<loc>([^<]+)</loc>", tx)[:600]
+urls = re.findall(r"<loc>([^<]+)</loc>", tx)[:1500]
 
 
 def probar(u):
@@ -22,7 +22,7 @@ def probar(u):
         return u, 0
 
 
-with ThreadPoolExecutor(8) as ex:
+with ThreadPoolExecutor(12) as ex:
     res = list(ex.map(probar, urls))
 rotas = [{"url": u, "estado": s} for u, s in res if s != 200]
 out = {"fecha": datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC"), "total": len(res),
