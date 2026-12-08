@@ -1296,6 +1296,7 @@ async function planEspera(){
     const b=document.getElementById("planBtn");if(b){b.disabled=true;b.textContent="Ya estás en la lista de espera"}
   }catch(e){if(m){m.textContent="No hemos podido apuntarte ahora. Inténtalo de nuevo en unos minutos.";m.className="sm dn"}}
 }
+const EI_PAGO_PREMIUM=""; // enlace de pago de Stripe de Premium: lo pone el dueño (autorizaciones), nunca se inventa
 function planesModal(){
   let m=document.getElementById("planModal");if(m)m.remove();
   m=document.createElement("div");m.id="planModal";m.style.cssText="position:fixed;inset:0;background:rgba(0,0,0,.6);z-index:9999;display:flex;align-items:center;justify-content:center;padding:16px";
@@ -1304,7 +1305,13 @@ function planesModal(){
   const btnGratis=!FBU?`<button class="btn on" type="button" onclick="document.getElementById('planModal').remove();accModal('crear')">Crear cuenta gratis</button>`:`<button class="btn" type="button" disabled>${prem?"Incluido en Premium":"Tu plan actual"}</button>`;
   
   // Enlace o botón de pago directo con Stripe para la suscripción mensual
-  const btnPrem=prem?`<button class="btn" type="button" disabled>Tu plan actual: Premium</button>`:`<button class="btn on" id="planBtn" type="button" onclick="planEspera()">Apuntarme a la lista de espera</button>`;
+  // Motor 8: si el dueño autoriza un enlace de pago de Stripe, va en EI_PAGO_PREMIUM y el botón cobra con la cuenta
+  // (client_reference_id = uid) para que el aviso firmado active Premium solo. Vacío = lista de espera, como hasta ahora.
+  const pagoUrl=(typeof EI_PAGO_PREMIUM==="string"&&/^https:\/\/(buy|checkout)\.stripe\.com\//.test(EI_PAGO_PREMIUM))?EI_PAGO_PREMIUM:"";
+  const btnPrem=prem?`<button class="btn" type="button" disabled>Tu plan actual: Premium</button>`
+    :(pagoUrl&&FBU)?`<a class="btn on" id="planBtn" href="${pagoUrl}?client_reference_id=${encodeURIComponent(FBU.uid)}${FBU.email?"&prefilled_email="+encodeURIComponent(FBU.email):""}" rel="noopener">Hazte Premium</a>`
+    :pagoUrl?`<button class="btn on" id="planBtn" type="button" onclick="document.getElementById('planModal').remove();accModal('crear')">Crea tu cuenta para hacerte Premium</button>`
+    :`<button class="btn on" id="planBtn" type="button" onclick="planEspera()">Apuntarme a la lista de espera</button>`;
 
   m.innerHTML=`<div class="box" style="max-width:720px;width:100%;margin:0;max-height:92vh;overflow:auto">
   <h3 style="margin-top:0">Planes de Equity Intrinsic</h3>
