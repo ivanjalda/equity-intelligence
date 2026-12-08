@@ -217,7 +217,7 @@ def pagina(t, c, en):
 def indice(en, filas):
     ruta_es, ruta_en = "/valor-intrinseco/", "/en/intrinsic-value/"
     canon = ruta_en if en else ruta_es
-    titulo = "Intrinsic value of 130+ U.S. stocks | Equity Intrinsic" if en else "Valor intrínseco de más de 130 acciones de EE. UU. | Equity Intrinsic"
+    titulo = f"Intrinsic value of {len(filas)} U.S. stocks | Equity Intrinsic" if en else f"Valor intrínseco de {len(filas)} acciones de EE. UU. | Equity Intrinsic"
     desc = ("Intrinsic value estimates for the main U.S. stocks, from official SEC accounts, with margin of safety and financial health. Information, not advice." if en else
             "Estimaciones del valor intrínseco de las principales acciones de EE. UU., con cuentas oficiales de la SEC, margen de seguridad y salud financiera. Información, no asesoramiento.")
     o = cabecera(en, titulo, desc, canon, ruta_es, ruta_en)
@@ -236,10 +236,25 @@ def indice(en, filas):
 
 
 filas = []
+vistos = set()
 for t in lista:
     c = calc(t)
     if c:
         filas.append((t, ITEMS[t].get("name") or t, c))
+        vistos.add(t)
+extra = []
+for t, v in ITEMS.items():
+    if t in vistos or not re.fullmatch(r"[A-Z]{1,5}(\.[A-Z])?", t):
+        continue
+    m = M.get(t, {})
+    if (m.get("type") or v.get("type")) != "ACCIONES" or v.get("fiab") == "baja" or not (m.get("c") or 0) >= 2:
+        continue
+    c = calc(t)
+    if c:
+        extra.append(((m.get("c") or 0) * (m.get("v") or 0), t, v.get("name") or t, c))
+extra.sort(reverse=True)
+for _, t, nom, c in extra[:450]:
+    filas.append((t, nom, c))
 (raiz / "valor-intrinseco").mkdir(exist_ok=True)
 (raiz / "en/intrinsic-value").mkdir(parents=True, exist_ok=True)
 urls = []
