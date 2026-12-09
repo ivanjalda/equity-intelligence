@@ -10,10 +10,10 @@ Fecha: 2026-12-09 · Para: ALTAIR
 
 ## 2. Las 5 acciones principales para ALTAIR
 
-1. [VENTAS] 507 páginas con contenido no llevan a ningún botón de conversión (lista en propuestas/cro/paginas_sin_cta.md).
-2. [VENTAS] Crear página para «valor intrínseco de una acción» (es): hoy la mejor es valor-intrinseco/index.html y solo cubre 66 %.
-3. [VENTAS] Crear página para «margen de seguridad en inversión» (es): hoy la mejor es valor-intrinseco/ZTS.html y solo cubre 66 %.
-4. [VENTAS] Crear página para «acciones infravaloradas» (es): hoy la mejor es valor-intrinseco/index.html y solo cubre 50 %.
+1. [VENTAS] Crear página para «valor intrínseco de una acción» (es): hoy la mejor es valor-intrinseco/index.html y solo cubre 66 %.
+2. [VENTAS] Crear página para «margen de seguridad en inversión» (es): hoy la mejor es valor-intrinseco/ZTS.html y solo cubre 66 %.
+3. [VENTAS] Crear página para «acciones infravaloradas» (es): hoy la mejor es valor-intrinseco/index.html y solo cubre 50 %.
+4. [VENTAS] 507 páginas con contenido no llevan a ningún botón de conversión (lista en propuestas/cro/paginas_sin_cta.md).
 5. [VENTAS] Reescribir 1004 títulos (propuestas en propuestas/titulos_ctr.md).
 
 ## 3. Lo que necesita al dueño
@@ -22,8 +22,8 @@ Fecha: 2026-12-09 · Para: ALTAIR
 
 ## 4. Estado de los motores nuevos
 
-- Ejecutados hoy: 76 · bien: 74 · con aviso: 2 · con error: 0
-- Con aviso: q34_enlaces_externos, q36_cadena_ia
+- Ejecutados hoy: 76 · bien: 75 · con aviso: 1 · con error: 0
+- Con aviso: q36_cadena_ia
 - Cambios aplicados hoy en la web (seguros, sin tocar precios ni pagos): 0
 
 ## 5. Autoaprendizaje
