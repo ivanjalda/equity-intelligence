@@ -1,0 +1,3249 @@
+{
+ "date": "2026-12-09",
+ "disclaimer": {
+  "en": "These are not the investors; it's our reading of their published methods. Not investment advice.",
+  "es": "No son los inversores: es nuestra lectura de sus métodos publicados. No es asesoramiento de inversión."
+ },
+ "featured": "QCOM",
+ "generated": "2026-12-09T13:52:00+00:00",
+ "methods": [
+  {
+   "id": "buffett",
+   "monogram": "WB",
+   "name": {
+    "en": "Buffett method",
+    "es": "Método Buffett"
+   }
+  },
+  {
+   "id": "graham",
+   "monogram": "BG",
+   "name": {
+    "en": "Graham method",
+    "es": "Método Graham"
+   }
+  },
+  {
+   "id": "lynch",
+   "monogram": "PL",
+   "name": {
+    "en": "Lynch method",
+    "es": "Método Lynch"
+   }
+  },
+  {
+   "id": "munger",
+   "monogram": "CM",
+   "name": {
+    "en": "Munger method",
+    "es": "Método Munger"
+   }
+  },
+  {
+   "id": "fisher",
+   "monogram": "PF",
+   "name": {
+    "en": "Fisher method",
+    "es": "Método Fisher"
+   }
+  },
+  {
+   "id": "greenblatt",
+   "monogram": "JG",
+   "name": {
+    "en": "Greenblatt method (Magic Formula)",
+    "es": "Método Greenblatt (fórmula mágica)"
+   }
+  },
+  {
+   "id": "templeton",
+   "monogram": "JT",
+   "name": {
+    "en": "Templeton method",
+    "es": "Método Templeton"
+   }
+  },
+  {
+   "id": "klarman",
+   "monogram": "SK",
+   "name": {
+    "en": "Klarman method",
+    "es": "Método Klarman"
+   }
+  },
+  {
+   "id": "bogle",
+   "monogram": "JB",
+   "name": {
+    "en": "Bogle method",
+    "es": "Método Bogle"
+   }
+  },
+  {
+   "id": "dreman",
+   "monogram": "DD",
+   "name": {
+    "en": "Dreman method",
+    "es": "Método Dreman"
+   }
+  },
+  {
+   "id": "oneil",
+   "monogram": "WO",
+   "name": {
+    "en": "O'Neil method (CAN SLIM)",
+    "es": "Método O'Neil (CAN SLIM)"
+   }
+  },
+  {
+   "id": "piotroski",
+   "monogram": "JP",
+   "name": {
+    "en": "Piotroski F-score",
+    "es": "Puntuación F de Piotroski"
+   }
+  },
+  {
+   "id": "dorsey",
+   "monogram": "PD",
+   "name": {
+    "en": "Dorsey / Morningstar moat",
+    "es": "Foso de Dorsey / Morningstar"
+   }
+  }
+ ],
+ "selection": [
+  "JNJ",
+  "PEP",
+  "MA",
+  "XOM",
+  "WMT",
+  "COST",
+  "HD",
+  "LLY",
+  "MCD",
+  "DIS",
+  "CRM",
+  "ORCL",
+  "CSCO",
+  "MRK",
+  "ABBV",
+  "PFE",
+  "T",
+  "VZ",
+  "AVGO",
+  "QCOM"
+ ],
+ "skipped": {
+  "BRK.B": "9 methods without enough data",
+  "CPA": "7 methods without enough data",
+  "DOW": "7 methods without enough data",
+  "EMB": "no SEC annual statements in the site data",
+  "F": "8 methods without enough data",
+  "INTC": "7 methods without enough data",
+  "LYB": "7 methods without enough data",
+  "RJF": "8 methods without enough data"
+ },
+ "stocks": {
+  "ABBV": {
+   "consensus": {
+    "en": "Good company, demanding price",
+    "es": "Buena empresa, precio exigente"
+   },
+   "fiscal_year": "FY2025",
+   "fiscal_year_end": "2025-12-31",
+   "name": "Abbvie Inc.",
+   "price": 289.37,
+   "price_date": "2026-12-07",
+   "sources": {
+    "S1": {
+     "date": "2026-02-20",
+     "url": "https://www.sec.gov/Archives/edgar/data/1551152/000155115226000008/",
+     "url2": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001551152.json"
+    },
+    "S2": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/market-data.json"
+    },
+    "S3": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/history/ABBV.json"
+    }
+   },
+   "tally": {
+    "AGAINST": 5,
+    "FOR": 2,
+    "WAIT": 6,
+    "insufficient": 3
+   },
+   "verdicts": [
+    {
+     "id": "buffett",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: no intrinsic value to compare the price with",
+      "es": "datos insuficientes: no hay valor intrínseco con el que comparar el precio"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "graham",
+     "insufficient": false,
+     "reason": {
+      "en": "Fails the price-to-value test (no positive earnings or book value); 2 of 5 tests passed",
+      "es": "No pasa la prueba precio-valor (sin beneficio o valor contable positivos); 2 de 5 pruebas superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "lynch",
+     "insufficient": false,
+     "reason": {
+      "en": "EPS is not growing (-3% a year over 5 years) while P/E is 122.6x",
+      "es": "El BPA no crece (-3 % al año en 5 años) con un PER de 122,6x"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "munger",
+     "insufficient": false,
+     "reason": {
+      "en": "Wonderful business (ROIC 18%, cash margin 29%) at a fair price: cash yield 3.5%",
+      "es": "Negocio excelente (ROIC 18 %, margen de caja 29 %) a precio razonable: rentabilidad de caja 3,5 %"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "fisher",
+     "insufficient": false,
+     "reason": {
+      "en": "Partial fit: revenue 6% a year, operating margin 25%; 2 of 4 tests passed",
+      "es": "Encaje parcial: ingresos 6 % al año, margen operativo 25 %; 2 de 4 pruebas superadas"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "greenblatt",
+     "insufficient": false,
+     "reason": {
+      "en": "Earnings yield 2.6% is too low for the formula (return on capital 268%)",
+      "es": "La rentabilidad del beneficio 2,6 % es demasiado baja para la fórmula (rentabilidad del capital 268 %)"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "templeton",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 122.6x is 399% above its own median 24.6x: priced with optimism",
+      "es": "PER 122,6x, un 399 % por encima de su mediana 24,6x: cotiza con optimismo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "klarman",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: no discounted-cash-flow value or bearish scenario on the site for this stock",
+      "es": "datos insuficientes: la web no tiene valor por flujo descontado o escenario bajista para esta acción"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "bogle",
+     "insufficient": false,
+     "reason": {
+      "en": "Default is the index fund: stock 19.5% a year vs index 9.7% over 5 years is not clearly exceptional",
+      "es": "Por defecto, el fondo indexado: acción 19,5 % al año frente a índice 9,7 % en 5 años no es claramente excepcional"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dreman",
+     "insufficient": false,
+     "reason": {
+      "en": "The market loves it: P/E 122.6x is far from a contrarian price (15 or less)",
+      "es": "El mercado la adora: el PER 122,6x está lejos de un precio contrarian (15 o menos)"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "oneil",
+     "insufficient": false,
+     "reason": {
+      "en": "3 of 6 CAN SLIM tests pass: a partial leader",
+      "es": "3 de 6 pruebas CAN SLIM superadas: líder parcial"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "piotroski",
+     "insufficient": false,
+     "reason": {
+      "en": "F-score 8 of 9: improving finances (ROA 3.1%, cash flow above profit)",
+      "es": "F-score 8 de 9: finanzas que mejoran (ROA 3,1 %, caja por encima del beneficio)"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "dorsey",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: moat evidence is strong (4 of 5) but there is no intrinsic value to compare the price with",
+      "es": "datos insuficientes: la evidencia de foso es fuerte (4 de 5) pero no hay valor intrínseco con el que comparar el precio"
+     },
+     "verdict": "WAIT"
+    }
+   ]
+  },
+  "AVGO": {
+   "consensus": {
+    "en": "More doubts than support",
+    "es": "Más dudas que apoyos"
+   },
+   "fiscal_year": "FY2025",
+   "fiscal_year_end": "2025-11-02",
+   "name": "Broadcom Inc.",
+   "price": 310.22,
+   "price_date": "2026-12-07",
+   "sources": {
+    "S1": {
+     "date": "2025-12-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/",
+     "url2": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001730168.json"
+    },
+    "S2": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/market-data.json"
+    },
+    "S3": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/history/AVGO.json"
+    },
+    "S4": {
+     "date": "2026-12-08",
+     "url": "https://equityintrinsic.com/data/valuations.json"
+    }
+   },
+   "tally": {
+    "AGAINST": 6,
+    "FOR": 1,
+    "WAIT": 6,
+    "insufficient": 5
+   },
+   "verdicts": [
+    {
+     "id": "buffett",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: fewer than 3 of the 4 quality tests can be computed",
+      "es": "datos insuficientes: no se pueden calcular al menos 3 de las 4 pruebas de calidad"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "graham",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $310.22 is above the Graham number $42.40: P/E x P/B = 1,204.4x vs 22.5 limit; 1 of 4 tests passed",
+      "es": "Precio 310,22 $ por encima del número de Graham 42,40 $: PER x P/VC = 1.204,4x frente al límite de 22,5; 1 de 4 pruebas superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "lynch",
+     "insufficient": false,
+     "reason": {
+      "en": "EPS is not growing (-6% a year over 5 years) while P/E is 65.0x",
+      "es": "El BPA no crece (-6 % al año en 5 años) con un PER de 65,0x"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "munger",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: return on invested capital cannot be computed",
+      "es": "datos insuficientes: no se puede calcular la rentabilidad del capital invertido"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "fisher",
+     "insufficient": false,
+     "reason": {
+      "en": "Revenue grows 22% a year with 40% operating margin that is holding; 5 of 5 growth tests passed",
+      "es": "Los ingresos crecen 22 % al año con margen operativo de 40 % que se mantiene; 5 de 5 pruebas de crecimiento superadas"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "greenblatt",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: earnings yield or return on capital cannot be computed from the filing",
+      "es": "datos insuficientes: no se puede calcular la rentabilidad del beneficio o del capital con el informe presentado"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "templeton",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 65.0x is 1,013% above its own median 5.8x: priced with optimism",
+      "es": "PER 65,0x, un 1.013 % por encima de su mediana 5,8x: cotiza con optimismo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "klarman",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $310.22 is 767% above even the conservative value $35.77: no margin of safety",
+      "es": "Precio 310,22 $, un 767 % por encima incluso del valor conservador 35,77 $: sin margen de seguridad"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "bogle",
+     "insufficient": false,
+     "reason": {
+      "en": "Default is the index fund: stock 40.9% a year vs index 9.7% over 5 years is not clearly exceptional",
+      "es": "Por defecto, el fondo indexado: acción 40,9 % al año frente a índice 9,7 % en 5 años no es claramente excepcional"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dreman",
+     "insufficient": false,
+     "reason": {
+      "en": "The market loves it: P/E 65.0x is far from a contrarian price (15 or less)",
+      "es": "El mercado la adora: el PER 65,0x está lejos de un precio contrarian (15 o menos)"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "oneil",
+     "insufficient": false,
+     "reason": {
+      "en": "Only 1 of 6 CAN SLIM tests pass: growth or leadership is missing",
+      "es": "Solo 1 de 6 pruebas CAN SLIM superadas: falta crecimiento o liderazgo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "piotroski",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: only 5 of the 9 tests can be computed",
+      "es": "datos insuficientes: solo se pueden calcular 5 de las 9 pruebas"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dorsey",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: fewer than 4 of the 5 moat tests can be computed",
+      "es": "datos insuficientes: no se pueden calcular al menos 4 de las 5 pruebas de foso"
+     },
+     "verdict": "WAIT"
+    }
+   ]
+  },
+  "COST": {
+   "consensus": {
+    "en": "More doubts than support",
+    "es": "Más dudas que apoyos"
+   },
+   "fiscal_year": "FY2026",
+   "fiscal_year_end": "2026-08-30",
+   "name": "Costco Wholesale Corp /New",
+   "price": 1096.73,
+   "price_date": "2026-12-07",
+   "sources": {
+    "S1": {
+     "date": "2026-10-07",
+     "url": "https://www.sec.gov/Archives/edgar/data/909832/000090983226000093/",
+     "url2": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000909832.json"
+    },
+    "S2": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/market-data.json"
+    },
+    "S3": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/history/COST.json"
+    },
+    "S4": {
+     "date": "2026-12-08",
+     "url": "https://equityintrinsic.com/data/valuations.json"
+    }
+   },
+   "tally": {
+    "AGAINST": 7,
+    "FOR": 1,
+    "WAIT": 5,
+    "insufficient": 0
+   },
+   "verdicts": [
+    {
+     "id": "buffett",
+     "insufficient": false,
+     "reason": {
+      "en": "Strong record (ROE 26%) but price 96% above intrinsic value $559",
+      "es": "Buen historial (ROE 26 %) pero precio 96 % por encima del valor intrínseco 559 $"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "graham",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $1,096.73 is above the Graham number $193.99: P/E x P/B = 719.2x vs 22.5 limit; 3 of 5 tests passed",
+      "es": "Precio 1.096,73 $ por encima del número de Graham 193,99 $: PER x P/VC = 719,2x frente al límite de 22,5; 3 de 5 pruebas superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "lynch",
+     "insufficient": false,
+     "reason": {
+      "en": "Grows 13% a year but P/E is 52.8x (PEG 4.07x): pays too much for growth",
+      "es": "Crece 13 % al año pero el PER es 52,8x (PEG 4,07x): se paga demasiado por el crecimiento"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "munger",
+     "insufficient": false,
+     "reason": {
+      "en": "Wonderful business (ROIC 39%) but cash yield is only 1.9%, about 52 years of cash flow",
+      "es": "Negocio excelente (ROIC 39 %) pero la rentabilidad de caja es solo 1,9 %, unos 52 años de caja"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "fisher",
+     "insufficient": false,
+     "reason": {
+      "en": "Growth too low or margin too thin: revenue 9.1% a year, operating margin 3.9%",
+      "es": "Crecimiento demasiado bajo o margen demasiado estrecho: ingresos 9,1 % al año, margen operativo 3,9 %"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "greenblatt",
+     "insufficient": false,
+     "reason": {
+      "en": "Earnings yield 2.5% is too low for the formula (return on capital 33%)",
+      "es": "La rentabilidad del beneficio 2,5 % es demasiado baja para la fórmula (rentabilidad del capital 33 %)"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "templeton",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 52.8x is 38% above its own median 38.4x: priced with optimism",
+      "es": "PER 52,8x, un 38 % por encima de su mediana 38,4x: cotiza con optimismo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "klarman",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $1,096.73 is 138% above even the conservative value $461.60: no margin of safety",
+      "es": "Precio 1.096,73 $, un 138 % por encima incluso del valor conservador 461,60 $: sin margen de seguridad"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "bogle",
+     "insufficient": false,
+     "reason": {
+      "en": "Default is the index fund: stock 15.7% a year vs index 9.7% over 5 years is not clearly exceptional",
+      "es": "Por defecto, el fondo indexado: acción 15,7 % al año frente a índice 9,7 % en 5 años no es claramente excepcional"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dreman",
+     "insufficient": false,
+     "reason": {
+      "en": "The market loves it: P/E 52.8x is far from a contrarian price (15 or less)",
+      "es": "El mercado la adora: el PER 52,8x está lejos de un precio contrarian (15 o menos)"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "oneil",
+     "insufficient": false,
+     "reason": {
+      "en": "3 of 6 CAN SLIM tests pass: a partial leader",
+      "es": "3 de 6 pruebas CAN SLIM superadas: líder parcial"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "piotroski",
+     "insufficient": false,
+     "reason": {
+      "en": "F-score 7 of 8: improving finances (ROA 12.0%, cash flow above profit)",
+      "es": "F-score 7 de 8: finanzas que mejoran (ROA 12,0 %, caja por encima del beneficio)"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "dorsey",
+     "insufficient": false,
+     "reason": {
+      "en": "Wide-moat evidence (4 of 5 tests) but price is 96% above value $559",
+      "es": "Evidencia de foso amplio (4 de 5 pruebas) pero el precio está un 96 % por encima del valor 559 $"
+     },
+     "verdict": "WAIT"
+    }
+   ]
+  },
+  "CRM": {
+   "consensus": {
+    "en": "Mixed table: no clear consensus",
+    "es": "Mesa dividida: sin consenso claro"
+   },
+   "fiscal_year": "FY2026",
+   "fiscal_year_end": "2026-01-31",
+   "name": "Salesforce, Inc.",
+   "price": 180.21,
+   "price_date": "2026-12-07",
+   "sources": {
+    "S1": {
+     "date": "2026-03-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000060/",
+     "url2": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001108524.json"
+    },
+    "S2": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/market-data.json"
+    },
+    "S3": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/history/CRM.json"
+    },
+    "S4": {
+     "date": "2026-12-08",
+     "url": "https://equityintrinsic.com/data/valuations.json"
+    }
+   },
+   "tally": {
+    "AGAINST": 3,
+    "FOR": 3,
+    "WAIT": 7,
+    "insufficient": 1
+   },
+   "verdicts": [
+    {
+     "id": "buffett",
+     "insufficient": false,
+     "reason": {
+      "en": "Strong record (ROE 13%, debt 1.4x years of profit) and price 20% below intrinsic value",
+      "es": "Buen historial (ROE 13 %, deuda de 1,4x años de beneficio) y precio 20 % por debajo del valor intrínseco"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "graham",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $180.21 is above the Graham number $104.20: P/E x P/B = 67.3x vs 22.5 limit; 2 of 4 tests passed",
+      "es": "Precio 180,21 $ por encima del número de Graham 104,20 $: PER x P/VC = 67,3x frente al límite de 22,5; 2 de 4 pruebas superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "lynch",
+     "insufficient": false,
+     "reason": {
+      "en": "Grows 12% a year with P/E 23.1x (PEG 1.89x): fairly priced, not a bargain",
+      "es": "Crece 12 % al año con PER 23,1x (PEG 1,89x): precio justo, no una ganga"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "munger",
+     "insufficient": false,
+     "reason": {
+      "en": "Decent but not outstanding: ROIC 6%, 3 of 4 quality tests passed",
+      "es": "Correcta pero no sobresaliente: ROIC 6 %, 3 de 4 pruebas de calidad superadas"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "fisher",
+     "insufficient": false,
+     "reason": {
+      "en": "Revenue grows 14% a year with 20% operating margin that is holding; 5 of 5 growth tests passed",
+      "es": "Los ingresos crecen 14 % al año con margen operativo de 20 % que se mantiene; 5 de 5 pruebas de crecimiento superadas"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "greenblatt",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: earnings yield or return on capital cannot be computed from the filing",
+      "es": "datos insuficientes: no se puede calcular la rentabilidad del beneficio o del capital con el informe presentado"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "templeton",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 23.1x is 84% below its own median 145.5x: priced with pessimism",
+      "es": "PER 23,1x, un 84 % por debajo de su mediana 145,5x: cotiza con pesimismo"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "klarman",
+     "insufficient": false,
+     "reason": {
+      "en": "Only 11% below conservative value $202.37: needs 30% or more",
+      "es": "Solo un 11 % por debajo del valor conservador 202,37 $: haría falta 30 % o más"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "bogle",
+     "insufficient": false,
+     "reason": {
+      "en": "The index did better: stock -6.9% a year vs index 9.7% over 5 years; a broad fund was the simpler choice",
+      "es": "El índice lo hizo mejor: acción -6,9 % al año frente a índice 9,7 % en 5 años; un fondo indexado era más sencillo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "dreman",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 23.1x, 1 of 4 cheapness tests passed: not cheap enough to be a contrarian pick",
+      "es": "PER 23,1x, 1 de 4 pruebas de baratura superadas: no es lo bastante barata para ser contrarian"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "oneil",
+     "insufficient": false,
+     "reason": {
+      "en": "Only 2 of 6 CAN SLIM tests pass: growth or leadership is missing",
+      "es": "Solo 2 de 6 pruebas CAN SLIM superadas: falta crecimiento o liderazgo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "piotroski",
+     "insufficient": false,
+     "reason": {
+      "en": "F-score 7 of 9: middle of the scale (8-9 strong, 0-3 weak)",
+      "es": "F-score 7 de 9: tramo medio de la escala (8-9 fuerte, 0-3 débil)"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dorsey",
+     "insufficient": false,
+     "reason": {
+      "en": "Some moat evidence: 3 of 5 tests pass (ROIC 6%)",
+      "es": "Cierta evidencia de foso: 3 de 5 pruebas superadas (ROIC 6 %)"
+     },
+     "verdict": "WAIT"
+    }
+   ]
+  },
+  "CSCO": {
+   "consensus": {
+    "en": "More doubts than support",
+    "es": "Más dudas que apoyos"
+   },
+   "fiscal_year": "FY2026",
+   "fiscal_year_end": "2026-07-25",
+   "name": "Cisco Systems, Inc.",
+   "price": 110.64,
+   "price_date": "2026-12-07",
+   "sources": {
+    "S1": {
+     "date": "2026-09-02",
+     "url": "https://www.sec.gov/Archives/edgar/data/858877/000085887726000132/",
+     "url2": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000858877.json"
+    },
+    "S2": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/market-data.json"
+    },
+    "S3": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/history/CSCO.json"
+    },
+    "S4": {
+     "date": "2026-12-08",
+     "url": "https://equityintrinsic.com/data/valuations.json"
+    }
+   },
+   "tally": {
+    "AGAINST": 6,
+    "FOR": 0,
+    "WAIT": 7,
+    "insufficient": 0
+   },
+   "verdicts": [
+    {
+     "id": "buffett",
+     "insufficient": false,
+     "reason": {
+      "en": "Strong record (ROE 26%) but price 89% above intrinsic value $59",
+      "es": "Buen historial (ROE 26 %) pero precio 89 % por encima del valor intrínseco 59 $"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "graham",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $110.64 is above the Graham number $30.74: P/E x P/B = 291.5x vs 22.5 limit; 3 of 5 tests passed",
+      "es": "Precio 110,64 $ por encima del número de Graham 30,74 $: PER x P/VC = 291,5x frente al límite de 22,5; 3 de 5 pruebas superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "lynch",
+     "insufficient": false,
+     "reason": {
+      "en": "Grows 6% a year but P/E is 33.2x (PEG 5.63x): pays too much for growth",
+      "es": "Crece 6 % al año pero el PER es 33,2x (PEG 5,63x): se paga demasiado por el crecimiento"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "munger",
+     "insufficient": false,
+     "reason": {
+      "en": "Wonderful business (ROIC 28%) but cash yield is only 2.9%, about 35 years of cash flow",
+      "es": "Negocio excelente (ROIC 28 %) pero la rentabilidad de caja es solo 2,9 %, unos 35 años de caja"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "fisher",
+     "insufficient": false,
+     "reason": {
+      "en": "Partial fit: revenue 5% a year, operating margin 24%; 3 of 5 tests passed",
+      "es": "Encaje parcial: ingresos 5 % al año, margen operativo 24 %; 3 de 5 pruebas superadas"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "greenblatt",
+     "insufficient": false,
+     "reason": {
+      "en": "Earnings yield 3.4% is too low for the formula (return on capital 557%)",
+      "es": "La rentabilidad del beneficio 3,4 % es demasiado baja para la fórmula (rentabilidad del capital 557 %)"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "templeton",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 33.2x is 82% above its own median 18.3x: priced with optimism",
+      "es": "PER 33,2x, un 82 % por encima de su mediana 18,3x: cotiza con optimismo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "klarman",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $110.64 is 133% above even the conservative value $47.51: no margin of safety",
+      "es": "Precio 110,64 $, un 133 % por encima incluso del valor conservador 47,51 $: sin margen de seguridad"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "bogle",
+     "insufficient": false,
+     "reason": {
+      "en": "Default is the index fund: stock 14.5% a year vs index 9.7% over 5 years is not clearly exceptional",
+      "es": "Por defecto, el fondo indexado: acción 14,5 % al año frente a índice 9,7 % en 5 años no es claramente excepcional"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dreman",
+     "insufficient": false,
+     "reason": {
+      "en": "The market loves it: P/E 33.2x is far from a contrarian price (15 or less)",
+      "es": "El mercado la adora: el PER 33,2x está lejos de un precio contrarian (15 o menos)"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "oneil",
+     "insufficient": false,
+     "reason": {
+      "en": "4 of 6 CAN SLIM tests pass: a partial leader",
+      "es": "4 de 6 pruebas CAN SLIM superadas: líder parcial"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "piotroski",
+     "insufficient": false,
+     "reason": {
+      "en": "F-score 7 of 9: middle of the scale (8-9 strong, 0-3 weak)",
+      "es": "F-score 7 de 9: tramo medio de la escala (8-9 fuerte, 0-3 débil)"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dorsey",
+     "insufficient": false,
+     "reason": {
+      "en": "Wide-moat evidence (5 of 5 tests) but price is 89% above value $59",
+      "es": "Evidencia de foso amplio (5 de 5 pruebas) pero el precio está un 89 % por encima del valor 59 $"
+     },
+     "verdict": "WAIT"
+    }
+   ]
+  },
+  "DIS": {
+   "consensus": {
+    "en": "Mixed table: no clear consensus",
+    "es": "Mesa dividida: sin consenso claro"
+   },
+   "fiscal_year": "FY2026",
+   "fiscal_year_end": "2026-10-03",
+   "name": "Walt Disney Co",
+   "price": 132.94,
+   "price_date": "2026-12-07",
+   "sources": {
+    "S1": {
+     "date": "2026-11-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000066/",
+     "url2": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001744489.json"
+    },
+    "S2": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/market-data.json"
+    },
+    "S3": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/history/DIS.json"
+    },
+    "S4": {
+     "date": "2026-12-08",
+     "url": "https://equityintrinsic.com/data/valuations.json"
+    }
+   },
+   "tally": {
+    "AGAINST": 4,
+    "FOR": 2,
+    "WAIT": 7,
+    "insufficient": 0
+   },
+   "verdicts": [
+    {
+     "id": "buffett",
+     "insufficient": false,
+     "reason": {
+      "en": "Strong record (ROE 9%) but price 5% above intrinsic value $127",
+      "es": "Buen historial (ROE 9 %) pero precio 5 % por encima del valor intrínseco 127 $"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "graham",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $132.94 is above the Graham number $89.65: P/E x P/B = 49.5x vs 22.5 limit; 1 of 4 tests passed",
+      "es": "Precio 132,94 $ por encima del número de Graham 89,65 $: PER x P/VC = 49,5x frente al límite de 22,5; 1 de 4 pruebas superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "lynch",
+     "insufficient": false,
+     "reason": {
+      "en": "Grows 39% a year with P/E 23.6x (PEG 0.61x): not expensive for its growth",
+      "es": "Crece 39 % al año con PER 23,6x (PEG 0,61x): no es cara para su crecimiento"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "munger",
+     "insufficient": false,
+     "reason": {
+      "en": "Not a high-return business: ROIC 9% and 2 of 4 quality tests passed",
+      "es": "No es un negocio de alta rentabilidad: ROIC 9 % y 2 de 4 pruebas de calidad superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "fisher",
+     "insufficient": false,
+     "reason": {
+      "en": "Partial fit: revenue 9% a year, operating margin 19%; 3 of 4 tests passed",
+      "es": "Encaje parcial: ingresos 9 % al año, margen operativo 19 %; 3 de 4 pruebas superadas"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "greenblatt",
+     "insufficient": false,
+     "reason": {
+      "en": "Middle of the pack: earnings yield 7.3%, return on capital 43%",
+      "es": "En el término medio: rentabilidad del beneficio 7,3 %, rentabilidad del capital 43 %"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "templeton",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 23.6x is 32% below its own median 34.5x: priced with pessimism",
+      "es": "PER 23,6x, un 32 % por debajo de su mediana 34,5x: cotiza con pesimismo"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "klarman",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $132.94 is 22% above even the conservative value $108.60: no margin of safety",
+      "es": "Precio 132,94 $, un 22 % por encima incluso del valor conservador 108,60 $: sin margen de seguridad"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "bogle",
+     "insufficient": false,
+     "reason": {
+      "en": "The index did better: stock -1.9% a year vs index 9.7% over 5 years; a broad fund was the simpler choice",
+      "es": "El índice lo hizo mejor: acción -1,9 % al año frente a índice 9,7 % en 5 años; un fondo indexado era más sencillo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "dreman",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 23.6x, 0 of 4 cheapness tests passed: not cheap enough to be a contrarian pick",
+      "es": "PER 23,6x, 0 de 4 pruebas de baratura superadas: no es lo bastante barata para ser contrarian"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "oneil",
+     "insufficient": false,
+     "reason": {
+      "en": "4 of 6 CAN SLIM tests pass: a partial leader",
+      "es": "4 de 6 pruebas CAN SLIM superadas: líder parcial"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "piotroski",
+     "insufficient": false,
+     "reason": {
+      "en": "F-score 6 of 8: middle of the scale (8-9 strong, 0-3 weak)",
+      "es": "F-score 6 de 8: tramo medio de la escala (8-9 fuerte, 0-3 débil)"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dorsey",
+     "insufficient": false,
+     "reason": {
+      "en": "Some moat evidence: 3 of 5 tests pass (ROIC 9%)",
+      "es": "Cierta evidencia de foso: 3 de 5 pruebas superadas (ROIC 9 %)"
+     },
+     "verdict": "WAIT"
+    }
+   ]
+  },
+  "HD": {
+   "consensus": {
+    "en": "More doubts than support",
+    "es": "Más dudas que apoyos"
+   },
+   "fiscal_year": "FY2026",
+   "fiscal_year_end": "2026-02-01",
+   "name": "Home Depot, Inc.",
+   "price": 352.2,
+   "price_date": "2026-12-07",
+   "sources": {
+    "S1": {
+     "date": "2026-03-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/354950/000162828026019436/",
+     "url2": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000354950.json"
+    },
+    "S2": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/market-data.json"
+    },
+    "S3": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/history/HD.json"
+    },
+    "S4": {
+     "date": "2026-12-08",
+     "url": "https://equityintrinsic.com/data/valuations.json"
+    }
+   },
+   "tally": {
+    "AGAINST": 5,
+    "FOR": 0,
+    "WAIT": 8,
+    "insufficient": 1
+   },
+   "verdicts": [
+    {
+     "id": "buffett",
+     "insufficient": false,
+     "reason": {
+      "en": "Strong record (ROE 111%) but price 42% above intrinsic value $248",
+      "es": "Buen historial (ROE 111 %) pero precio 42 % por encima del valor intrínseco 248 $"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "graham",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $352.20 is above the Graham number $64.21: P/E x P/B = 676.9x vs 22.5 limit; 3 of 5 tests passed",
+      "es": "Precio 352,20 $ por encima del número de Graham 64,21 $: PER x P/VC = 676,9x frente al límite de 22,5; 3 de 5 pruebas superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "lynch",
+     "insufficient": false,
+     "reason": {
+      "en": "Grows 4% a year but P/E is 24.8x (PEG 6.93x): pays too much for growth",
+      "es": "Crece 4 % al año pero el PER es 24,8x (PEG 6,93x): se paga demasiado por el crecimiento"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "munger",
+     "insufficient": false,
+     "reason": {
+      "en": "Decent but not outstanding: ROIC 39%, 2 of 4 quality tests passed",
+      "es": "Correcta pero no sobresaliente: ROIC 39 %, 2 de 4 pruebas de calidad superadas"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "fisher",
+     "insufficient": false,
+     "reason": {
+      "en": "Partial fit: revenue 5% a year, operating margin 13%; 1 of 4 tests passed",
+      "es": "Encaje parcial: ingresos 5 % al año, margen operativo 13 %; 1 de 4 pruebas superadas"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "greenblatt",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: earnings yield or return on capital cannot be computed from the filing",
+      "es": "datos insuficientes: no se puede calcular la rentabilidad del beneficio o del capital con el informe presentado"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "templeton",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 24.8x is close to its own median 23.1x (ratio 1.07x): no bargain vs its history",
+      "es": "PER 24,8x cerca de su mediana 23,1x (ratio 1,07x): sin ganga frente a su historia"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "klarman",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $352.20 is 69% above even the conservative value $207.88: no margin of safety",
+      "es": "Precio 352,20 $, un 69 % por encima incluso del valor conservador 207,88 $: sin margen de seguridad"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "bogle",
+     "insufficient": false,
+     "reason": {
+      "en": "The index did better: stock -2.9% a year vs index 9.7% over 5 years; a broad fund was the simpler choice",
+      "es": "El índice lo hizo mejor: acción -2,9 % al año frente a índice 9,7 % en 5 años; un fondo indexado era más sencillo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "dreman",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 24.8x, 1 of 4 cheapness tests passed: not cheap enough to be a contrarian pick",
+      "es": "PER 24,8x, 1 de 4 pruebas de baratura superadas: no es lo bastante barata para ser contrarian"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "oneil",
+     "insufficient": false,
+     "reason": {
+      "en": "Only 2 of 6 CAN SLIM tests pass: growth or leadership is missing",
+      "es": "Solo 2 de 6 pruebas CAN SLIM superadas: falta crecimiento o liderazgo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "piotroski",
+     "insufficient": false,
+     "reason": {
+      "en": "F-score 5 of 9: middle of the scale (8-9 strong, 0-3 weak)",
+      "es": "F-score 5 de 9: tramo medio de la escala (8-9 fuerte, 0-3 débil)"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dorsey",
+     "insufficient": false,
+     "reason": {
+      "en": "Wide-moat evidence (4 of 5 tests) but price is 42% above value $248",
+      "es": "Evidencia de foso amplio (4 de 5 pruebas) pero el precio está un 42 % por encima del valor 248 $"
+     },
+     "verdict": "WAIT"
+    }
+   ]
+  },
+  "JNJ": {
+   "consensus": {
+    "en": "Good company, demanding price",
+    "es": "Buena empresa, precio exigente"
+   },
+   "fiscal_year": "FY2025",
+   "fiscal_year_end": "2025-12-28",
+   "name": "Johnson & Johnson",
+   "price": 267.91,
+   "price_date": "2026-12-07",
+   "sources": {
+    "S1": {
+     "date": "2026-02-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/200406/000020040626000016/",
+     "url2": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000200406.json"
+    },
+    "S2": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/market-data.json"
+    },
+    "S3": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/history/JNJ.json"
+    },
+    "S4": {
+     "date": "2026-12-08",
+     "url": "https://equityintrinsic.com/data/valuations.json"
+    }
+   },
+   "tally": {
+    "AGAINST": 3,
+    "FOR": 2,
+    "WAIT": 8,
+    "insufficient": 0
+   },
+   "verdicts": [
+    {
+     "id": "buffett",
+     "insufficient": false,
+     "reason": {
+      "en": "Strong record (ROE 33%, debt 1.5x years of profit) and price 5% below intrinsic value",
+      "es": "Buen historial (ROE 33 %, deuda de 1,5x años de beneficio) y precio 5 % por debajo del valor intrínseco"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "graham",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $267.91 is above the Graham number $91.27: P/E x P/B = 193.9x vs 22.5 limit; 2 of 4 tests passed",
+      "es": "Precio 267,91 $ por encima del número de Graham 91,27 $: PER x P/VC = 193,9x frente al límite de 22,5; 2 de 4 pruebas superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "lynch",
+     "insufficient": false,
+     "reason": {
+      "en": "Grows 15% a year with P/E 24.3x (PEG 1.63x): fairly priced, not a bargain",
+      "es": "Crece 15 % al año con PER 24,3x (PEG 1,63x): precio justo, no una ganga"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "munger",
+     "insufficient": false,
+     "reason": {
+      "en": "Wonderful business (ROIC 20%, cash margin 21%) at a fair price: cash yield 3.0%",
+      "es": "Negocio excelente (ROIC 20 %, margen de caja 21 %) a precio razonable: rentabilidad de caja 3,0 %"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "fisher",
+     "insufficient": false,
+     "reason": {
+      "en": "Growth too low or margin too thin: revenue 2.7% a year, operating margin 34.6%",
+      "es": "Crecimiento demasiado bajo o margen demasiado estrecho: ingresos 2,7 % al año, margen operativo 34,6 %"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "greenblatt",
+     "insufficient": false,
+     "reason": {
+      "en": "Middle of the pack: earnings yield 4.8%, return on capital 141%",
+      "es": "En el término medio: rentabilidad del beneficio 4,8 %, rentabilidad del capital 141 %"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "templeton",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 24.3x is close to its own median 25.1x (ratio 0.97x): no bargain vs its history",
+      "es": "PER 24,3x cerca de su mediana 25,1x (ratio 0,97x): sin ganga frente a su historia"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "klarman",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $267.91 is 17% above even the conservative value $228.33: no margin of safety",
+      "es": "Precio 267,91 $, un 17 % por encima incluso del valor conservador 228,33 $: sin margen de seguridad"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "bogle",
+     "insufficient": false,
+     "reason": {
+      "en": "Default is the index fund: stock 10.9% a year vs index 9.7% over 5 years is not clearly exceptional",
+      "es": "Por defecto, el fondo indexado: acción 10,9 % al año frente a índice 9,7 % en 5 años no es claramente excepcional"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dreman",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 24.3x, 0 of 3 cheapness tests passed: not cheap enough to be a contrarian pick",
+      "es": "PER 24,3x, 0 de 3 pruebas de baratura superadas: no es lo bastante barata para ser contrarian"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "oneil",
+     "insufficient": false,
+     "reason": {
+      "en": "4 of 6 CAN SLIM tests pass: a partial leader",
+      "es": "4 de 6 pruebas CAN SLIM superadas: líder parcial"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "piotroski",
+     "insufficient": false,
+     "reason": {
+      "en": "F-score 4 of 9: middle of the scale (8-9 strong, 0-3 weak)",
+      "es": "F-score 4 de 9: tramo medio de la escala (8-9 fuerte, 0-3 débil)"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dorsey",
+     "insufficient": false,
+     "reason": {
+      "en": "Some moat evidence: 3 of 5 tests pass (ROIC 20%)",
+      "es": "Cierta evidencia de foso: 3 de 5 pruebas superadas (ROIC 20 %)"
+     },
+     "verdict": "WAIT"
+    }
+   ]
+  },
+  "LLY": {
+   "consensus": {
+    "en": "Mixed table: no clear consensus",
+    "es": "Mesa dividida: sin consenso claro"
+   },
+   "fiscal_year": "FY2025",
+   "fiscal_year_end": "2025-12-31",
+   "name": "Eli Lilly & Co",
+   "price": 1428.54,
+   "price_date": "2026-12-07",
+   "sources": {
+    "S1": {
+     "date": "2026-02-12",
+     "url": "https://www.sec.gov/Archives/edgar/data/59478/000005947826000013/",
+     "url2": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000059478.json"
+    },
+    "S2": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/market-data.json"
+    },
+    "S3": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/history/LLY.json"
+    },
+    "S4": {
+     "date": "2026-12-08",
+     "url": "https://equityintrinsic.com/data/valuations.json"
+    }
+   },
+   "tally": {
+    "AGAINST": 6,
+    "FOR": 2,
+    "WAIT": 5,
+    "insufficient": 0
+   },
+   "verdicts": [
+    {
+     "id": "buffett",
+     "insufficient": false,
+     "reason": {
+      "en": "Strong record (ROE 78%) but price 159% above intrinsic value $551",
+      "es": "Buen historial (ROE 78 %) pero precio 159 % por encima del valor intrínseco 551 $"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "graham",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $1,428.54 is above the Graham number $123.44: P/E x P/B = 3,013.6x vs 22.5 limit; 2 of 4 tests passed",
+      "es": "Precio 1.428,54 $ por encima del número de Graham 123,44 $: PER x P/VC = 3.013,6x frente al límite de 22,5; 2 de 4 pruebas superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "lynch",
+     "insufficient": false,
+     "reason": {
+      "en": "Grows 28% a year but P/E is 62.2x (PEG 2.26x): pays too much for growth",
+      "es": "Crece 28 % al año pero el PER es 62,2x (PEG 2,26x): se paga demasiado por el crecimiento"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "munger",
+     "insufficient": false,
+     "reason": {
+      "en": "Wonderful business (ROIC 25%) but cash yield is only 1.3%, about 76 years of cash flow",
+      "es": "Negocio excelente (ROIC 25 %) pero la rentabilidad de caja es solo 1,3 %, unos 76 años de caja"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "fisher",
+     "insufficient": false,
+     "reason": {
+      "en": "Revenue grows 22% a year with 39% operating margin that is holding; 4 of 4 growth tests passed",
+      "es": "Los ingresos crecen 22 % al año con margen operativo de 39 % que se mantiene; 4 de 4 pruebas de crecimiento superadas"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "greenblatt",
+     "insufficient": false,
+     "reason": {
+      "en": "Earnings yield 1.9% is too low for the formula (return on capital 65%)",
+      "es": "La rentabilidad del beneficio 1,9 % es demasiado baja para la fórmula (rentabilidad del capital 65 %)"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "templeton",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 62.2x is 53% above its own median 40.8x: priced with optimism",
+      "es": "PER 62,2x, un 53 % por encima de su mediana 40,8x: cotiza con optimismo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "klarman",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $1,428.54 is 366% above even the conservative value $306.64: no margin of safety",
+      "es": "Precio 1.428,54 $, un 366 % por encima incluso del valor conservador 306,64 $: sin margen de seguridad"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "bogle",
+     "insufficient": false,
+     "reason": {
+      "en": "Default is the index fund: stock 42.2% a year vs index 9.7% over 5 years is not clearly exceptional",
+      "es": "Por defecto, el fondo indexado: acción 42,2 % al año frente a índice 9,7 % en 5 años no es claramente excepcional"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dreman",
+     "insufficient": false,
+     "reason": {
+      "en": "The market loves it: P/E 62.2x is far from a contrarian price (15 or less)",
+      "es": "El mercado la adora: el PER 62,2x está lejos de un precio contrarian (15 o menos)"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "oneil",
+     "insufficient": false,
+     "reason": {
+      "en": "5 of 6 CAN SLIM tests pass: EPS growth 49% a year, price -1% from its high",
+      "es": "5 de 6 pruebas CAN SLIM superadas: BPA crece 49 % al año, precio a -1 % de su máximo"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "piotroski",
+     "insufficient": false,
+     "reason": {
+      "en": "F-score 7 of 9: middle of the scale (8-9 strong, 0-3 weak)",
+      "es": "F-score 7 de 9: tramo medio de la escala (8-9 fuerte, 0-3 débil)"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dorsey",
+     "insufficient": false,
+     "reason": {
+      "en": "Wide-moat evidence (4 of 5 tests) but price is 159% above value $551",
+      "es": "Evidencia de foso amplio (4 de 5 pruebas) pero el precio está un 159 % por encima del valor 551 $"
+     },
+     "verdict": "WAIT"
+    }
+   ]
+  },
+  "MA": {
+   "consensus": {
+    "en": "Good company, demanding price",
+    "es": "Buena empresa, precio exigente"
+   },
+   "fiscal_year": "FY2025",
+   "fiscal_year_end": "2025-12-31",
+   "name": "Mastercard Inc",
+   "price": 674.55,
+   "price_date": "2026-12-07",
+   "sources": {
+    "S1": {
+     "date": "2026-02-11",
+     "url": "https://www.sec.gov/Archives/edgar/data/1141391/000114139126000013/",
+     "url2": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001141391.json"
+    },
+    "S2": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/market-data.json"
+    },
+    "S3": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/history/MA.json"
+    },
+    "S4": {
+     "date": "2026-12-08",
+     "url": "https://equityintrinsic.com/data/valuations.json"
+    }
+   },
+   "tally": {
+    "AGAINST": 4,
+    "FOR": 2,
+    "WAIT": 7,
+    "insufficient": 0
+   },
+   "verdicts": [
+    {
+     "id": "buffett",
+     "insufficient": false,
+     "reason": {
+      "en": "Strong record (ROE 193%) but price 53% above intrinsic value $440",
+      "es": "Buen historial (ROE 193 %) pero precio 53 % por encima del valor intrínseco 440 $"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "graham",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $674.55 is above the Graham number $56.34: P/E x P/B = 3,225.3x vs 22.5 limit; 3 of 5 tests passed",
+      "es": "Precio 674,55 $ por encima del número de Graham 56,34 $: PER x P/VC = 3.225,3x frente al límite de 22,5; 3 de 5 pruebas superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "lynch",
+     "insufficient": false,
+     "reason": {
+      "en": "Grows 21% a year with P/E 40.8x (PEG 1.94x): fairly priced, not a bargain",
+      "es": "Crece 21 % al año con PER 40,8x (PEG 1,94x): precio justo, no una ganga"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "munger",
+     "insufficient": false,
+     "reason": {
+      "en": "Wonderful business (ROIC 79%) but cash yield is only 2.8%, about 36 years of cash flow",
+      "es": "Negocio excelente (ROIC 79 %) pero la rentabilidad de caja es solo 2,8 %, unos 36 años de caja"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "fisher",
+     "insufficient": false,
+     "reason": {
+      "en": "Revenue grows 16% a year with 58% operating margin that is holding; 4 of 4 growth tests passed",
+      "es": "Los ingresos crecen 16 % al año con margen operativo de 58 % que se mantiene; 4 de 4 pruebas de crecimiento superadas"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "greenblatt",
+     "insufficient": false,
+     "reason": {
+      "en": "Earnings yield 3.0% is too low for the formula (return on capital 821%)",
+      "es": "La rentabilidad del beneficio 3,0 % es demasiado baja para la fórmula (rentabilidad del capital 821 %)"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "templeton",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 40.8x is close to its own median 37.5x (ratio 1.09x): no bargain vs its history",
+      "es": "PER 40,8x cerca de su mediana 37,5x (ratio 1,09x): sin ganga frente a su historia"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "klarman",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $674.55 is 92% above even the conservative value $351.65: no margin of safety",
+      "es": "Precio 674,55 $, un 92 % por encima incluso del valor conservador 351,65 $: sin margen de seguridad"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "bogle",
+     "insufficient": false,
+     "reason": {
+      "en": "Default is the index fund: stock 15.9% a year vs index 9.7% over 5 years is not clearly exceptional",
+      "es": "Por defecto, el fondo indexado: acción 15,9 % al año frente a índice 9,7 % en 5 años no es claramente excepcional"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dreman",
+     "insufficient": false,
+     "reason": {
+      "en": "The market loves it: P/E 40.8x is far from a contrarian price (15 or less)",
+      "es": "El mercado la adora: el PER 40,8x está lejos de un precio contrarian (15 o menos)"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "oneil",
+     "insufficient": false,
+     "reason": {
+      "en": "3 of 6 CAN SLIM tests pass: a partial leader",
+      "es": "3 de 6 pruebas CAN SLIM superadas: líder parcial"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "piotroski",
+     "insufficient": false,
+     "reason": {
+      "en": "F-score 8 of 8: improving finances (ROA 31.1%, cash flow above profit)",
+      "es": "F-score 8 de 8: finanzas que mejoran (ROA 31,1 %, caja por encima del beneficio)"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "dorsey",
+     "insufficient": false,
+     "reason": {
+      "en": "Wide-moat evidence (5 of 5 tests) but price is 53% above value $440",
+      "es": "Evidencia de foso amplio (5 de 5 pruebas) pero el precio está un 53 % por encima del valor 440 $"
+     },
+     "verdict": "WAIT"
+    }
+   ]
+  },
+  "MCD": {
+   "consensus": {
+    "en": "Mostly waiting: no clear edge either way",
+    "es": "Mayoría en espera: sin ventaja clara en ningún sentido"
+   },
+   "fiscal_year": "FY2025",
+   "fiscal_year_end": "2025-12-31",
+   "name": "Mcdonalds Corp",
+   "price": 284.07,
+   "price_date": "2026-12-07",
+   "sources": {
+    "S1": {
+     "date": "2026-02-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/63908/000006390826000035/",
+     "url2": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000063908.json"
+    },
+    "S2": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/market-data.json"
+    },
+    "S3": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/history/MCD.json"
+    },
+    "S4": {
+     "date": "2026-12-08",
+     "url": "https://equityintrinsic.com/data/valuations.json"
+    }
+   },
+   "tally": {
+    "AGAINST": 3,
+    "FOR": 2,
+    "WAIT": 8,
+    "insufficient": 2
+   },
+   "verdicts": [
+    {
+     "id": "buffett",
+     "insufficient": false,
+     "reason": {
+      "en": "Mixed record: 2 of 3 quality tests passed",
+      "es": "Historial mixto: 2 de 3 pruebas de calidad superadas"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "graham",
+     "insufficient": false,
+     "reason": {
+      "en": "Fails the price-to-value test (no positive earnings or book value); 3 of 5 tests passed",
+      "es": "No pasa la prueba precio-valor (sin beneficio o valor contable positivos); 3 de 5 pruebas superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "lynch",
+     "insufficient": false,
+     "reason": {
+      "en": "Grows 14% a year with P/E 23.8x (PEG 1.74x): fairly priced, not a bargain",
+      "es": "Crece 14 % al año con PER 23,8x (PEG 1,74x): precio justo, no una ganga"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "munger",
+     "insufficient": false,
+     "reason": {
+      "en": "Wonderful business (ROIC 28%) but cash yield is only n/a, about n/a years of cash flow",
+      "es": "Negocio excelente (ROIC 28 %) pero la rentabilidad de caja es solo n/a, unos n/a años de caja"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "fisher",
+     "insufficient": false,
+     "reason": {
+      "en": "Partial fit: revenue 7% a year, operating margin 46%; 3 of 4 tests passed",
+      "es": "Encaje parcial: ingresos 7 % al año, margen operativo 46 %; 3 de 4 pruebas superadas"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "greenblatt",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: earnings yield or return on capital cannot be computed from the filing",
+      "es": "datos insuficientes: no se puede calcular la rentabilidad del beneficio o del capital con el informe presentado"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "templeton",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 23.8x is close to its own median 25.6x (ratio 0.93x): no bargain vs its history",
+      "es": "PER 23,8x cerca de su mediana 25,6x (ratio 0,93x): sin ganga frente a su historia"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "klarman",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: no discounted-cash-flow value or bearish scenario on the site for this stock",
+      "es": "datos insuficientes: la web no tiene valor por flujo descontado o escenario bajista para esta acción"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "bogle",
+     "insufficient": false,
+     "reason": {
+      "en": "The index did better: stock 2.6% a year vs index 9.7% over 5 years; a broad fund was the simpler choice",
+      "es": "El índice lo hizo mejor: acción 2,6 % al año frente a índice 9,7 % en 5 años; un fondo indexado era más sencillo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "dreman",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 23.8x, 0 of 1 cheapness tests passed: not cheap enough to be a contrarian pick",
+      "es": "PER 23,8x, 0 de 1 pruebas de baratura superadas: no es lo bastante barata para ser contrarian"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "oneil",
+     "insufficient": false,
+     "reason": {
+      "en": "Only 0 of 5 CAN SLIM tests pass: growth or leadership is missing",
+      "es": "Solo 0 de 5 pruebas CAN SLIM superadas: falta crecimiento o liderazgo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "piotroski",
+     "insufficient": false,
+     "reason": {
+      "en": "F-score 7 of 8: improving finances (ROA 15.5%, cash flow above profit)",
+      "es": "F-score 7 de 8: finanzas que mejoran (ROA 15,5 %, caja por encima del beneficio)"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "dorsey",
+     "insufficient": false,
+     "reason": {
+      "en": "Wide-moat evidence (5 of 5 tests, ROIC 28%) and price near or below value $324",
+      "es": "Evidencia de foso amplio (5 de 5 pruebas, ROIC 28 %) y precio cercano o inferior al valor 324 $"
+     },
+     "verdict": "FOR"
+    }
+   ]
+  },
+  "MRK": {
+   "consensus": {
+    "en": "Good company, demanding price",
+    "es": "Buena empresa, precio exigente"
+   },
+   "fiscal_year": "FY2025",
+   "fiscal_year_end": "2025-12-31",
+   "name": "Merck & Co., Inc.",
+   "price": 143.05,
+   "price_date": "2026-12-07",
+   "sources": {
+    "S1": {
+     "date": "2026-02-24",
+     "url": "https://www.sec.gov/Archives/edgar/data/310158/000031015826000063/",
+     "url2": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000310158.json"
+    },
+    "S2": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/market-data.json"
+    },
+    "S3": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/history/MRK.json"
+    },
+    "S4": {
+     "date": "2026-12-08",
+     "url": "https://equityintrinsic.com/data/valuations.json"
+    }
+   },
+   "tally": {
+    "AGAINST": 2,
+    "FOR": 3,
+    "WAIT": 8,
+    "insufficient": 0
+   },
+   "verdicts": [
+    {
+     "id": "buffett",
+     "insufficient": false,
+     "reason": {
+      "en": "Strong record (ROE 35%, debt 2.6x years of profit) and price 24% below intrinsic value",
+      "es": "Buen historial (ROE 35 %, deuda de 2,6x años de beneficio) y precio 24 % por debajo del valor intrínseco"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "graham",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $143.05 is above the Graham number $58.63: P/E x P/B = 134.0x vs 22.5 limit; 3 of 5 tests passed",
+      "es": "Precio 143,05 $ por encima del número de Graham 58,63 $: PER x P/VC = 134,0x frente al límite de 22,5; 3 de 5 pruebas superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "lynch",
+     "insufficient": false,
+     "reason": {
+      "en": "Grows 21% a year with P/E 19.6x (PEG 0.93x): not expensive for its growth",
+      "es": "Crece 21 % al año con PER 19,6x (PEG 0,93x): no es cara para su crecimiento"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "munger",
+     "insufficient": false,
+     "reason": {
+      "en": "Wonderful business (ROIC 18%, cash margin 19%) at a fair price: cash yield 3.4%",
+      "es": "Negocio excelente (ROIC 18 %, margen de caja 19 %) a precio razonable: rentabilidad de caja 3,4 %"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "fisher",
+     "insufficient": false,
+     "reason": {
+      "en": "Partial fit: revenue 9% a year, operating margin 32%; 4 of 5 tests passed",
+      "es": "Encaje parcial: ingresos 9 % al año, margen operativo 32 %; 4 de 5 pruebas superadas"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "greenblatt",
+     "insufficient": false,
+     "reason": {
+      "en": "Middle of the pack: earnings yield 5.4%, return on capital 74%",
+      "es": "En el término medio: rentabilidad del beneficio 5,4 %, rentabilidad del capital 74 %"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "templeton",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 19.6x is close to its own median 27.9x (ratio 0.70x): no bargain vs its history",
+      "es": "PER 19,6x cerca de su mediana 27,9x (ratio 0,70x): sin ganga frente a su historia"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "klarman",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $143.05 is 2% above even the conservative value $140.00: no margin of safety",
+      "es": "Precio 143,05 $, un 2 % por encima incluso del valor conservador 140,00 $: sin margen de seguridad"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "bogle",
+     "insufficient": false,
+     "reason": {
+      "en": "Default is the index fund: stock 14.3% a year vs index 9.7% over 5 years is not clearly exceptional",
+      "es": "Por defecto, el fondo indexado: acción 14,3 % al año frente a índice 9,7 % en 5 años no es claramente excepcional"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dreman",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 19.6x, 1 of 4 cheapness tests passed: not cheap enough to be a contrarian pick",
+      "es": "PER 19,6x, 1 de 4 pruebas de baratura superadas: no es lo bastante barata para ser contrarian"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "oneil",
+     "insufficient": false,
+     "reason": {
+      "en": "3 of 6 CAN SLIM tests pass: a partial leader",
+      "es": "3 de 6 pruebas CAN SLIM superadas: líder parcial"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "piotroski",
+     "insufficient": false,
+     "reason": {
+      "en": "F-score 4 of 9: middle of the scale (8-9 strong, 0-3 weak)",
+      "es": "F-score 4 de 9: tramo medio de la escala (8-9 fuerte, 0-3 débil)"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dorsey",
+     "insufficient": false,
+     "reason": {
+      "en": "Some moat evidence: 3 of 5 tests pass (ROIC 18%)",
+      "es": "Cierta evidencia de foso: 3 de 5 pruebas superadas (ROIC 18 %)"
+     },
+     "verdict": "WAIT"
+    }
+   ]
+  },
+  "ORCL": {
+   "consensus": {
+    "en": "Mixed table: no clear consensus",
+    "es": "Mesa dividida: sin consenso claro"
+   },
+   "fiscal_year": "FY2026",
+   "fiscal_year_end": "2026-05-31",
+   "name": "Oracle Corp",
+   "price": 94.8,
+   "price_date": "2026-12-07",
+   "sources": {
+    "S1": {
+     "date": "2026-06-22",
+     "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526277521/",
+     "url2": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json"
+    },
+    "S2": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/market-data.json"
+    },
+    "S3": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/history/ORCL.json"
+    },
+    "S4": {
+     "date": "2026-12-08",
+     "url": "https://equityintrinsic.com/data/valuations.json"
+    }
+   },
+   "tally": {
+    "AGAINST": 4,
+    "FOR": 2,
+    "WAIT": 7,
+    "insufficient": 3
+   },
+   "verdicts": [
+    {
+     "id": "buffett",
+     "insufficient": false,
+     "reason": {
+      "en": "Mixed record: 2 of 3 quality tests passed",
+      "es": "Historial mixto: 2 de 3 pruebas de calidad superadas"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "graham",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $94.80 is above the Graham number $43.74: P/E x P/B = 105.7x vs 22.5 limit; 3 of 5 tests passed",
+      "es": "Precio 94,80 $ por encima del número de Graham 43,74 $: PER x P/VC = 105,7x frente al límite de 22,5; 3 de 5 pruebas superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "lynch",
+     "insufficient": false,
+     "reason": {
+      "en": "Grows 5% a year but P/E is 16.3x (PEG 3.20x): pays too much for growth",
+      "es": "Crece 5 % al año pero el PER es 16,3x (PEG 3,20x): se paga demasiado por el crecimiento"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "munger",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: return on invested capital cannot be computed",
+      "es": "datos insuficientes: no se puede calcular la rentabilidad del capital invertido"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "fisher",
+     "insufficient": false,
+     "reason": {
+      "en": "Revenue grows 11% a year with 31% operating margin that is holding; 5 of 5 growth tests passed",
+      "es": "Los ingresos crecen 11 % al año con margen operativo de 31 % que se mantiene; 5 de 5 pruebas de crecimiento superadas"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "greenblatt",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: earnings yield or return on capital cannot be computed from the filing",
+      "es": "datos insuficientes: no se puede calcular la rentabilidad del beneficio o del capital con el informe presentado"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "templeton",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 16.3x is 45% below its own median 29.7x: priced with pessimism",
+      "es": "PER 16,3x, un 45 % por debajo de su mediana 29,7x: cotiza con pesimismo"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "klarman",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: no discounted-cash-flow value or bearish scenario on the site for this stock",
+      "es": "datos insuficientes: la web no tiene valor por flujo descontado o escenario bajista para esta acción"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "bogle",
+     "insufficient": false,
+     "reason": {
+      "en": "The index did better: stock 1.4% a year vs index 9.7% over 5 years; a broad fund was the simpler choice",
+      "es": "El índice lo hizo mejor: acción 1,4 % al año frente a índice 9,7 % en 5 años; un fondo indexado era más sencillo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "dreman",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 16.3x, 1 of 4 cheapness tests passed: not cheap enough to be a contrarian pick",
+      "es": "PER 16,3x, 1 de 4 pruebas de baratura superadas: no es lo bastante barata para ser contrarian"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "oneil",
+     "insufficient": false,
+     "reason": {
+      "en": "Only 1 of 6 CAN SLIM tests pass: growth or leadership is missing",
+      "es": "Solo 1 de 6 pruebas CAN SLIM superadas: falta crecimiento o liderazgo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "piotroski",
+     "insufficient": false,
+     "reason": {
+      "en": "F-score 5 of 7: middle of the scale (8-9 strong, 0-3 weak)",
+      "es": "F-score 5 de 7: tramo medio de la escala (8-9 fuerte, 0-3 débil)"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dorsey",
+     "insufficient": false,
+     "reason": {
+      "en": "Some moat evidence: 3 of 4 tests pass (ROIC n/a)",
+      "es": "Cierta evidencia de foso: 3 de 4 pruebas superadas (ROIC n/a)"
+     },
+     "verdict": "WAIT"
+    }
+   ]
+  },
+  "PEP": {
+   "consensus": {
+    "en": "More doubts than support",
+    "es": "Más dudas que apoyos"
+   },
+   "fiscal_year": "FY2025",
+   "fiscal_year_end": "2025-12-27",
+   "name": "Pepsico Inc",
+   "price": 137.65,
+   "price_date": "2026-12-07",
+   "sources": {
+    "S1": {
+     "date": "2026-02-03",
+     "url": "https://www.sec.gov/Archives/edgar/data/77476/000007747626000007/",
+     "url2": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000077476.json"
+    },
+    "S2": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/market-data.json"
+    },
+    "S3": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/history/PEP.json"
+    },
+    "S4": {
+     "date": "2026-12-08",
+     "url": "https://equityintrinsic.com/data/valuations.json"
+    }
+   },
+   "tally": {
+    "AGAINST": 5,
+    "FOR": 0,
+    "WAIT": 8,
+    "insufficient": 0
+   },
+   "verdicts": [
+    {
+     "id": "buffett",
+     "insufficient": false,
+     "reason": {
+      "en": "Strong record (ROE 40%) but price 21% above intrinsic value $114",
+      "es": "Buen historial (ROE 40 %) pero precio 21 % por encima del valor intrínseco 114 $"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "graham",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $137.65 is above the Graham number $44.79: P/E x P/B = 212.5x vs 22.5 limit; 2 of 5 tests passed",
+      "es": "Precio 137,65 $ por encima del número de Graham 44,79 $: PER x P/VC = 212,5x frente al límite de 22,5; 2 de 5 pruebas superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "lynch",
+     "insufficient": false,
+     "reason": {
+      "en": "Grows 3% a year but P/E is 22.9x (PEG 7.12x): pays too much for growth",
+      "es": "Crece 3 % al año pero el PER es 22,9x (PEG 7,12x): se paga demasiado por el crecimiento"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "munger",
+     "insufficient": false,
+     "reason": {
+      "en": "Decent but not outstanding: ROIC 18%, 2 of 4 quality tests passed",
+      "es": "Correcta pero no sobresaliente: ROIC 18 %, 2 de 4 pruebas de calidad superadas"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "fisher",
+     "insufficient": false,
+     "reason": {
+      "en": "Partial fit: revenue 6% a year, operating margin 12%; 2 of 5 tests passed",
+      "es": "Encaje parcial: ingresos 6 % al año, margen operativo 12 %; 2 de 5 pruebas superadas"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "greenblatt",
+     "insufficient": false,
+     "reason": {
+      "en": "Middle of the pack: earnings yield 5.0%, return on capital 38%",
+      "es": "En el término medio: rentabilidad del beneficio 5,0 %, rentabilidad del capital 38 %"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "templeton",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 22.9x is close to its own median 26.3x (ratio 0.87x): no bargain vs its history",
+      "es": "PER 22,9x cerca de su mediana 26,3x (ratio 0,87x): sin ganga frente a su historia"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "klarman",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $137.65 is 47% above even the conservative value $93.62: no margin of safety",
+      "es": "Precio 137,65 $, un 47 % por encima incluso del valor conservador 93,62 $: sin margen de seguridad"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "bogle",
+     "insufficient": false,
+     "reason": {
+      "en": "The index did better: stock -3.5% a year vs index 9.7% over 5 years; a broad fund was the simpler choice",
+      "es": "El índice lo hizo mejor: acción -3,5 % al año frente a índice 9,7 % en 5 años; un fondo indexado era más sencillo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "dreman",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 22.9x, 1 of 4 cheapness tests passed: not cheap enough to be a contrarian pick",
+      "es": "PER 22,9x, 1 de 4 pruebas de baratura superadas: no es lo bastante barata para ser contrarian"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "oneil",
+     "insufficient": false,
+     "reason": {
+      "en": "Only 1 of 6 CAN SLIM tests pass: growth or leadership is missing",
+      "es": "Solo 1 de 6 pruebas CAN SLIM superadas: falta crecimiento o liderazgo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "piotroski",
+     "insufficient": false,
+     "reason": {
+      "en": "F-score 6 of 9: middle of the scale (8-9 strong, 0-3 weak)",
+      "es": "F-score 6 de 9: tramo medio de la escala (8-9 fuerte, 0-3 débil)"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dorsey",
+     "insufficient": false,
+     "reason": {
+      "en": "Wide-moat evidence (5 of 5 tests) but price is 21% above value $114",
+      "es": "Evidencia de foso amplio (5 de 5 pruebas) pero el precio está un 21 % por encima del valor 114 $"
+     },
+     "verdict": "WAIT"
+    }
+   ]
+  },
+  "PFE": {
+   "consensus": {
+    "en": "Broad rejection: the table leans clearly against",
+    "es": "Rechazo amplio: la mesa se inclina claramente en contra"
+   },
+   "fiscal_year": "FY2025",
+   "fiscal_year_end": "2025-12-31",
+   "name": "Pfizer Inc",
+   "price": 28.92,
+   "price_date": "2026-12-07",
+   "sources": {
+    "S1": {
+     "date": "2026-02-26",
+     "url": "https://www.sec.gov/Archives/edgar/data/78003/000007800326000026/",
+     "url2": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000078003.json"
+    },
+    "S2": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/market-data.json"
+    },
+    "S3": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/history/PFE.json"
+    },
+    "S4": {
+     "date": "2026-12-08",
+     "url": "https://equityintrinsic.com/data/valuations.json"
+    }
+   },
+   "tally": {
+    "AGAINST": 8,
+    "FOR": 0,
+    "WAIT": 5,
+    "insufficient": 0
+   },
+   "verdicts": [
+    {
+     "id": "buffett",
+     "insufficient": false,
+     "reason": {
+      "en": "Weak record: only 2 of 4 quality tests passed (ROE 9%, profit years 5/5)",
+      "es": "Historial flojo: solo 2 de 4 pruebas de calidad superadas (ROE 9 %, años con beneficio 5/5)"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "graham",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $28.92 is above the Graham number $21.52: P/E x P/B = 40.6x vs 22.5 limit; 1 of 4 tests passed",
+      "es": "Precio 28,92 $ por encima del número de Graham 21,52 $: PER x P/VC = 40,6x frente al límite de 22,5; 1 de 4 pruebas superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "lynch",
+     "insufficient": false,
+     "reason": {
+      "en": "EPS is not growing (-4% a year over 5 years) while P/E is 21.3x",
+      "es": "El BPA no crece (-4 % al año en 5 años) con un PER de 21,3x"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "munger",
+     "insufficient": false,
+     "reason": {
+      "en": "Not a high-return business: ROIC 13% and 2 of 4 quality tests passed",
+      "es": "No es un negocio de alta rentabilidad: ROIC 13 % y 2 de 4 pruebas de calidad superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "fisher",
+     "insufficient": false,
+     "reason": {
+      "en": "Partial fit: revenue 8% a year, operating margin 12%; 0 of 4 tests passed",
+      "es": "Encaje parcial: ingresos 8 % al año, margen operativo 12 %; 0 de 4 pruebas superadas"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "greenblatt",
+     "insufficient": false,
+     "reason": {
+      "en": "Earnings yield 3.4% is too low for the formula (return on capital 39%)",
+      "es": "La rentabilidad del beneficio 3,4 % es demasiado baja para la fórmula (rentabilidad del capital 39 %)"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "templeton",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 21.3x is close to its own median 18.8x (ratio 1.13x): no bargain vs its history",
+      "es": "PER 21,3x cerca de su mediana 18,8x (ratio 1,13x): sin ganga frente a su historia"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "klarman",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $28.92 is 93% above even the conservative value $14.95: no margin of safety",
+      "es": "Precio 28,92 $, un 93 % por encima incluso del valor conservador 14,95 $: sin margen de seguridad"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "bogle",
+     "insufficient": false,
+     "reason": {
+      "en": "The index did better: stock -11.8% a year vs index 9.7% over 5 years; a broad fund was the simpler choice",
+      "es": "El índice lo hizo mejor: acción -11,8 % al año frente a índice 9,7 % en 5 años; un fondo indexado era más sencillo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "dreman",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 21.3x, 1 of 3 cheapness tests passed: not cheap enough to be a contrarian pick",
+      "es": "PER 21,3x, 1 de 3 pruebas de baratura superadas: no es lo bastante barata para ser contrarian"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "oneil",
+     "insufficient": false,
+     "reason": {
+      "en": "Only 2 of 6 CAN SLIM tests pass: growth or leadership is missing",
+      "es": "Solo 2 de 6 pruebas CAN SLIM superadas: falta crecimiento o liderazgo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "piotroski",
+     "insufficient": false,
+     "reason": {
+      "en": "F-score 7 of 9: middle of the scale (8-9 strong, 0-3 weak)",
+      "es": "F-score 7 de 9: tramo medio de la escala (8-9 fuerte, 0-3 débil)"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dorsey",
+     "insufficient": false,
+     "reason": {
+      "en": "Some moat evidence: 2 of 5 tests pass (ROIC 13%)",
+      "es": "Cierta evidencia de foso: 2 de 5 pruebas superadas (ROIC 13 %)"
+     },
+     "verdict": "WAIT"
+    }
+   ]
+  },
+  "QCOM": {
+   "consensus": {
+    "en": "Good company, demanding price",
+    "es": "Buena empresa, precio exigente"
+   },
+   "fiscal_year": "FY2026",
+   "fiscal_year_end": "2026-09-27",
+   "name": "Qualcomm Inc/De",
+   "price": 155.93,
+   "price_date": "2026-12-07",
+   "sources": {
+    "S1": {
+     "date": "2026-11-04",
+     "url": "https://www.sec.gov/Archives/edgar/data/804328/000080432826000128/",
+     "url2": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000804328.json"
+    },
+    "S2": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/market-data.json"
+    },
+    "S3": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/history/QCOM.json"
+    },
+    "S4": {
+     "date": "2026-12-08",
+     "url": "https://equityintrinsic.com/data/valuations.json"
+    }
+   },
+   "tally": {
+    "AGAINST": 3,
+    "FOR": 3,
+    "WAIT": 7,
+    "insufficient": 0
+   },
+   "verdicts": [
+    {
+     "id": "buffett",
+     "insufficient": false,
+     "reason": {
+      "en": "Strong record (ROE 45%, debt 0.9x years of profit) and price 34% below intrinsic value",
+      "es": "Buen historial (ROE 45 %, deuda de 0,9x años de beneficio) y precio 34 % por debajo del valor intrínseco"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "graham",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $155.93 is above the Graham number $89.98: P/E x P/B = 67.6x vs 22.5 limit; 1 of 3 tests passed",
+      "es": "Precio 155,93 $ por encima del número de Graham 89,98 $: PER x P/VC = 67,6x frente al límite de 22,5; 1 de 3 pruebas superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "lynch",
+     "insufficient": false,
+     "reason": {
+      "en": "Grows 10% a year with P/E 12.3x (PEG 1.22x): fairly priced, not a bargain",
+      "es": "Crece 10 % al año con PER 12,3x (PEG 1,22x): precio justo, no una ganga"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "munger",
+     "insufficient": false,
+     "reason": {
+      "en": "Wonderful business (ROIC 34%, cash margin 20%) at a fair price: cash yield 5.2%",
+      "es": "Negocio excelente (ROIC 34 %, margen de caja 20 %) a precio razonable: rentabilidad de caja 5,2 %"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "fisher",
+     "insufficient": false,
+     "reason": {
+      "en": "Partial fit: revenue 5% a year, operating margin 20%; 2 of 5 tests passed",
+      "es": "Encaje parcial: ingresos 5 % al año, margen operativo 20 %; 2 de 5 pruebas superadas"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "greenblatt",
+     "insufficient": false,
+     "reason": {
+      "en": "Middle of the pack: earnings yield 5.0%, return on capital 77%",
+      "es": "En el término medio: rentabilidad del beneficio 5,0 %, rentabilidad del capital 77 %"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "templeton",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 12.3x is 39% below its own median 20.1x: priced with pessimism",
+      "es": "PER 12,3x, un 39 % por debajo de su mediana 20,1x: cotiza con pesimismo"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "klarman",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $155.93 is 6% above even the conservative value $147.50: no margin of safety",
+      "es": "Precio 155,93 $, un 6 % por encima incluso del valor conservador 147,50 $: sin margen de seguridad"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "bogle",
+     "insufficient": false,
+     "reason": {
+      "en": "The index did better: stock -2.4% a year vs index 9.7% over 5 years; a broad fund was the simpler choice",
+      "es": "El índice lo hizo mejor: acción -2,4 % al año frente a índice 9,7 % en 5 años; un fondo indexado era más sencillo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "dreman",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 12.3x, 1 of 3 cheapness tests passed: not cheap enough to be a contrarian pick",
+      "es": "PER 12,3x, 1 de 3 pruebas de baratura superadas: no es lo bastante barata para ser contrarian"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "oneil",
+     "insufficient": false,
+     "reason": {
+      "en": "3 of 6 CAN SLIM tests pass: a partial leader",
+      "es": "3 de 6 pruebas CAN SLIM superadas: líder parcial"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "piotroski",
+     "insufficient": false,
+     "reason": {
+      "en": "F-score 6 of 9: middle of the scale (8-9 strong, 0-3 weak)",
+      "es": "F-score 6 de 9: tramo medio de la escala (8-9 fuerte, 0-3 débil)"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dorsey",
+     "insufficient": false,
+     "reason": {
+      "en": "Some moat evidence: 2 of 5 tests pass (ROIC 34%)",
+      "es": "Cierta evidencia de foso: 2 de 5 pruebas superadas (ROIC 34 %)"
+     },
+     "verdict": "WAIT"
+    }
+   ]
+  },
+  "T": {
+   "consensus": {
+    "en": "More doubts than support",
+    "es": "Más dudas que apoyos"
+   },
+   "fiscal_year": "FY2025",
+   "fiscal_year_end": "2025-12-31",
+   "name": "At&T Inc.",
+   "price": 22.98,
+   "price_date": "2026-12-07",
+   "sources": {
+    "S1": {
+     "date": "2026-02-09",
+     "url": "https://www.sec.gov/Archives/edgar/data/732717/000073271726000120/",
+     "url2": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000732717.json"
+    },
+    "S2": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/market-data.json"
+    },
+    "S3": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/history/T.json"
+    },
+    "S4": {
+     "date": "2026-12-08",
+     "url": "https://equityintrinsic.com/data/valuations.json"
+    }
+   },
+   "tally": {
+    "AGAINST": 5,
+    "FOR": 1,
+    "WAIT": 7,
+    "insufficient": 2
+   },
+   "verdicts": [
+    {
+     "id": "buffett",
+     "insufficient": false,
+     "reason": {
+      "en": "Weak record: only 1 of 4 quality tests passed (ROE 17%, profit years 4/5)",
+      "es": "Historial flojo: solo 1 de 4 pruebas de calidad superadas (ROE 17 %, años con beneficio 4/5)"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "graham",
+     "insufficient": false,
+     "reason": {
+      "en": "2 of 5 defensive-investor tests passed; P/E x P/B = 9.9x vs 22.5",
+      "es": "2 de 5 pruebas del inversor defensivo superadas; PER x P/VC = 9,9x frente a 22,5"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "lynch",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: EPS growth or P/E cannot be computed",
+      "es": "datos insuficientes: no se puede calcular el crecimiento del BPA o el PER"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "munger",
+     "insufficient": false,
+     "reason": {
+      "en": "Not a high-return business: ROIC 5% and 1 of 4 quality tests passed",
+      "es": "No es un negocio de alta rentabilidad: ROIC 5 % y 1 de 4 pruebas de calidad superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "fisher",
+     "insufficient": false,
+     "reason": {
+      "en": "Growth too low or margin too thin: revenue -2.6% a year, operating margin 19.2%",
+      "es": "Crecimiento demasiado bajo o margen demasiado estrecho: ingresos -2,6 % al año, margen operativo 19,2 %"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "greenblatt",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: earnings yield or return on capital cannot be computed from the filing",
+      "es": "datos insuficientes: no se puede calcular la rentabilidad del beneficio o del capital con el informe presentado"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "templeton",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 7.6x is close to its own median 8.5x (ratio 0.89x): no bargain vs its history",
+      "es": "PER 7,6x cerca de su mediana 8,5x (ratio 0,89x): sin ganga frente a su historia"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "klarman",
+     "insufficient": false,
+     "reason": {
+      "en": "Only 21% below conservative value $29.21: needs 30% or more",
+      "es": "Solo un 21 % por debajo del valor conservador 29,21 $: haría falta 30 % o más"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "bogle",
+     "insufficient": false,
+     "reason": {
+      "en": "Default is the index fund: stock 5.3% a year vs index 9.7% over 5 years is not clearly exceptional",
+      "es": "Por defecto, el fondo indexado: acción 5,3 % al año frente a índice 9,7 % en 5 años no es claramente excepcional"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dreman",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 7.6x, 4 of 4 cheapness tests passed: not cheap enough to be a contrarian pick",
+      "es": "PER 7,6x, 4 de 4 pruebas de baratura superadas: no es lo bastante barata para ser contrarian"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "oneil",
+     "insufficient": false,
+     "reason": {
+      "en": "Only 2 of 5 CAN SLIM tests pass: growth or leadership is missing",
+      "es": "Solo 2 de 5 pruebas CAN SLIM superadas: falta crecimiento o liderazgo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "piotroski",
+     "insufficient": false,
+     "reason": {
+      "en": "F-score 7 of 8: improving finances (ROA 5.6%, cash flow above profit)",
+      "es": "F-score 7 de 8: finanzas que mejoran (ROA 5,6 %, caja por encima del beneficio)"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "dorsey",
+     "insufficient": false,
+     "reason": {
+      "en": "No moat evidence: only 1 of 5 tests pass (ROIC 5%)",
+      "es": "Sin evidencia de foso: solo 1 de 5 pruebas superadas (ROIC 5 %)"
+     },
+     "verdict": "AGAINST"
+    }
+   ]
+  },
+  "VZ": {
+   "consensus": {
+    "en": "Mixed table: no clear consensus",
+    "es": "Mesa dividida: sin consenso claro"
+   },
+   "fiscal_year": "FY2025",
+   "fiscal_year_end": "2025-12-31",
+   "name": "Verizon Communications Inc",
+   "price": 48.72,
+   "price_date": "2026-12-07",
+   "sources": {
+    "S1": {
+     "date": "2026-02-17",
+     "url": "https://www.sec.gov/Archives/edgar/data/732712/000073271226000007/",
+     "url2": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000732712.json"
+    },
+    "S2": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/market-data.json"
+    },
+    "S3": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/history/VZ.json"
+    },
+    "S4": {
+     "date": "2026-12-08",
+     "url": "https://equityintrinsic.com/data/valuations.json"
+    }
+   },
+   "tally": {
+    "AGAINST": 5,
+    "FOR": 2,
+    "WAIT": 6,
+    "insufficient": 3
+   },
+   "verdicts": [
+    {
+     "id": "buffett",
+     "insufficient": false,
+     "reason": {
+      "en": "Strong record (ROE 17%) but price 26% above intrinsic value $39",
+      "es": "Buen historial (ROE 17 %) pero precio 26 % por encima del valor intrínseco 39 $"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "graham",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $48.72 is above the Graham number $47.78: P/E x P/B = 23.4x vs 22.5 limit; 2 of 5 tests passed",
+      "es": "Precio 48,72 $ por encima del número de Graham 47,78 $: PER x P/VC = 23,4x frente al límite de 22,5; 2 de 5 pruebas superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "lynch",
+     "insufficient": false,
+     "reason": {
+      "en": "EPS is not growing (-1% a year over 5 years) while P/E is 12.0x",
+      "es": "El BPA no crece (-1 % al año en 5 años) con un PER de 12,0x"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "munger",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: return on invested capital cannot be computed",
+      "es": "datos insuficientes: no se puede calcular la rentabilidad del capital invertido"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "fisher",
+     "insufficient": false,
+     "reason": {
+      "en": "Growth too low or margin too thin: revenue 1.5% a year, operating margin 21.2%",
+      "es": "Crecimiento demasiado bajo o margen demasiado estrecho: ingresos 1,5 % al año, margen operativo 21,2 %"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "greenblatt",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: earnings yield or return on capital cannot be computed from the filing",
+      "es": "datos insuficientes: no se puede calcular la rentabilidad del beneficio o del capital con el informe presentado"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "templeton",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 12.0x is close to its own median 13.2x (ratio 0.91x): no bargain vs its history",
+      "es": "PER 12,0x cerca de su mediana 13,2x (ratio 0,91x): sin ganga frente a su historia"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "klarman",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: no discounted-cash-flow value or bearish scenario on the site for this stock",
+      "es": "datos insuficientes: la web no tiene valor por flujo descontado o escenario bajista para esta acción"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "bogle",
+     "insufficient": false,
+     "reason": {
+      "en": "The index did better: stock -1.1% a year vs index 9.7% over 5 years; a broad fund was the simpler choice",
+      "es": "El índice lo hizo mejor: acción -1,1 % al año frente a índice 9,7 % en 5 años; un fondo indexado era más sencillo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "dreman",
+     "insufficient": false,
+     "reason": {
+      "en": "Out of favour and sound: P/E 12.0x, 4 of 4 cheapness tests passed, ROE 17%",
+      "es": "Fuera de moda y sólida: PER 12,0x, 4 de 4 pruebas de baratura superadas, ROE 17 %"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "oneil",
+     "insufficient": false,
+     "reason": {
+      "en": "Only 2 of 6 CAN SLIM tests pass: growth or leadership is missing",
+      "es": "Solo 2 de 6 pruebas CAN SLIM superadas: falta crecimiento o liderazgo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "piotroski",
+     "insufficient": false,
+     "reason": {
+      "en": "F-score 6 of 7: improving finances (ROA 4.6%, cash flow above profit)",
+      "es": "F-score 6 de 7: finanzas que mejoran (ROA 4,6 %, caja por encima del beneficio)"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "dorsey",
+     "insufficient": false,
+     "reason": {
+      "en": "Wide-moat evidence (4 of 4 tests) but price is 26% above value $39",
+      "es": "Evidencia de foso amplio (4 de 4 pruebas) pero el precio está un 26 % por encima del valor 39 $"
+     },
+     "verdict": "WAIT"
+    }
+   ]
+  },
+  "WMT": {
+   "consensus": {
+    "en": "Broad rejection: the table leans clearly against",
+    "es": "Rechazo amplio: la mesa se inclina claramente en contra"
+   },
+   "fiscal_year": "FY2026",
+   "fiscal_year_end": "2026-01-31",
+   "name": "Walmart Inc.",
+   "price": 125.72,
+   "price_date": "2026-12-07",
+   "sources": {
+    "S1": {
+     "date": "2026-03-13",
+     "url": "https://www.sec.gov/Archives/edgar/data/104169/000010416926000055/",
+     "url2": "https://data.sec.gov/api/xbrl/companyfacts/CIK0000104169.json"
+    },
+    "S2": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/market-data.json"
+    },
+    "S3": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/history/WMT.json"
+    },
+    "S4": {
+     "date": "2026-12-08",
+     "url": "https://equityintrinsic.com/data/valuations.json"
+    }
+   },
+   "tally": {
+    "AGAINST": 8,
+    "FOR": 1,
+    "WAIT": 4,
+    "insufficient": 0
+   },
+   "verdicts": [
+    {
+     "id": "buffett",
+     "insufficient": false,
+     "reason": {
+      "en": "Strong record (ROE 22%) but price 263% above intrinsic value $35",
+      "es": "Buen historial (ROE 22 %) pero precio 263 % por encima del valor intrínseco 35 $"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "graham",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $125.72 is above the Graham number $27.62: P/E x P/B = 466.2x vs 22.5 limit; 2 of 5 tests passed",
+      "es": "Precio 125,72 $ por encima del número de Graham 27,62 $: PER x P/VC = 466,2x frente al límite de 22,5; 2 de 5 pruebas superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "lynch",
+     "insufficient": false,
+     "reason": {
+      "en": "EPS is not growing (-10% a year over 5 years) while P/E is 46.1x",
+      "es": "El BPA no crece (-10 % al año en 5 años) con un PER de 46,1x"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "munger",
+     "insufficient": false,
+     "reason": {
+      "en": "Wonderful business (ROIC 17%) but cash yield is only 1.5%, about 68 years of cash flow",
+      "es": "Negocio excelente (ROIC 17 %) pero la rentabilidad de caja es solo 1,5 %, unos 68 años de caja"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "fisher",
+     "insufficient": false,
+     "reason": {
+      "en": "Growth too low or margin too thin: revenue 5.0% a year, operating margin 4.2%",
+      "es": "Crecimiento demasiado bajo o margen demasiado estrecho: ingresos 5,0 % al año, margen operativo 4,2 %"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "greenblatt",
+     "insufficient": false,
+     "reason": {
+      "en": "Earnings yield 2.9% is too low for the formula (return on capital 22%)",
+      "es": "La rentabilidad del beneficio 2,9 % es demasiado baja para la fórmula (rentabilidad del capital 22 %)"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "templeton",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 46.1x is 222% above its own median 14.3x: priced with optimism",
+      "es": "PER 46,1x, un 222 % por encima de su mediana 14,3x: cotiza con optimismo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "klarman",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $125.72 is 447% above even the conservative value $22.98: no margin of safety",
+      "es": "Precio 125,72 $, un 447 % por encima incluso del valor conservador 22,98 $: sin margen de seguridad"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "bogle",
+     "insufficient": false,
+     "reason": {
+      "en": "Default is the index fund: stock 22.4% a year vs index 9.7% over 5 years is not clearly exceptional",
+      "es": "Por defecto, el fondo indexado: acción 22,4 % al año frente a índice 9,7 % en 5 años no es claramente excepcional"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dreman",
+     "insufficient": false,
+     "reason": {
+      "en": "The market loves it: P/E 46.1x is far from a contrarian price (15 or less)",
+      "es": "El mercado la adora: el PER 46,1x está lejos de un precio contrarian (15 o menos)"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "oneil",
+     "insufficient": false,
+     "reason": {
+      "en": "Only 2 of 6 CAN SLIM tests pass: growth or leadership is missing",
+      "es": "Solo 2 de 6 pruebas CAN SLIM superadas: falta crecimiento o liderazgo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "piotroski",
+     "insufficient": false,
+     "reason": {
+      "en": "F-score 8 of 9: improving finances (ROA 8.4%, cash flow above profit)",
+      "es": "F-score 8 de 9: finanzas que mejoran (ROA 8,4 %, caja por encima del beneficio)"
+     },
+     "verdict": "FOR"
+    },
+    {
+     "id": "dorsey",
+     "insufficient": false,
+     "reason": {
+      "en": "Some moat evidence: 3 of 5 tests pass (ROIC 17%)",
+      "es": "Cierta evidencia de foso: 3 de 5 pruebas superadas (ROIC 17 %)"
+     },
+     "verdict": "WAIT"
+    }
+   ]
+  },
+  "XOM": {
+   "consensus": {
+    "en": "More doubts than support",
+    "es": "Más dudas que apoyos"
+   },
+   "fiscal_year": "FY2025",
+   "fiscal_year_end": "2025-12-31",
+   "name": "Exxonmobil Holdings Corp",
+   "price": 162.15,
+   "price_date": "2026-12-07",
+   "sources": {
+    "S1": {
+     "date": "2026-02-18",
+     "url": "https://www.sec.gov/Archives/edgar/data/2115436/000003408826000045/",
+     "url2": "https://data.sec.gov/api/xbrl/companyfacts/CIK0002115436.json"
+    },
+    "S2": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/market-data.json"
+    },
+    "S3": {
+     "date": "2026-12-07",
+     "url": "https://equityintrinsic.com/data/history/XOM.json"
+    },
+    "S4": {
+     "date": "2026-12-08",
+     "url": "https://equityintrinsic.com/data/valuations.json"
+    }
+   },
+   "tally": {
+    "AGAINST": 5,
+    "FOR": 0,
+    "WAIT": 8,
+    "insufficient": 2
+   },
+   "verdicts": [
+    {
+     "id": "buffett",
+     "insufficient": false,
+     "reason": {
+      "en": "Mixed record: 2 of 3 quality tests passed",
+      "es": "Historial mixto: 2 de 3 pruebas de calidad superadas"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "graham",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $162.15 is above the Graham number $95.30: P/E x P/B = 65.1x vs 22.5 limit; 3 of 5 tests passed",
+      "es": "Precio 162,15 $ por encima del número de Graham 95,30 $: PER x P/VC = 65,1x frente al límite de 22,5; 3 de 5 pruebas superadas"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "lynch",
+     "insufficient": false,
+     "reason": {
+      "en": "EPS is not growing (-20% a year over 3 years) while P/E is 24.2x",
+      "es": "El BPA no crece (-20 % al año en 3 años) con un PER de 24,2x"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "munger",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: return on invested capital cannot be computed",
+      "es": "datos insuficientes: no se puede calcular la rentabilidad del capital invertido"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "fisher",
+     "insufficient": false,
+     "reason": {
+      "en": "Partial fit: revenue 13% a year, operating margin 12%; 2 of 5 tests passed",
+      "es": "Encaje parcial: ingresos 13 % al año, margen operativo 12 %; 2 de 5 pruebas superadas"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "greenblatt",
+     "insufficient": true,
+     "reason": {
+      "en": "insufficient data: earnings yield or return on capital cannot be computed from the filing",
+      "es": "datos insuficientes: no se puede calcular la rentabilidad del beneficio o del capital con el informe presentado"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "templeton",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 24.2x is 74% above its own median 13.9x: priced with optimism",
+      "es": "PER 24,2x, un 74 % por encima de su mediana 13,9x: cotiza con optimismo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "klarman",
+     "insufficient": false,
+     "reason": {
+      "en": "Price $162.15 is 138% above even the conservative value $68.14: no margin of safety",
+      "es": "Precio 162,15 $, un 138 % por encima incluso del valor conservador 68,14 $: sin margen de seguridad"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "bogle",
+     "insufficient": false,
+     "reason": {
+      "en": "Default is the index fund: stock 21.6% a year vs index 9.7% over 5 years is not clearly exceptional",
+      "es": "Por defecto, el fondo indexado: acción 21,6 % al año frente a índice 9,7 % en 5 años no es claramente excepcional"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dreman",
+     "insufficient": false,
+     "reason": {
+      "en": "P/E 24.2x, 1 of 4 cheapness tests passed: not cheap enough to be a contrarian pick",
+      "es": "PER 24,2x, 1 de 4 pruebas de baratura superadas: no es lo bastante barata para ser contrarian"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "oneil",
+     "insufficient": false,
+     "reason": {
+      "en": "Only 2 of 6 CAN SLIM tests pass: growth or leadership is missing",
+      "es": "Solo 2 de 6 pruebas CAN SLIM superadas: falta crecimiento o liderazgo"
+     },
+     "verdict": "AGAINST"
+    },
+    {
+     "id": "piotroski",
+     "insufficient": false,
+     "reason": {
+      "en": "F-score 4 of 7: middle of the scale (8-9 strong, 0-3 weak)",
+      "es": "F-score 4 de 7: tramo medio de la escala (8-9 fuerte, 0-3 débil)"
+     },
+     "verdict": "WAIT"
+    },
+    {
+     "id": "dorsey",
+     "insufficient": false,
+     "reason": {
+      "en": "Some moat evidence: 2 of 4 tests pass (ROIC n/a)",
+      "es": "Cierta evidencia de foso: 2 de 4 pruebas superadas (ROIC n/a)"
+     },
+     "verdict": "WAIT"
+    }
+   ]
+  }
+ },
+ "universe": 60,
+ "updated": "2026-12-09",
+ "version": 1,
+ "with_data": 52
+}
