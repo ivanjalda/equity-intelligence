@@ -8,68 +8,68 @@
   "mantener": true,
   "fuente": "data/signals.json"
  },
- "fecha": "2026-12-08",
+ "fecha": "2026-12-09",
  "posiciones": 83,
- "valor_cartera_usd": 10088.01,
- "beneficio_total_usd": 88.01,
- "beneficio_total_pct": 0.88,
- "beneficio_medio_por_posicion_pct": 1.06,
+ "valor_cartera_usd": 9977.0,
+ "beneficio_total_usd": -23.0,
+ "beneficio_total_pct": -0.23,
+ "beneficio_medio_por_posicion_pct": -0.28,
  "aciertos_pct": 39.8,
- "ganan_al_sp500_pct": 83.1,
- "mismo_dinero_en_sp500_usd": -305.52,
- "perdida_maxima_pct": -0.34,
+ "ganan_al_sp500_pct": 71.1,
+ "mismo_dinero_en_sp500_usd": -381.8,
+ "perdida_maxima_pct": -0.95,
  "mejores": [
   {
    "ticker": "BRBR",
    "desde": "2026-11-14",
-   "ret_pct": 58.8
-  },
-  {
-   "ticker": "COLM",
-   "desde": "2026-10-28",
-   "ret_pct": 23.39
+   "ret_pct": 65.43
   },
   {
    "ticker": "ALSN",
    "desde": "2026-10-29",
-   "ret_pct": 22.62
+   "ret_pct": 18.0
   },
   {
    "ticker": "G",
    "desde": "2026-10-28",
-   "ret_pct": 16.51
+   "ret_pct": 16.33
+  },
+  {
+   "ticker": "COLM",
+   "desde": "2026-10-28",
+   "ret_pct": 15.12
   },
   {
    "ticker": "LKQ",
    "desde": "2026-10-28",
-   "ret_pct": 12.41
+   "ret_pct": 12.36
   }
  ],
  "peores": [
   {
    "ticker": "ODD",
    "desde": "2026-10-28",
-   "ret_pct": -39.84
+   "ret_pct": -37.02
   },
   {
    "ticker": "SFM",
    "desde": "2026-10-28",
-   "ret_pct": -20.17
+   "ret_pct": -19.85
   },
   {
    "ticker": "NICE",
    "desde": "2026-11-05",
-   "ret_pct": -20.1
+   "ret_pct": -18.18
   },
   {
    "ticker": "OTEX",
    "desde": "2026-10-28",
-   "ret_pct": -17.33
+   "ret_pct": -18.1
   },
   {
-   "ticker": "ADBE",
+   "ticker": "BKE",
    "desde": "2026-10-28",
-   "ret_pct": -12.08
+   "ret_pct": -14.48
   }
  ],
  "historial": [
@@ -82,6 +82,12 @@
   {
    "fecha": "2026-12-08",
    "valor_usd": 10088.01,
+   "aciertos_pct": 39.8,
+   "posiciones": 83
+  },
+  {
+   "fecha": "2026-12-09",
+   "valor_usd": 9977.0,
    "aciertos_pct": 39.8,
    "posiciones": 83
   }
@@ -196,8 +202,12 @@
    "valor_usd": 10039.69
   },
   {
-   "fecha": "2026-12-08",
-   "valor_usd": 10088.01
+   "fecha": "2026-12-07",
+   "valor_usd": 10030.54
+  },
+  {
+   "fecha": "2026-12-09",
+   "valor_usd": 9977.0
   }
  ]
 }
