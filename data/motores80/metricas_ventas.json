@@ -1,0 +1,10 @@
+{
+ "cambios": {},
+ "cifras": {
+  "viralidad.json.pesos.visitas": 8.0
+ },
+ "fuentes": [
+  "suscriptores.json",
+  "viralidad.json"
+ ]
+}

@@ -1,0 +1,224 @@
+[
+ {
+  "id": "i01_enlaces_ancla_variados",
+  "area": "seo",
+  "nombre": "Enlaces con texto ancla variado",
+  "que": "Detecta anclas repetidas («haz clic aquí») y propone anclas descriptivas por destino."
+ },
+ {
+  "id": "i02_paginas_ciudad_pais",
+  "area": "seo",
+  "nombre": "Páginas por país",
+  "que": "Propone páginas por país/región para las búsquedas locales de la marca."
+ },
+ {
+  "id": "i03_glosario_terminos",
+  "area": "seo",
+  "nombre": "Glosario de términos",
+  "que": "Crea una página glosario con los términos que más se repiten en la web y enlaza a cada guía."
+ },
+ {
+  "id": "i04_migas_pan",
+  "area": "seo",
+  "nombre": "Migas de pan",
+  "que": "Propone BreadcrumbList por carpeta con nombres reales de las páginas."
+ },
+ {
+  "id": "i05_busquedas_cola_larga",
+  "area": "seo",
+  "nombre": "Búsquedas de cola larga",
+  "que": "Combina palabra clave + intención (precio, para principiantes, paso a paso) para páginas nuevas."
+ },
+ {
+  "id": "i06_resumen_tabla_contenido",
+  "area": "seo",
+  "nombre": "Índice en páginas largas",
+  "que": "Añade tabla de contenido anclada a páginas de más de 1500 palabras."
+ },
+ {
+  "id": "i07_carruseles_cuadro",
+  "area": "social",
+  "nombre": "Carruseles desde tablas",
+  "que": "Convierte tablas y listas de la web en carruseles de 6 diapositivas con logo."
+ },
+ {
+  "id": "i08_hilos_x",
+  "area": "social",
+  "nombre": "Hilos para X/Threads",
+  "que": "Resume cada guía en un hilo de 6 mensajes con enlace."
+ },
+ {
+  "id": "i09_mejor_hora_publicar",
+  "area": "social",
+  "nombre": "Mejor hora de publicación",
+  "que": "Cruza datos de viralidad propios para recomendar horas por red."
+ },
+ {
+  "id": "i10_reciclar_contenido",
+  "area": "social",
+  "nombre": "Reciclaje de contenido",
+  "que": "Reprograma los 10 contenidos con mejor alcance cada 60 días con otro gancho."
+ },
+ {
+  "id": "i11_asuntos_ab",
+  "area": "email",
+  "nombre": "Asuntos A/B",
+  "que": "Propone dos asuntos por correo y registra cuál abre más (solo con datos propios)."
+ },
+ {
+  "id": "i12_segmentos_intereses",
+  "area": "email",
+  "nombre": "Segmentos por interés",
+  "que": "Propone segmentos de la lista según las páginas leídas."
+ },
+ {
+  "id": "i13_secuencia_premium",
+  "area": "email",
+  "nombre": "Secuencia hacia Premium",
+  "que": "Borrador de 4 correos para pasar de gratis a Premium con valor real."
+ },
+ {
+  "id": "i14_pruebas_titulares",
+  "area": "cro",
+  "nombre": "Pruebas de titulares",
+  "que": "Propone 2 titulares para la portada y mide clics con el contador propio."
+ },
+ {
+  "id": "i15_formularios_cortos",
+  "area": "cro",
+  "nombre": "Formularios más cortos",
+  "que": "Detecta formularios con más de 4 campos y propone quitar campos."
+ },
+ {
+  "id": "i16_preguntas_objeciones",
+  "area": "cro",
+  "nombre": "Preguntas de objeciones",
+  "que": "Lista las objeciones típicas de compra y dónde responderlas."
+ },
+ {
+  "id": "i17_garantia_visible",
+  "area": "cro",
+  "nombre": "Garantía visible",
+  "que": "Comprueba que la garantía/prueba gratis aparezca junto a cada botón de pago."
+ },
+ {
+  "id": "i18_podcasts_invitado",
+  "area": "alianzas",
+  "nombre": "Podcasts para invitados",
+  "que": "Búsqueda y mensaje para aparecer como invitado en podcasts del nicho."
+ },
+ {
+  "id": "i19_guest_posts",
+  "area": "alianzas",
+  "nombre": "Artículos de invitado",
+  "que": "Temas y mensaje para publicar artículos de invitado con enlace a la web."
+ },
+ {
+  "id": "i20_universidades_recursos",
+  "area": "alianzas",
+  "nombre": "Páginas de recursos",
+  "que": "Encuentra páginas de recursos de centros y asociaciones donde pedir que enlacen."
+ },
+ {
+  "id": "i21_preguntas_quora",
+  "area": "comunidad",
+  "nombre": "Preguntas de Quora",
+  "que": "Busca preguntas del nicho y prepara respuestas útiles con aviso de marca."
+ },
+ {
+  "id": "i22_grupos_facebook",
+  "area": "comunidad",
+  "nombre": "Grupos de Facebook",
+  "que": "Lista de grupos del nicho con sus normas de autopromoción."
+ },
+ {
+  "id": "i23_guia_pdf_gumroad",
+  "area": "marketplace",
+  "nombre": "Guía PDF para Gumroad",
+  "que": "Empaqueta una guía existente en PDF con logo y ficha de venta."
+ },
+ {
+  "id": "i24_curso_mini_udemy",
+  "area": "marketplace",
+  "nombre": "Mini curso",
+  "que": "Esquema de mini curso de 10 lecciones con las guías de la web."
+ },
+ {
+  "id": "i25_anual_vs_mensual",
+  "area": "precios",
+  "nombre": "Plan anual",
+  "que": "Calcula el ahorro del plan anual y propone el texto."
+ },
+ {
+  "id": "i26_ancla_de_precio",
+  "area": "precios",
+  "nombre": "Precio ancla",
+  "que": "Propone un plan superior que haga más claro el valor del plan central."
+ },
+ {
+  "id": "i27_actualizar_cifras",
+  "area": "contenido",
+  "nombre": "Cifras desactualizadas",
+  "que": "Detecta años (2023, 2024) en el texto y propone actualizarlos."
+ },
+ {
+  "id": "i28_preguntas_comentarios",
+  "area": "contenido",
+  "nombre": "Preguntas de los lectores",
+  "que": "Convierte las dudas recibidas en artículos nuevos."
+ },
+ {
+  "id": "i29_resumen_en_una_linea",
+  "area": "contenido",
+  "nombre": "Resumen de una línea",
+  "que": "Crea un resumen de una línea al inicio de cada guía larga."
+ },
+ {
+  "id": "i30_imagenes_webp",
+  "area": "rendimiento",
+  "nombre": "Imágenes WebP",
+  "que": "Convierte imágenes pesadas a WebP manteniendo el original."
+ },
+ {
+  "id": "i31_carga_perezosa",
+  "area": "rendimiento",
+  "nombre": "Carga perezosa",
+  "que": "Añade loading=lazy a las imágenes bajo el primer pantallazo."
+ },
+ {
+  "id": "i32_cabeceras_cloudflare",
+  "area": "seguridad",
+  "nombre": "Cabeceras de seguridad",
+  "que": "Comprueba cabeceras de seguridad servidas por Cloudflare."
+ },
+ {
+  "id": "i33_pruebas_formularios",
+  "area": "fiabilidad",
+  "nombre": "Prueba de formularios",
+  "que": "Comprueba cada día que el formulario de alta responde."
+ },
+ {
+  "id": "i34_cookies_consentimiento",
+  "area": "legal",
+  "nombre": "Consentimiento de cookies",
+  "que": "Comprueba que no se carguen scripts de seguimiento antes del permiso."
+ },
+ {
+  "id": "i35_contraste_colores",
+  "area": "diseno",
+  "nombre": "Contraste de colores",
+  "que": "Calcula el contraste de los colores de marca en texto y botones."
+ },
+ {
+  "id": "i36_calidad_borradores",
+  "area": "ia",
+  "nombre": "Calidad de borradores IA",
+  "que": "Puntúa cada borrador de IA (repeticiones, cifras sin fuente) antes de proponerlo."
+ },
+ {
+  "id": "i37_motores_sin_uso",
+  "area": "mejora",
+  "nombre": "Motores sin consumidores",
+  "que": "Detecta motores cuyos resultados nadie lee."
+ }
+]

@@ -1,0 +1,128 @@
+# Títulos propuestos
+
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-09
+
+> PROPUESTA: nada de esto se publica ni se envía solo. Revisar y aplicar a mano o con el revisor.
+
+| Página | Problema | Propuesta |
+|---|---|---|
+| en/index.html | largo (74) | Equity Intrinsic | Intrinsic value and investment | Equity Intrin |
+| en/intrinsic-value/A.html | largo (96) | Agilent Technologies, Inc. (A) intrinsic value: estimate | Equity |
+| en/intrinsic-value/AAON.html | largo (83) | Aaon, Inc. (AAON) intrinsic value: estimate and margin of | Equit |
+| en/intrinsic-value/AAPL.html | largo (83) | Apple Inc. (AAPL) intrinsic value: estimate and margin of | Equit |
+| en/intrinsic-value/ABT.html | largo (91) | Abbott Laboratories (ABT) intrinsic value: estimate and | Equity  |
+| en/intrinsic-value/ACGL.html | largo (96) | Arch Capital Group Ltd. (ACGL) intrinsic value: estimate | Equity |
+| en/intrinsic-value/ACM.html | largo (77) | Aecom (ACM) intrinsic value: estimate and margin of | Equity Intr |
+| en/intrinsic-value/ACN.html | largo (85) | Accenture Plc (ACN) intrinsic value: estimate and margin | Equity |
+| en/intrinsic-value/ADBE.html | largo (83) | Adobe Inc. (ADBE) intrinsic value: estimate and margin of | Equit |
+| en/intrinsic-value/ADI.html | largo (90) | Analog Devices Inc (ADI) intrinsic value: estimate and | Equity I |
+| en/intrinsic-value/ADM.html | largo (97) | Archer-Daniels-Midland Co (ADM) intrinsic value: estimate | Equit |
+| en/intrinsic-value/ADP.html | largo (101) | Automatic Data Processing Inc (ADP) intrinsic value: | Equity Int |
+| en/intrinsic-value/ADSK.html | largo (87) | Autodesk, Inc. (ADSK) intrinsic value: estimate and | Equity Intr |
+| en/intrinsic-value/AEM.html | largo (94) | Agnico Eagle Mines Ltd (AEM) intrinsic value: estimate | Equity I |
+| en/intrinsic-value/AEO.html | largo (101) | American Eagle Outfitters Inc (AEO) intrinsic value: | Equity Int |
+| en/intrinsic-value/AEP.html | largo (102) | American Electric Power Co Inc (AEP) intrinsic value: | Equity In |
+| en/intrinsic-value/AFL.html | largo (81) | Aflac Inc (AFL) intrinsic value: estimate and margin of | Equity  |
+| en/intrinsic-value/AGI.html | largo (87) | Alamos Gold Inc (AGI) intrinsic value: estimate and | Equity Intr |
+| en/intrinsic-value/AGX.html | largo (81) | Argan Inc (AGX) intrinsic value: estimate and margin of | Equity  |
+| en/intrinsic-value/AIG.html | largo (106) | American International Group, Inc. (AIG) intrinsic value: | Equit |
+| en/intrinsic-value/AIZ.html | largo (86) | Assurant, Inc. (AIZ) intrinsic value: estimate and margin | Equit |
+| en/intrinsic-value/AJG.html | largo (97) | Arthur J. Gallagher & Co. (AJG) intrinsic value: estimate | Equit |
+| en/intrinsic-value/ALC.html | largo (81) | Alcon Inc (ALC) intrinsic value: estimate and margin of | Equity  |
+| en/intrinsic-value/ALGN.html | largo (93) | Align Technology Inc (ALGN) intrinsic value: estimate and | Equit |
+| en/intrinsic-value/ALLE.html | largo (85) | Allegion Plc (ALLE) intrinsic value: estimate and margin | Equity |
+| en/intrinsic-value/ALLY.html | largo (92) | Ally Financial Inc. (ALLY) intrinsic value: estimate and | Equity |
+| en/intrinsic-value/AMAT.html | largo (98) | Applied Materials Inc /De (AMAT) intrinsic value: | Equity Intrin |
+| en/intrinsic-value/AMCR.html | largo (82) | Amcor Plc (AMCR) intrinsic value: estimate and margin of | Equity |
+| en/intrinsic-value/AMD.html | largo (98) | Advanced Micro Devices Inc (AMD) intrinsic value: | Equity Intrin |
+| en/intrinsic-value/AME.html | largo (83) | Ametek Inc/ (AME) intrinsic value: estimate and margin of | Equit |
+| en/intrinsic-value/AMG.html | largo (103) | Affiliated Managers Group, Inc. (AMG) intrinsic value: | Equity I |
+| en/intrinsic-value/AMGN.html | largo (82) | Amgen Inc (AMGN) intrinsic value: estimate and margin of | Equity |
+| en/intrinsic-value/AMKR.html | largo (95) | Amkor Technology, Inc. (AMKR) intrinsic value: estimate | Equity  |
+| en/intrinsic-value/AMP.html | largo (96) | Ameriprise Financial Inc (AMP) intrinsic value: estimate | Equity |
+| en/intrinsic-value/AMRZ.html | largo (83) | Amrize Ltd (AMRZ) intrinsic value: estimate and margin of | Equit |
+| en/intrinsic-value/AMZN.html | largo (87) | Amazon Com Inc (AMZN) intrinsic value: estimate and | Equity Intr |
+| en/intrinsic-value/ANF.html | largo (99) | Abercrombie & Fitch Co /De/ (ANF) intrinsic value: | Equity Intri |
+| en/intrinsic-value/AON.html | largo (79) | Aon Plc (AON) intrinsic value: estimate and margin of | Equity In |
+| en/intrinsic-value/APA.html | largo (80) | Apa Corp (APA) intrinsic value: estimate and margin of | Equity I |
+| en/intrinsic-value/APH.html | largo (90) | Amphenol Corp /De/ (APH) intrinsic value: estimate and | Equity I |
+| en/intrinsic-value/APO.html | largo (102) | Apollo Global Management, Inc. (APO) intrinsic value: | Equity In |
+| en/intrinsic-value/APP.html | largo (85) | Applovin Corp (APP) intrinsic value: estimate and margin | Equity |
+| en/intrinsic-value/APTV.html | largo (82) | Aptiv Plc (APTV) intrinsic value: estimate and margin of | Equity |
+| en/intrinsic-value/ARMK.html | largo (80) | Aramark (ARMK) intrinsic value: estimate and margin of | Equity I |
+| en/intrinsic-value/ASO.html | largo (103) | Academy Sports & Outdoors, Inc. (ASO) intrinsic value: | Equity I |
+| en/intrinsic-value/ASX.html | largo (104) | Ase Technology Holding Co., Ltd. (ASX) intrinsic value: | Equity  |
+| en/intrinsic-value/ATEN.html | largo (91) | A10 Networks, Inc. (ATEN) intrinsic value: estimate and | Equity  |
+| en/intrinsic-value/AU.html | largo (92) | Anglogold Ashanti Plc (AU) intrinsic value: estimate and | Equity |
+| en/intrinsic-value/AVGO.html | largo (86) | Broadcom Inc. (AVGO) intrinsic value: estimate and margin | Equit |
+| en/intrinsic-value/AXP.html | largo (91) | American Express Co (AXP) intrinsic value: estimate and | Equity  |
+| en/intrinsic-value/AZN.html | largo (87) | Astrazeneca Plc (AZN) intrinsic value: estimate and | Equity Intr |
+| en/intrinsic-value/AZO.html | largo (84) | Autozone Inc (AZO) intrinsic value: estimate and margin | Equity  |
+| en/intrinsic-value/B.html | largo (89) | Barrick Mining Corp (B) intrinsic value: estimate and | Equity In |
+| en/intrinsic-value/BABA.html | largo (98) | Alibaba Group Holding Ltd (BABA) intrinsic value: | Equity Intrin |
+| en/intrinsic-value/BAC.html | largo (97) | Bank Of America Corp /De/ (BAC) intrinsic value: estimate | Equit |
+| en/intrinsic-value/BAH.html | largo (104) | Booz Allen Hamilton Holding Corp (BAH) intrinsic value: | Equity  |
+| en/intrinsic-value/BALL.html | largo (82) | Ball Corp (BALL) intrinsic value: estimate and margin of | Equity |
+| en/intrinsic-value/BBWI.html | largo (96) | Bath & Body Works, Inc. (BBWI) intrinsic value: estimate | Equity |
+| en/intrinsic-value/BBY.html | largo (87) | Best Buy Co Inc (BBY) intrinsic value: estimate and | Equity Intr |
+| en/intrinsic-value/BEN.html | largo (94) | Franklin Templeton Inc (BEN) intrinsic value: estimate | Equity I |
+| en/intrinsic-value/BHP.html | largo (85) | Bhp Group Ltd (BHP) intrinsic value: estimate and margin | Equity |
+| en/intrinsic-value/BIIB.html | largo (84) | Biogen Inc. (BIIB) intrinsic value: estimate and margin | Equity  |
+| en/intrinsic-value/BJ.html | largo (105) | Bj'S Wholesale Club Holdings, Inc. (BJ) intrinsic value: | Equity |
+| en/intrinsic-value/BLK.html | largo (87) | Blackrock, Inc. (BLK) intrinsic value: estimate and | Equity Intr |
+| en/intrinsic-value/BMRN.html | largo (100) | Biomarin Pharmaceutical Inc (BMRN) intrinsic value: | Equity Intr |
+| en/intrinsic-value/BNY.html | largo (100) | Bank Of New York Mellon Corp (BNY) intrinsic value: | Equity Intr |
+| en/intrinsic-value/BR.html | largo (107) | Broadridge Financial Solutions, Inc. (BR) intrinsic | Equity Intr |
+| en/intrinsic-value/BRK.B.html | largo (96) | Berkshire Hathaway Inc (BRK.B) intrinsic value: estimate | Equity |
+| en/intrinsic-value/BSX.html | largo (94) | Boston Scientific Corp (BSX) intrinsic value: estimate | Equity I |
+| en/intrinsic-value/BURL.html | largo (96) | Burlington Stores, Inc. (BURL) intrinsic value: estimate | Equity |
+| en/intrinsic-value/BWA.html | largo (86) | Borgwarner Inc (BWA) intrinsic value: estimate and margin | Equit |
+| en/intrinsic-value/BWXT.html | largo (95) | Bwx Technologies, Inc. (BWXT) intrinsic value: estimate | Equity  |
+| en/intrinsic-value/BX.html | largo (86) | Blackstone Inc. (BX) intrinsic value: estimate and margin | Equit |
+| en/intrinsic-value/C.html | largo (83) | Citigroup Inc (C) intrinsic value: estimate and margin of | Equit |
+| en/intrinsic-value/CACI.html | largo (100) | Caci International Inc /De/ (CACI) intrinsic value: | Equity Intr |
+| en/intrinsic-value/CAKE.html | largo (95) | Cheesecake Factory Inc (CAKE) intrinsic value: estimate | Equity  |
+| en/intrinsic-value/CARR.html | largo (92) | Carrier Global Corp (CARR) intrinsic value: estimate and | Equity |
+| en/intrinsic-value/CASY.html | largo (98) | Caseys General Stores Inc (CASY) intrinsic value: | Equity Intrin |
+| en/intrinsic-value/CAT.html | largo (87) | Caterpillar Inc (CAT) intrinsic value: estimate and | Equity Intr |
+| en/intrinsic-value/CB.html | largo (80) | Chubb Ltd (CB) intrinsic value: estimate and margin of | Equity I |
+| en/intrinsic-value/CCK.html | largo (92) | Crown Holdings, Inc. (CCK) intrinsic value: estimate and | Equity |
+| en/intrinsic-value/CDNS.html | largo (99) | Cadence Design Systems Inc (CDNS) intrinsic value: | Equity Intri |
+| en/intrinsic-value/CDW.html | largo (80) | Cdw Corp (CDW) intrinsic value: estimate and margin of | Equity I |
+| en/intrinsic-value/CE.html | largo (84) | Celanese Corp (CE) intrinsic value: estimate and margin | Equity  |
+| en/intrinsic-value/CF.html | largo (99) | Cf Industries Holdings, Inc. (CF) intrinsic value: | Equity Intri |
+| en/intrinsic-value/CFG.html | largo (103) | Citizens Financial Group Inc/Ri (CFG) intrinsic value: | Equity I |
+| en/intrinsic-value/CHD.html | largo (99) | Church & Dwight Co Inc /De/ (CHD) intrinsic value: | Equity Intri |
+| en/intrinsic-value/CHKP.html | largo (110) | Check Point Software Technologies Ltd (CHKP) intrinsic | Equity I |
+| en/intrinsic-value/CHRW.html | largo (103) | C. H. Robinson Worldwide, Inc. (CHRW) intrinsic value: | Equity I |
+| en/intrinsic-value/CI.html | largo (82) | Cigna Group (CI) intrinsic value: estimate and margin of | Equity |
+| en/intrinsic-value/CL.html | largo (91) | Colgate Palmolive Co (CL) intrinsic value: estimate and | Equity  |
+| en/intrinsic-value/CLF.html | largo (93) | Cleveland-Cliffs Inc. (CLF) intrinsic value: estimate and | Equit |
+| en/intrinsic-value/CLH.html | largo (89) | Clean Harbors Inc (CLH) intrinsic value: estimate and | Equity In |
+| en/intrinsic-value/CLX.html | largo (86) | Clorox Co /De/ (CLX) intrinsic value: estimate and margin | Equit |
+| en/intrinsic-value/CME.html | largo (86) | Cme Group Inc. (CME) intrinsic value: estimate and margin | Equit |
+| en/intrinsic-value/CMG.html | largo (98) | Chipotle Mexican Grill Inc (CMG) intrinsic value: | Equity Intrin |
+| en/intrinsic-value/CMI.html | largo (83) | Cummins Inc (CMI) intrinsic value: estimate and margin of | Equit |
+| en/intrinsic-value/CMS.html | largo (87) | Cms Energy Corp (CMS) intrinsic value: estimate and | Equity Intr |
+| en/intrinsic-value/CNH.html | largo (91) | Cnh Industrial N.V. (CNH) intrinsic value: estimate and | Equity  |
+| en/intrinsic-value/CNM.html | largo (89) | Core & Main, Inc. (CNM) intrinsic value: estimate and | Equity In |
+| en/intrinsic-value/COF.html | largo (98) | Capital One Financial Corp (COF) intrinsic value: | Equity Intrin |
+| en/intrinsic-value/COIN.html | largo (94) | Coinbase Global, Inc. (COIN) intrinsic value: estimate | Equity I |
+| en/intrinsic-value/COLB.html | largo (102) | Columbia Banking System, Inc. (COLB) intrinsic value: | Equity In |
+| en/intrinsic-value/COP.html | largo (86) | Conocophillips (COP) intrinsic value: estimate and margin | Equit |
+| en/intrinsic-value/COR.html | largo (85) | Cencora, Inc. (COR) intrinsic value: estimate and margin | Equity |
+| en/intrinsic-value/COST.html | largo (99) | Costco Wholesale Corp /New (COST) intrinsic value: | Equity Intri |
+| en/intrinsic-value/CPAY.html | largo (85) | Corpay, Inc. (CPAY) intrinsic value: estimate and margin | Equity |
+| en/intrinsic-value/CPB.html | largo (85) | Campbell'S Co (CPB) intrinsic value: estimate and margin | Equity |
+| en/intrinsic-value/CPRT.html | largo (83) | Copart Inc (CPRT) intrinsic value: estimate and margin of | Equit |
+| en/intrinsic-value/CRH.html | largo (89) | Crh Public Ltd Co (CRH) intrinsic value: estimate and | Equity In |
+| en/intrinsic-value/CRL.html | largo (118) | Charles River Laboratories International, Inc. (CRL) | Equity Int |
+| en/intrinsic-value/CRM.html | largo (88) | Salesforce, Inc. (CRM) intrinsic value: estimate and | Equity Int |
+| en/intrinsic-value/CROX.html | largo (84) | Crocs, Inc. (CROX) intrinsic value: estimate and margin | Equity  |
+| en/intrinsic-value/CRS.html | largo (97) | Carpenter Technology Corp (CRS) intrinsic value: estimate | Equit |
+| en/intrinsic-value/CSCO.html | largo (92) | Cisco Systems, Inc. (CSCO) intrinsic value: estimate and | Equity |
+| en/intrinsic-value/CSL.html | largo (94) | Carlisle Companies Inc (CSL) intrinsic value: estimate | Equity I |
+| en/intrinsic-value/CSX.html | largo (80) | Csx Corp (CSX) intrinsic value: estimate and margin of | Equity I |
+| en/intrinsic-value/CTAS.html | largo (84) | Cintas Corp (CTAS) intrinsic value: estimate and margin | Equity  |
+| en/intrinsic-value/CTSH.html | largo (108) | Cognizant Technology Solutions Corp (CTSH) intrinsic | Equity Int |
+| en/intrinsic-value/CTVA.html | largo (86) | Corteva, Inc. (CTVA) intrinsic value: estimate and margin | Equit |

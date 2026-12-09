@@ -1,0 +1,126 @@
+{
+ "cubiertas": [
+  {
+   "idioma": "es",
+   "k": "cómo calcular el valor intrínseco",
+   "mejor": 0.75,
+   "pagina": "valor-intrinseco/ZTS.html"
+  }
+ ],
+ "gaps": [
+  {
+   "idioma": "es",
+   "k": "valor intrínseco de una acción",
+   "mejor": 0.6666666666666666,
+   "pagina": "valor-intrinseco/index.html"
+  },
+  {
+   "idioma": "es",
+   "k": "margen de seguridad en inversión",
+   "mejor": 0.6666666666666666,
+   "pagina": "valor-intrinseco/ZTS.html"
+  },
+  {
+   "idioma": "es",
+   "k": "acciones infravaloradas",
+   "mejor": 0.5,
+   "pagina": "valor-intrinseco/index.html"
+  },
+  {
+   "idioma": "es",
+   "k": "valoración por flujos de caja descontados",
+   "mejor": 0.0,
+   "pagina": "valor-intrinseco/index.html"
+  },
+  {
+   "idioma": "es",
+   "k": "grandes fondos 13F",
+   "mejor": 0.3333333333333333,
+   "pagina": "mesa-de-las-leyendas/index.html"
+  },
+  {
+   "idioma": "es",
+   "k": "compras de directivos insiders",
+   "mejor": 0.0,
+   "pagina": "valor-intrinseco/index.html"
+  },
+  {
+   "idioma": "es",
+   "k": "cartera de Warren Buffett",
+   "mejor": 0.0,
+   "pagina": "valor-intrinseco/index.html"
+  },
+  {
+   "idioma": "es",
+   "k": "análisis fundamental para principiantes",
+   "mejor": 0.3333333333333333,
+   "pagina": "aprender.html"
+  },
+  {
+   "idioma": "es",
+   "k": "calculadora de valor intrínseco",
+   "mejor": 0.6666666666666666,
+   "pagina": "valor-intrinseco/index.html"
+  },
+  {
+   "idioma": "en",
+   "k": "intrinsic value of a stock",
+   "mejor": 0.6666666666666666,
+   "pagina": "en/legends-table/index.html"
+  },
+  {
+   "idioma": "en",
+   "k": "how to calculate intrinsic value",
+   "mejor": 0.6666666666666666,
+   "pagina": "en/intrinsic-value/index.html"
+  },
+  {
+   "idioma": "en",
+   "k": "margin of safety investing",
+   "mejor": 0.6666666666666666,
+   "pagina": "en/intrinsic-value/ZTS.html"
+  },
+  {
+   "idioma": "en",
+   "k": "undervalued stocks",
+   "mejor": 0.5,
+   "pagina": "en/learn.html"
+  },
+  {
+   "idioma": "en",
+   "k": "discounted cash flow valuation",
+   "mejor": 0.0,
+   "pagina": "valor-intrinseco/index.html"
+  },
+  {
+   "idioma": "en",
+   "k": "13F hedge fund holdings",
+   "mejor": 0.25,
+   "pagina": "valor-intrinseco/ZBH.html"
+  },
+  {
+   "idioma": "en",
+   "k": "insider buying signals",
+   "mejor": 0.0,
+   "pagina": "valor-intrinseco/index.html"
+  },
+  {
+   "idioma": "en",
+   "k": "Warren Buffett portfolio",
+   "mejor": 0.0,
+   "pagina": "valor-intrinseco/index.html"
+  },
+  {
+   "idioma": "en",
+   "k": "fundamental analysis for beginners",
+   "mejor": 0.3333333333333333,
+   "pagina": "en/learn.html"
+  },
+  {
+   "idioma": "en",
+   "k": "intrinsic value calculator",
+   "mejor": 0.6666666666666666,
+   "pagina": "en/intrinsic-value/index.html"
+  }
+ ]
+}

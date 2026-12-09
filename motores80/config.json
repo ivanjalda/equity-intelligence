@@ -1,0 +1,324 @@
+{
+ "aprendizaje_min_ejecuciones": 5,
+ "areas_minimo": {
+  "seo": 5,
+  "social": 4,
+  "email": 3,
+  "cro": 3,
+  "alianzas": 3,
+  "contenido": 3,
+  "fiabilidad": 4,
+  "seguridad": 2,
+  "rendimiento": 3
+ },
+ "excluir_dirs": [
+  "cloudflare"
+ ],
+ "desactivar": [
+  "q40_ping_indexnow"
+ ],
+ "widgets": [
+  "asistente/asistente.js",
+  "analitica.js"
+ ],
+ "redes": [
+  "instagram",
+  "tiktok",
+  "pinterest",
+  "facebook",
+  "youtube",
+  "email"
+ ],
+ "repo": "equity-intelligence",
+ "marca": "Equity Intrinsic",
+ "equipo": "Atalaya",
+ "director": "ALTAIR",
+ "dominio": "equityintrinsic.com",
+ "idiomas": [
+  "es",
+  "en"
+ ],
+ "descripcion": "Análisis gratuito del valor intrínseco de acciones de EE. UU., margen de seguridad, salud financiera y grandes fondos. No es asesoramiento financiero.",
+ "cta_url": "/index.html#planes",
+ "cta_urls": [
+  "#planes",
+  "premium",
+  "cuentas",
+  "aprender.html"
+ ],
+ "correo_marca": "contacto@equityintrinsic.com",
+ "correos_prohibidos": [
+  [
+   "community16jalda",
+   "gmail.com"
+  ]
+ ],
+ "tablero": "Inversión a largo plazo",
+ "avisos_obligatorios": [
+  "asesoramiento",
+  "riesgo"
+ ],
+ "keywords_es": [
+  "valor intrínseco de una acción",
+  "cómo calcular el valor intrínseco",
+  "margen de seguridad en inversión",
+  "acciones infravaloradas",
+  "valoración por flujos de caja descontados",
+  "grandes fondos 13F",
+  "compras de directivos insiders",
+  "cartera de Warren Buffett",
+  "análisis fundamental para principiantes",
+  "calculadora de valor intrínseco"
+ ],
+ "keywords_en": [
+  "intrinsic value of a stock",
+  "how to calculate intrinsic value",
+  "margin of safety investing",
+  "undervalued stocks",
+  "discounted cash flow valuation",
+  "13F hedge fund holdings",
+  "insider buying signals",
+  "Warren Buffett portfolio",
+  "fundamental analysis for beginners",
+  "intrinsic value calculator"
+ ],
+ "competidores": [
+  {
+   "nombre": "Simply Wall St",
+   "url": "https://simplywall.st"
+  },
+  {
+   "nombre": "GuruFocus",
+   "url": "https://www.gurufocus.com"
+  },
+  {
+   "nombre": "Morningstar",
+   "url": "https://www.morningstar.com"
+  }
+ ],
+ "marketplaces": [
+  "Gumroad",
+  "Amazon KDP",
+  "Hotmart"
+ ],
+ "foros": [
+  "r/ValueInvesting (leer normas)",
+  "r/investing",
+  "Quora (inversión)",
+  "Seeking Alpha (comentarios)"
+ ],
+ "alianzas": [
+  {
+   "tipo": "Newsletters de inversión",
+   "busqueda": "«newsletter inversión valor» «colaboración»",
+   "oferta": "Intercambio de menciones con contenido propio y datos públicos."
+  },
+  {
+   "tipo": "Podcasts de bolsa",
+   "busqueda": "«podcast inversión valor» invitado",
+   "oferta": "Charla sobre cómo calcular el valor intrínseco con método transparente."
+  },
+  {
+   "tipo": "Brókeres y plataformas con afiliados",
+   "busqueda": "«programa de afiliados» bróker (indicando siempre la relación comercial y el riesgo)",
+   "oferta": "Contenido educativo con aviso de riesgo; nunca recomendación personalizada."
+  }
+ ],
+ "b2b": [
+  {
+   "tipo": "Clubes de inversión y asociaciones",
+   "busqueda": "club de inversores universitario",
+   "propuesta": "Material educativo gratuito sobre valoración para sus socios."
+  },
+  {
+   "tipo": "Escuelas de finanzas",
+   "busqueda": "academia finanzas personales",
+   "propuesta": "Recurso didáctico con datos públicos y ejemplos reales."
+  }
+ ],
+ "directorios": [
+  "Bing Webmaster Tools",
+  "Product Hunt",
+  "Alternativeto.net",
+  "Finviz/StockTwits (perfil de marca)",
+  "Substack (boletín)",
+  "Medium (publicación)",
+  "Pinterest (cuenta de empresa)"
+ ],
+ "eventos": [
+  [
+   "01-15",
+   "Temporada de resultados del Q4"
+  ],
+  [
+   "04-15",
+   "Temporada de resultados del Q1"
+  ],
+  [
+   "05-03",
+   "Junta de Berkshire Hathaway: lecciones de inversión"
+  ],
+  [
+   "07-15",
+   "Temporada de resultados del Q2"
+  ],
+  [
+   "10-15",
+   "Temporada de resultados del Q3"
+  ],
+  [
+   "11-15",
+   "Plazo 13F del trimestre: qué compraron los grandes fondos"
+  ],
+  [
+   "12-20",
+   "Balance del año y cartera de ejemplo"
+  ]
+ ],
+ "existentes": [
+  {
+   "nombre": "Motor principal",
+   "que": "Valoración diaria con datos de mercado",
+   "archivo": "scripts/engine.py",
+   "cuando": "martes a sábado"
+  },
+  {
+   "nombre": "Datos de mercado",
+   "que": "Actualiza precios y fundamentales",
+   "archivo": "scripts/update_market_data.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Mercado amplio",
+   "que": "Valoración semanal de miles de acciones",
+   "archivo": "scripts/broad.py",
+   "cuando": "domingos"
+  },
+  {
+   "nombre": "Grandes fondos 13F",
+   "que": "Lee informes 13F de la SEC",
+   "archivo": "scripts/funds.py",
+   "cuando": "lunes"
+  },
+  {
+   "nombre": "Compras de directivos",
+   "que": "Formulario 4 de la SEC",
+   "archivo": "scripts/insiders.py",
+   "cuando": "martes a sábado"
+  },
+  {
+   "nombre": "Bonos, índices y materias primas",
+   "que": "Datos macro reales",
+   "archivo": "scripts/macro.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Noticias de mercado",
+   "que": "Titulares públicos por RSS",
+   "archivo": "scripts/news.py",
+   "cuando": "cada 3 h"
+  },
+  {
+   "nombre": "Mesa de las Leyendas",
+   "que": "Carteras de grandes inversores",
+   "archivo": "scripts/legends_table.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Páginas por empresa",
+   "que": "Páginas SEO con datos reales",
+   "archivo": "scripts/paginas_seo.py",
+   "cuando": "lunes"
+  },
+  {
+   "nombre": "Prueba de acierto",
+   "que": "Compara valoraciones pasadas con el precio real",
+   "archivo": "scripts/backtest.py",
+   "cuando": "mensual"
+  },
+  {
+   "nombre": "Revisión automática",
+   "que": "Audita datos y cálculos",
+   "archivo": "scripts/auditoria.py",
+   "cuando": "martes a sábado"
+  },
+  {
+   "nombre": "Mantenimiento",
+   "que": "Revisa y arregla la web y motores",
+   "archivo": "scripts/mantenimiento.py",
+   "cuando": "cada 6 h"
+  },
+  {
+   "nombre": "Mejora diaria",
+   "que": "Mejora la web y avisa a buscadores",
+   "archivo": "scripts/mejora_diaria.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Vigilante de enlaces",
+   "que": "Abre cada URL del sitemap",
+   "archivo": "scripts/enlaces.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Resumen diario por correo",
+   "que": "Correo diario a suscriptores",
+   "archivo": "scripts/correo.py",
+   "cuando": "martes a sábado"
+  },
+  {
+   "nombre": "Publicación en redes con veto",
+   "que": "Publica tras 2 h sin veto",
+   "archivo": "scripts/publicar_redes.py",
+   "cuando": "cada hora"
+  },
+  {
+   "nombre": "Viralidad",
+   "que": "Mide qué publicaciones funcionan",
+   "archivo": "scripts/viralidad.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Suscriptores",
+   "que": "Cuenta gratis y Premium",
+   "archivo": "scripts/suscriptores.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Analítica semanal",
+   "que": "Resumen anónimo de visitas",
+   "archivo": "scripts/analitica_semanal.py",
+   "cuando": "semanal"
+  },
+  {
+   "nombre": "Competencia",
+   "que": "Aprende de fuentes públicas",
+   "archivo": "scripts/competencia.py",
+   "cuando": "semanal"
+  },
+  {
+   "nombre": "Predicción semanal",
+   "que": "Demanda y altas previstas",
+   "archivo": "scripts/prediccion_semanal.py",
+   "cuando": "lunes"
+  },
+  {
+   "nombre": "Tesorería de prueba",
+   "que": "Cartera con dinero ficticio",
+   "archivo": "scripts/tesoreria.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Asistente virtual",
+   "que": "Conocimiento del asistente Valia",
+   "archivo": "asistente/motor.py",
+   "cuando": "diario"
+  },
+  {
+   "nombre": "Director para YARVIS",
+   "que": "Informa del estado a YARVIS",
+   "archivo": "yarvis/director.py",
+   "cuando": "cada 3 h"
+  }
+ ]
+}

@@ -1,0 +1,84 @@
+# Búsquedas de compra y comparación sin respuesta en la web
+
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-09
+
+> PROPUESTA: nada de esto se publica ni se envía solo. 
+
+- valor intrínseco de una acción: ¿cuánto cuesta?
+- valor intrínseco de una acción: ¿cuál es la mejor opción?
+- valor intrínseco de una acción: errores comunes
+- valor intrínseco de una acción: guía paso a paso
+- cómo calcular el valor intrínseco: errores comunes
+- cómo calcular el valor intrínseco: guía paso a paso
+- margen de seguridad en inversión: ¿cuánto cuesta?
+- margen de seguridad en inversión: ¿cuál es la mejor opción?
+- margen de seguridad en inversión: errores comunes
+- margen de seguridad en inversión: guía paso a paso
+- acciones infravaloradas: ¿cuánto cuesta?
+- acciones infravaloradas: ¿cuál es la mejor opción?
+- acciones infravaloradas: errores comunes
+- acciones infravaloradas: guía paso a paso
+- valoración por flujos de caja descontados: ¿cuánto cuesta?
+- valoración por flujos de caja descontados: ¿cuál es la mejor opción?
+- valoración por flujos de caja descontados: errores comunes
+- valoración por flujos de caja descontados: guía paso a paso
+- grandes fondos 13F: ¿cuánto cuesta?
+- grandes fondos 13F: ¿cuál es la mejor opción?
+- grandes fondos 13F: errores comunes
+- grandes fondos 13F: guía paso a paso
+- compras de directivos insiders: ¿cuánto cuesta?
+- compras de directivos insiders: ¿cuál es la mejor opción?
+- compras de directivos insiders: errores comunes
+- compras de directivos insiders: guía paso a paso
+- cartera de Warren Buffett: ¿cuánto cuesta?
+- cartera de Warren Buffett: ¿cuál es la mejor opción?
+- cartera de Warren Buffett: errores comunes
+- cartera de Warren Buffett: guía paso a paso
+- análisis fundamental para principiantes: ¿cuánto cuesta?
+- análisis fundamental para principiantes: ¿cuál es la mejor opción?
+- análisis fundamental para principiantes: errores comunes
+- análisis fundamental para principiantes: guía paso a paso
+- calculadora de valor intrínseco: ¿cuánto cuesta?
+- calculadora de valor intrínseco: ¿cuál es la mejor opción?
+- calculadora de valor intrínseco: errores comunes
+- calculadora de valor intrínseco: guía paso a paso
+- intrinsic value of a stock: how much does it cost?
+- intrinsic value of a stock: what is the best option?
+- intrinsic value of a stock: common mistakes
+- intrinsic value of a stock: step-by-step guide
+- how to calculate intrinsic value: how much does it cost?
+- how to calculate intrinsic value: what is the best option?
+- how to calculate intrinsic value: common mistakes
+- how to calculate intrinsic value: step-by-step guide
+- margin of safety investing: how much does it cost?
+- margin of safety investing: what is the best option?
+- margin of safety investing: common mistakes
+- margin of safety investing: step-by-step guide
+- undervalued stocks: how much does it cost?
+- undervalued stocks: what is the best option?
+- undervalued stocks: common mistakes
+- undervalued stocks: step-by-step guide
+- discounted cash flow valuation: how much does it cost?
+- discounted cash flow valuation: what is the best option?
+- discounted cash flow valuation: common mistakes
+- discounted cash flow valuation: step-by-step guide
+- 13F hedge fund holdings: how much does it cost?
+- 13F hedge fund holdings: what is the best option?
+- 13F hedge fund holdings: common mistakes
+- 13F hedge fund holdings: step-by-step guide
+- insider buying signals: how much does it cost?
+- insider buying signals: what is the best option?
+- insider buying signals: common mistakes
+- insider buying signals: step-by-step guide
+- Warren Buffett portfolio: how much does it cost?
+- Warren Buffett portfolio: what is the best option?
+- Warren Buffett portfolio: common mistakes
+- Warren Buffett portfolio: step-by-step guide
+- fundamental analysis for beginners: how much does it cost?
+- fundamental analysis for beginners: what is the best option?
+- fundamental analysis for beginners: common mistakes
+- fundamental analysis for beginners: step-by-step guide
+- intrinsic value calculator: how much does it cost?
+- intrinsic value calculator: what is the best option?
+- intrinsic value calculator: common mistakes
+- intrinsic value calculator: step-by-step guide

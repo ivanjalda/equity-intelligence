@@ -1,0 +1,32 @@
+# Preguntas sin respuesta directa
+
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-09
+
+> PROPUESTA: nada de esto se publica ni se envía solo. 
+
+| Página | Pregunta | Palabras |
+|---|---|---|
+| aprender.html | Cómo leer la pantalla de una acción | 0 |
+| aprender.html | Cómo calculamos lo que vale | 13 |
+| como-funciona.html | Qué es Equity Intrinsic | 7 |
+| como-funciona.html | Qué cubrimos | 0 |
+| como-funciona.html | Cómo valoramos | 11 |
+| como-funciona.html | Qué más incluye la web | 9 |
+| como-funciona.html | Qué NO hacemos | 0 |
+| como-funciona.html | ¿Los precios son en directo? | 19 |
+| como-funciona.html | ¿Cómo sé si el método funciona? | 17 |
+| como-funciona.html | ¿Quién está detrás? | 15 |
+| cookies.html | Qué son las cookies | 16 |
+| cookies.html | Qué usamos exactamente | 0 |
+| en/cookies.html | What cookies are | 18 |
+| en/cookies.html | What exactly we use | 0 |
+| en/how-it-works.html | What Equity Intrinsic is | 8 |
+| en/how-it-works.html | What we cover | 0 |
+| en/how-it-works.html | How we value | 11 |
+| en/how-it-works.html | What else the site includes | 8 |
+| en/how-it-works.html | What we do NOT do | 0 |
+| en/how-it-works.html | Are prices live? | 20 |
+| en/how-it-works.html | How do I know whether the method works? | 23 |
+| en/how-it-works.html | Who is behind it? | 15 |
+| en/learn.html | How to read a stock's screen | 0 |
+| en/learn.html | How we work out what it is worth | 12 |

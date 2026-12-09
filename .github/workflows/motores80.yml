@@ -1,0 +1,56 @@
+name: Motores80 (Equity Intrinsic) · 80 motores diarios con autoaprendizaje
+
+on:
+  schedule:
+    - cron: "29 11 * * *"
+  workflow_dispatch:
+    inputs:
+      seco:
+        description: "si = no cambia la web, solo propone"
+        required: false
+        default: "no"
+
+permissions:
+  contents: write
+  actions: read
+
+concurrency:
+  group: motores80
+  cancel-in-progress: false
+
+jobs:
+  motores:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Ejecutar los motores (todo en una pasada, sin llaves hace modo reducido y no falla)
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          M80_SECO: ${{ github.event.inputs.seco == 'si' && '1' || '' }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_API_KEY_2: ${{ secrets.GEMINI_API_KEY_2 }}
+          GEMINI_API_KEY_3: ${{ secrets.GEMINI_API_KEY_3 }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          TELEGRAM_TOKEN: ${{ secrets.TELEGRAM_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          OWNER_CHAT_ID: ${{ secrets.OWNER_CHAT_ID }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python motores80/ejecutar.py
+      - name: Guardar resultados
+        run: |
+          git config user.name "Motores80 Equity Intrinsic"
+          git config user.email "motores80@users.noreply.github.com"
+          git add data/motores80 propuestas INFORME_AL_DIRECTOR.md MOTORES.md || true
+          git add -u -- '*.html' ':!productos' || true
+          git diff --cached --quiet && exit 0
+          git commit -q -m "Motores80: informe y propuestas del día"
+          for i in 1 2 3 4 5; do git pull --rebase -X theirs -q && git push -q && exit 0; git rebase --abort 2>/dev/null; sleep $((i * 8)); done
+          exit 1
