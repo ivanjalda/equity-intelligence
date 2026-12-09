@@ -1472,35 +1472,14 @@ function espacioModal(keep){
   <div class="row" style="flex-wrap:wrap;gap:8px;margin-bottom:12px;width:100%">${tabs.map(t=>`<button class="btn ${ESPTAB===t[0]?"on":""}" onclick="espTab('${t[0]}')">${t[1]}</button>`).join("")}</div>${body}</div>`;
 }
 
-function asiResp(q){
-  const s=q.toLowerCase().trim();
-  const tk=(q.toUpperCase().match(/\b[A-Z]{1,5}(?:\.[A-Z])?\b/g)||[]).find(x=>D.v.items?.[x]);
-  if(tk){const c=calc(tk),v=D.v.items[tk];return c?`${tk} (${v.name||""}): ${VT[c.verdict]||c.verdict}. Precio último cierre: ${num(c.p)} $.`+(c.iv?` Valor estimado: ${num(c.iv)} $.`:"")+` <a href="#" onclick="fichaIr('${tk}');return false">Abrir la ficha</a>`:`${tk} está en la lista pero aún no tiene análisis.`}
-  if(/precio|premium|plan|pagar|cuesta|suscri|price|cost|pay/.test(s))return `Hay dos planes: Gratis (0 €) con todas las valoraciones, y Premium (5 € al mes, abre muy pronto: puedes apuntarte a la lista de espera) con resumen diario por correo y avisos por Telegram. Es información general, no asesoramiento personalizado. <a href="#" onclick="planesModal();return false">Ver planes</a>`;
-  if(/telegram|aviso|alert/.test(s))return "Los avisos por Telegram y el correo diario son parte del plan Premium.";
-  if(/correo|email|mail/.test(s))return "El resumen diario por correo es parte del plan Premium.";
-  if(/favorit/.test(s))return "Crea una cuenta gratis y pulsa la estrella en la ficha de una empresa. Tus favoritos están en Mi espacio.";
-  if(/como funciona|metodo|valor|valora|calcul|how it works|method|value/.test(s))return `Valoramos cada empresa con varios métodos y datos oficiales. <a href="como-funciona.html">Cómo funciona</a>`;
-  if(/riesgo|consejo|asesor|recomend|risk|advice|recommend/.test(s))return `Esto no es asesoramiento financiero. <a href="riesgo.html">Aviso de riesgo</a>`;
-  if(/cuenta|entrar|registr|account|sign up|register|log in/.test(s))return `Crear una cuenta es gratis. <a href="#" onclick="accModal('crear');return false">Crear cuenta</a>`;
-  if(/espera|waitlist|waiting/.test(s))return "Premium abre muy pronto. Crea una cuenta gratis y apúntate a la lista de espera desde Planes: ahora no se cobra nada y te avisamos antes de abrir.";
-  if(/gratis|free/.test(s))return "El plan Gratis incluye el veredicto y el valor estimado de todas las empresas, mercados, noticias, grandes fondos y hasta 5 favoritas.";
-  if(/\bsec\b|fuente|datos|data|source/.test(s))return "Los datos salen de las cuentas oficiales de la SEC y de precios de mercado. Pueden tener errores o retrasos.";
-  return "No tengo esa respuesta. Escribe el símbolo de una empresa (por ejemplo AAPL) o pregúntame por los planes, Telegram, favoritos o cómo funciona. Si necesitas a una persona, usa el contacto que figura en el Aviso legal.";
-}
-function asiToggle(){
-  let b=document.getElementById("asiBox");
-  if(b){b.remove();return}
-  b=document.createElement("div");b.id="asiBox";b.style.cssText="position:fixed;right:16px;bottom:70px;width:min(340px,92vw);max-height:60vh;display:flex;flex-direction:column;background:var(--bg2,#111);border:1px solid var(--gold,#d4a72c);border-radius:12px;z-index:9997;overflow:hidden";
-  b.innerHTML=`<div style="padding:10px;border-bottom:1px solid var(--gold,#d4a72c)"><b>Asistente de Equity Intrinsic</b></div><div id="asiMsgs" class="sm" style="padding:10px;overflow:auto;flex:1"><p>Hola. Escribe el símbolo de una empresa o pregúntame por los planes.</p></div><div style="display:flex;gap:6px;padding:8px"><input id="asiIn" class="in" style="flex:1;padding:8px" placeholder="Escribe aquí" onkeydown="if(event.key==='Enter')asiEnviar()"><button class="btn on" onclick="asiEnviar()">Enviar</button></div>`;
-  document.body.appendChild(b);document.getElementById("asiIn").focus();
-}
-function asiEnviar(){
-  const i=document.getElementById("asiIn"),q=i.value.trim();if(!q)return;i.value="";
-  const m=document.getElementById("asiMsgs");
-  m.insertAdjacentHTML("beforeend",`<p style="text-align:right"><b>${esc(q)}</b></p><p>${asiResp(q)}</p>`);m.scrollTop=m.scrollHeight;
-}
-(function(){const b=document.createElement("button");b.className="btn on";b.type="button";b.textContent="💬 Asistente";b.style.cssText="position:fixed;right:16px;bottom:16px;z-index:9997";b.onclick=asiToggle;document.body.appendChild(b)})();
+/* Asistente virtual: el widget flotante (asistente/asistente.js) responde; aquí solo se le presta la búsqueda de empresas por símbolo. */
+window.C16A_ACTIONS={planes:function(){planesModal()},crear:function(){accModal('crear')}};
+window.C16A_HOOK=function(q){
+  const tk=(String(q).toUpperCase().match(/\b[A-Z]{1,5}(?:\.[A-Z])?\b/g)||[]).find(x=>D.v&&D.v.items&&D.v.items[x]);
+  if(!tk)return null;
+  const c=calc(tk),v=D.v.items[tk];
+  return c?`<b>${esc(tk)}</b> (${esc(v.name||"")}): ${esc(VT[c.verdict]||c.verdict)}. Precio último cierre: ${num(c.p)} $.`+(c.iv?` Valor estimado: ${num(c.iv)} $.`:"")+` <a href="#" onclick="fichaIr('${esc(tk)}');return false">Abrir la ficha</a>`:`${esc(tk)} está en la lista pero aún no tiene análisis.`;
+};
 
 fbCargar();
 
@@ -1517,5 +1496,6 @@ fbCargar();
 }catch(e){}})();
 </script>
 <script defer src="/analitica.js"></script>
+<script src="/asistente/asistente.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,300 @@
+{
+ "idioma_defecto": "es",
+ "max_paginas_por_idioma": 60,
+ "excluir": [],
+ "no_kb": [
+  "valor-intrinseco/[A-Z]*.html",
+  "en/intrinsic-value/[A-Z]*.html",
+  "valor-intrinseco/*/*",
+  "en/intrinsic-value/*/*",
+  "*/informes/*",
+  "*/reports/*"
+ ],
+ "faq": [],
+ "cfg": {
+  "name": "Valia",
+  "brand": "Equity Intrinsic",
+  "logo": "/icono-192.png",
+  "default_lang": "es",
+  "colors": {
+   "accent": "#d4af37",
+   "accent2": "#f0d27a",
+   "bg": "#131722",
+   "text": "#d1d4dc",
+   "muted": "#8a8d98",
+   "onaccent": "#111111",
+   "line": "#2a2e39",
+   "bubble": "rgba(255,255,255,.07)"
+  },
+  "role": {
+   "es": "Asistente de Equity Intrinsic",
+   "en": "Equity Intrinsic assistant"
+  },
+  "fab_label": {
+   "es": "Pregunta a Valia",
+   "en": "Ask Valia"
+  },
+  "greet": {
+   "es": "Hola, soy Valia, la asistente virtual de Equity Intrinsic. Escribe el símbolo de una empresa (por ejemplo AAPL) o pregúntame por el valor intrínseco, los planes o cómo empezar.",
+   "en": "Hi, I'm Valia, the virtual assistant of Equity Intrinsic. Type a company ticker (for example AAPL) or ask me about intrinsic value, the plans or how to get started."
+  },
+  "disclaimer": {
+   "es": "Información general: no es asesoramiento financiero ni promete rentabilidad.",
+   "en": "General information: not financial advice and no promise of returns."
+  },
+  "cta": {
+   "plans": {
+    "t": {
+     "es": "Ver planes",
+     "en": "See plans"
+    },
+    "u": "act:planes"
+   }
+  },
+  "human": {
+   "mail": "contacto@equityintrinsic.com"
+  },
+  "chips": {
+   "es": [
+    {
+     "t": {
+      "es": "¿Cómo empiezo?",
+      "en": "How do I start?"
+     },
+     "intent": "start"
+    },
+    {
+     "t": {
+      "es": "Planes y Premium",
+      "en": "Plans and Premium"
+     },
+     "intent": "plans"
+    },
+    {
+     "t": {
+      "es": "¿Cómo se calcula el valor?",
+      "en": "How is value calculated?"
+     },
+     "intent": "method"
+    },
+    {
+     "t": {
+      "es": "Crear cuenta gratis",
+      "en": "Create a free account"
+     },
+     "intent": "account"
+    },
+    {
+     "t": {
+      "es": "¿Es un consejo de inversión?",
+      "en": "Is this investment advice?"
+     },
+     "intent": "risk"
+    }
+   ],
+   "en": [
+    {
+     "t": {
+      "es": "¿Cómo empiezo?",
+      "en": "How do I start?"
+     },
+     "intent": "start"
+    },
+    {
+     "t": {
+      "es": "Planes y Premium",
+      "en": "Plans and Premium"
+     },
+     "intent": "plans"
+    },
+    {
+     "t": {
+      "es": "¿Cómo se calcula el valor?",
+      "en": "How is value calculated?"
+     },
+     "intent": "method"
+    },
+    {
+     "t": {
+      "es": "Crear cuenta gratis",
+      "en": "Create a free account"
+     },
+     "intent": "account"
+    },
+    {
+     "t": {
+      "es": "¿Es un consejo de inversión?",
+      "en": "Is this investment advice?"
+     },
+     "intent": "risk"
+    }
+   ]
+  },
+  "intents": [
+   {
+    "id": "risk",
+    "re": "riesgo|consejo|asesor|recomend|garantiz|rentabilidad|ganar dinero|risk|advice|recommend|guarantee|profit|make money",
+    "a": {
+     "es": "Equity Intrinsic es información y educación, no asesoramiento financiero: nada de lo que ves es una recomendación personal de comprar o vender. El valor intrínseco es una estimación, no un hecho, y que algo parezca barato no significa que vaya a subir. No prometemos rentabilidad ni plazos y puedes perder parte o todo lo que inviertas.",
+     "en": "Equity Intrinsic is information and education, not financial advice: nothing you see is a personal recommendation to buy or sell. Intrinsic value is an estimate, not a fact, and something looking cheap does not mean it will go up. We promise no returns or timeframes and you can lose some or all of what you invest."
+    },
+    "links": [
+     {
+      "t": {
+       "es": "Aviso de riesgo",
+       "en": "Risk warning"
+      },
+      "u": {
+       "es": "/riesgo.html",
+       "en": "/en/risk-warning.html"
+      }
+     }
+    ],
+    "cta": false
+   },
+   {
+    "id": "plans",
+    "re": "precio|plan|planes|premium|suscri|subscri|cuesta|price|cost|pay|pagar|pago|espera|waitlist|waiting list|cancel",
+    "a": {
+     "es": "Hay dos planes. Gratis (0 €): veredicto y valor estimado de todas las empresas, mercados, noticias, grandes fondos y hasta 5 favoritas. Premium (5 € al mes): resumen diario por correo y avisos por Telegram. Premium abre muy pronto: ahora puedes apuntarte a la lista de espera desde «Planes», no se cobra nada y te avisamos antes de abrir.",
+     "en": "There are two plans. Free (€0): verdict and estimated value of all companies, markets, news, big funds and up to 5 favorites. Premium (€5 a month): daily email summary and Telegram alerts. Premium opens very soon: you can join the waiting list from «Plans» now, nothing is charged and we tell you before it opens."
+    },
+    "links": [
+     {
+      "t": {
+       "es": "Ver planes y apuntarme",
+       "en": "See plans and join"
+      },
+      "u": "act:planes",
+      "main": true
+     }
+    ],
+    "cta": false
+   },
+   {
+    "id": "telegram",
+    "re": "telegram|aviso|alerta|alert|correo|email|mail|resumen diario|daily",
+    "a": {
+     "es": "Los avisos por Telegram y el resumen diario por correo son parte del plan Premium, que abre muy pronto (lista de espera en «Planes»). Telegram personal, con avisos privados para cada suscriptor, llegará después.",
+     "en": "Telegram alerts and the daily email summary are part of the Premium plan, which opens very soon (waiting list under «Plans»). Personal Telegram, with private alerts for each subscriber, will come later."
+    },
+    "links": [
+     {
+      "t": {
+       "es": "Ver planes",
+       "en": "See plans"
+      },
+      "u": "act:planes",
+      "main": true
+     }
+    ],
+    "cta": false
+   },
+   {
+    "id": "account",
+    "re": "cuenta|entrar|registr|account|sign up|register|log in|login|favorit",
+    "a": {
+     "es": "Crear una cuenta es gratis. Con ella guardas hasta 5 empresas favoritas (pulsa la estrella en la ficha) y las ves en «Mi espacio».",
+     "en": "Creating an account is free. With it you can save up to 5 favorite companies (tap the star on the company page) and see them in «My space»."
+    },
+    "links": [
+     {
+      "t": {
+       "es": "Crear cuenta gratis",
+       "en": "Create a free account"
+      },
+      "u": "act:crear",
+      "main": true
+     }
+    ]
+   },
+   {
+    "id": "method",
+    "re": "como funciona|metodo|valor intrinseco|intrinsic|valora|calcul|how it works|method|how is|margen de seguridad|margin of safety|veredicto|verdict",
+    "a": {
+     "es": "Cada empresa se valora con tres métodos distintos y se compara el resultado, con datos oficiales: cuentas de la SEC, tipos de la Reserva Federal y precios de cierre. Si falta un dato lo mostramos como «Sin valorar» en vez de inventar un número. Cada señal se guarda con su fecha y se compara con el mercado.",
+     "en": "Each company is valued with three different methods and the results are compared, using official data: SEC filings, Federal Reserve rates and closing prices. If data is missing we show it as «Not valued» instead of inventing a number. Each signal is saved with its date and compared with the market."
+    },
+    "links": [
+     {
+      "t": {
+       "es": "Cómo funciona",
+       "en": "How it works"
+      },
+      "u": {
+       "es": "/como-funciona.html",
+       "en": "/en/how-it-works.html"
+      },
+      "main": true
+     },
+     {
+      "t": {
+       "es": "Aprender a leer el análisis",
+       "en": "Learn to read the analysis"
+      },
+      "u": {
+       "es": "/aprender.html",
+       "en": "/en/learn.html"
+      }
+     }
+    ]
+   },
+   {
+    "id": "start",
+    "re": "como empiezo|por donde empiezo|empezar|primeros pasos|how do i start|get started|getting started|where to start|where do i start|how to start",
+    "a": {
+     "es": "1) Escribe el símbolo de una empresa (por ejemplo AAPL) para ver su veredicto y su valor estimado. 2) Lee en «Aprender» qué significa cada pantalla. 3) Crea una cuenta gratis para guardar favoritas. 4) Si quieres resumen por correo y avisos, mira Premium.",
+     "en": "1) Type a company ticker (for example AAPL) to see its verdict and estimated value. 2) Read «Learn» to see what each screen means. 3) Create a free account to save favorites. 4) If you want an email summary and alerts, look at Premium."
+    },
+    "links": [
+     {
+      "t": {
+       "es": "Aprender",
+       "en": "Learn"
+      },
+      "u": {
+       "es": "/aprender.html",
+       "en": "/en/learn.html"
+      },
+      "main": true
+     },
+     {
+      "t": {
+       "es": "Crear cuenta gratis",
+       "en": "Create a free account"
+      },
+      "u": "act:crear"
+     }
+    ],
+    "cta": false
+   },
+   {
+    "id": "data",
+    "re": "fuente|fuentes|datos|\\bsec\\b|source|sources|data|donde sacais|where does",
+    "a": {
+     "es": "Los datos salen de las cuentas oficiales de la SEC, de los tipos de la Reserva Federal y de precios de cierre de mercado. Pueden tener errores o retrasos; por eso mostramos «Sin valorar» cuando no hay datos fiables.",
+     "en": "The data comes from official SEC filings, Federal Reserve rates and market closing prices. It can contain errors or delays, which is why we show «Not valued» when there is no reliable data."
+    },
+    "links": [
+     {
+      "t": {
+       "es": "Cómo funciona",
+       "en": "How it works"
+      },
+      "u": {
+       "es": "/como-funciona.html",
+       "en": "/en/how-it-works.html"
+      }
+     }
+    ]
+   },
+   {
+    "id": "fallback",
+    "a": {
+     "es": "No tengo esa respuesta con seguridad y no quiero inventarla. Escribe el símbolo de una empresa (por ejemplo AAPL) o prueba con «planes», «cómo funciona» o «cuenta», o pregunta a una persona del equipo.",
+     "en": "I do not have that answer for sure and I do not want to make it up. Type a company ticker (for example AAPL) or try «plans», «how it works» or «account», or ask a person from the team."
+    }
+   }
+  ]
+ }
+}

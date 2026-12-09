@@ -1,0 +1,36 @@
+name: Asistente virtual (conocimiento)
+
+# Motor «asistente»: lee las páginas de ESTE repositorio y regenera asistente/kb.json.
+# Sin coste y sin claves: solo Python estándar. Es idempotente y no toca nada más.
+on:
+  workflow_dispatch:
+  repository_dispatch:
+    types: [asistente]
+  schedule:
+    - cron: "37 5 * * *"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: asistente-motor
+  cancel-in-progress: false
+
+jobs:
+  kb:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Generar conocimiento del asistente
+        run: python3 asistente/motor.py
+      - name: Guardar cambios
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A asistente
+          git add -u -- '*.html' || true
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Asistente virtual: conocimiento actualizado"
+          for i in 1 2 3; do git pull --rebase -q origin "${GITHUB_REF_NAME}" && git push && exit 0; sleep 5; done
+          exit 1
