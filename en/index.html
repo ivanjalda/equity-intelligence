@@ -225,6 +225,10 @@ table.fs tr.tot td{font-weight:700;border-top:1px solid var(--line,#333)}
 label input[type=checkbox]{width:auto!important;display:inline-block;margin-right:6px;vertical-align:middle}
 
 .hdr-r{margin-left:auto;display:flex;gap:6px;align-items:center;position:relative}
+/* Cabecera compacta en móvil: idioma, Planes y cuenta arriba; secciones en una sola fila deslizable */
+header .tabs{display:contents}
+@media(max-width:820px){header{padding:10px 12px;gap:8px}header>.row{flex:1 1 100%!important;min-width:0;max-width:100%;flex-direction:column;align-items:stretch!important;gap:8px;width:100%!important}header .hdr-r{order:-1;margin-left:0;justify-content:flex-end;flex-wrap:wrap}header .tabs{display:flex;min-width:0;max-width:100%;gap:6px;overflow-x:auto;flex-wrap:nowrap;scrollbar-width:none;-webkit-overflow-scrolling:touch;padding-bottom:2px;-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent)}header .tabs::-webkit-scrollbar{display:none}header .tabs .btn{flex:none;white-space:nowrap}}
+
 #accWrap{position:relative;display:inline-block}
 .accp{position:absolute;right:0;top:calc(100% + 6px);width:310px;max-width:92vw;z-index:9000;background:var(--p);border:1px solid var(--b);border-radius:10px;box-shadow:0 10px 30px rgba(0,0,0,.35);padding:12px;text-align:left;max-height:80vh;overflow:auto}
 .accp details{margin:8px 0;border-top:1px solid var(--b);padding-top:8px}.accp summary{cursor:pointer;font-weight:700}
@@ -235,22 +239,24 @@ label input[type=checkbox]{width:auto!important;display:inline-block;margin-righ
 </head>
 <body>
 <header>
-  <div class="brand"><img src="/icono-48.png" alt="" width="32" height="32" style="vertical-align:middle;margin-right:9px;border-radius:7px;float:left">Equity Intrinsic<small id="upd">Cargando datos…</small></div>
+  <div class="brand"><img src="/icono-48.png" alt="" width="32" height="32" style="vertical-align:middle;margin-right:9px;border-radius:7px;float:left">Equity Intrinsic<small id="upd">Loading data…</small></div>
   <div class="row" style="margin:0;flex:1;justify-content:flex-start;align-items:center">
-    <button class="btn on" id="tHome" onclick="vista('home')">Inicio</button>
-    <button class="btn" id="tAn" onclick="vista('term')">Análisis de mercado</button>
-    <button class="btn" id="tFicha" onclick="vista('ficha')">Ficha de empresa</button>
-    <button class="btn" id="tTools" onclick="vista('tools')">Herramientas</button>
-    <button class="btn" id="tFund" onclick="vista('fund')">Grandes fondos</button>
-    <button class="btn" id="tHist" onclick="vista('hist')">Historial</button>
-    <a class="btn" href="/en/learn.html">Aprender</a>
+    <nav class="tabs" aria-label="Sections">
+    <button class="btn on" id="tHome" onclick="vista('home')">Home</button>
+    <button class="btn" id="tAn" onclick="vista('term')">Market analysis</button>
+    <button class="btn" id="tFicha" onclick="vista('ficha')">Company profile</button>
+    <button class="btn" id="tTools" onclick="vista('tools')">Tools</button>
+    <button class="btn" id="tFund" onclick="vista('fund')">Big funds</button>
+    <button class="btn" id="tHist" onclick="vista('hist')">Track record</button>
+    <a class="btn" href="/en/learn.html">Learn</a>
     <a class="btn" href="/en/intrinsic-value/">Value by company</a>
-    <a class="btn" href="/en/how-it-works.html">Cómo funciona</a>
-    <span class="hdr-r"><span class="lang" translate="no"><a href="/" hreflang="es" onclick="try{localStorage.setItem('ei_lang','es')}catch(e){}">ES</a> | <b>EN</b></span><button class="btn" type="button" data-tema-btn onclick="cambiarTema()" title="Cambiar entre modo claro y modo noche">☀ Modo claro</button><button class="btn" type="button" onclick="planesModal()">Planes</button><span id="accWrap"></span></span>
+    <a class="btn" href="/en/how-it-works.html">How it works</a>
+    </nav>
+    <span class="hdr-r"><span class="lang" translate="no"><a href="/" hreflang="es" onclick="try{localStorage.setItem('ei_lang','es')}catch(e){}">ES</a> | <b>EN</b></span><button class="btn" type="button" data-tema-btn onclick="cambiarTema()" title="Switch between light and night mode">☀ Light mode</button><button class="btn" type="button" onclick="planesModal()">Plans</button><span id="accWrap"></span></span>
   </div>
 </header>
 
-<div class="tick" id="tick" aria-label="Cotizaciones del último cierre"></div>
+<div class="tick" id="tick" aria-label="Quotes from the last close"></div>
 
 <div id="vHome" class="layout home">
   <aside class="l" id="hL"></aside>
@@ -260,12 +266,12 @@ label input[type=checkbox]{width:auto!important;display:inline-block;margin-righ
 
 <div class="subnav" id="subnav" style="display:none"></div><div id="vTerm" class="layout" style="display:none">
   <aside class="l">
-    <input id="q" placeholder="Buscar ticker o nombre">
-    <div class="sm">Veredicto</div>
+    <input id="q" placeholder="Search ticker or name">
+    <div class="sm">Verdict</div>
     <div class="row" id="fVer"></div>
-    <div class="sm">Plazo de inversión</div>
+    <div class="sm">Investment horizon</div>
     <div class="row" id="fHor"></div>
-    <div class="row"><button class="btn" id="fCic" onclick="toggleCic()">Solo cíclicas</button></div>
+    <div class="row"><button class="btn" id="fCic" onclick="toggleCic()">Cyclicals only</button></div>
     <div id="list"></div>
   </aside>
   <main id="main"></main>
@@ -278,8 +284,8 @@ label input[type=checkbox]{width:auto!important;display:inline-block;margin-righ
 <main id="vFicha" style="display:none"></main>
 
 <footer>
-  <strong>Información, no asesoramiento financiero.</strong> Invertir conlleva riesgo de perder dinero. Precios al cierre de mercado, no en directo.<br>
-  <a href="/en/legal-notice.html">Aviso legal</a> <a href="/en/privacy.html">Privacidad</a> <a href="/en/cookies.html">Cookies</a> <a href="/en/risk-warning.html">Aviso de riesgo</a> <a href="/en/how-it-works.html">Cómo funciona</a> <a href="/en/learn.html">Aprender</a>
+  <strong>Information, not financial advice.</strong> Investing involves the risk of losing money. Prices are at market close, not live.<br>
+  <a href="/en/legal-notice.html">Legal notice</a> <a href="/en/privacy.html">Privacy</a> <a href="/en/cookies.html">Cookies</a> <a href="/en/risk-warning.html">Risk warning</a> <a href="/en/how-it-works.html">How it works</a> <a href="/en/learn.html">Learn</a>
 </footer>
 
 <script>
