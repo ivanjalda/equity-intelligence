@@ -23,7 +23,7 @@ jobs:
           python-version: "3.12"
       - name: Leer formularios 4 de la SEC
         env:
-          SEC_USER_AGENT: "EquityIntelligence community16jalda@gmail.com"
+          SEC_USER_AGENT: "EquityIntelligence contacto@equityintrinsic.com"
         run: python -u scripts/insiders.py
       - name: Guardar resultados
         run: |

@@ -9,7 +9,7 @@ import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "news.json"
-UA = os.environ.get("SEC_USER_AGENT", "EquityIntelligence community16jalda@gmail.com")
+UA = os.environ.get("SEC_USER_AGENT", "EquityIntelligence contacto@equityintrinsic.com")
 NOW = datetime.now(timezone.utc)
 PHOTO = set()  # medios con foto: los que llevan |foto al final de su línea en noticias-fuentes.txt
 MAX_PER_FEED, MAX_AGE_DAYS, MAX_TOTAL = 12, 3, 80

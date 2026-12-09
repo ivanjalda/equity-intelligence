@@ -27,7 +27,7 @@ jobs:
       - name: Guardar
         run: |
           git config user.name "Tesorería de prueba"
-          git config user.email "community16jalda@gmail.com"
+          git config user.email "contacto@equityintrinsic.com"
           git add data/tesoreria.json
           git diff --cached --quiet && exit 0
           git commit -m "Tesorería de prueba $(date -u +%Y-%m-%d)"
