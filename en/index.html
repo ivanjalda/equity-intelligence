@@ -443,7 +443,7 @@ async function cinta(){
   const tr=document.getElementById("trk");tr.style.setProperty("--dur",Math.max(30,Math.round(tr.scrollWidth/2/45))+"s");
 }
 
-const TELEGRAM_URL="on";const TG_LANG="en"; // Cuando exista el canal público de Telegram, pega aquí su enlace (por ejemplo https://t.me/nombre_del_canal)
+const TELEGRAM_URL="on";const TG_LANG="en"; // El enlace real del canal se guarda en Firestore (config/telegram) y lo abre tgJoin()
 
 /* El enlace del canal de Telegram NO está en la página: se lee de Firebase (config/telegram) y solo con sesión iniciada. */
 function tgJoin(){
