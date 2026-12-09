@@ -69,5 +69,6 @@
     "premium": "Estados financieros de 10 años, directivos, comparador, favoritas ilimitadas, resumen diario por correo, avisos por Telegram"
   },
   "telegram_personal": "preparado en cloudflare/telegram-worker.js; falta crear el bot con BotFather y desplegarlo (ver autorizaciones)",
-  "nota_legal": "Información general; sin promesa de rentabilidad ni consejo personalizado"
+  "nota_legal": "Información general; sin promesa de rentabilidad ni consejo personalizado",
+  "publicar_redes": "auto_con_veto"
 }
