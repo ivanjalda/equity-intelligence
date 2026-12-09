@@ -1562,7 +1562,7 @@ function espacioModal(keep){
     const F=fFavs().filter(t=>D.v.items?.[t]);
     body=`<h3>Mis favoritos (${F.length})</h3>`+(F.length?`<div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(220px,1fr))">${F.map(t=>{const c=calc(t),v=D.v.items[t];return `<div class="m" style="text-align:left;cursor:pointer" onclick="document.getElementById('espModal').remove();fichaIr('${esc(t)}')"><b>${esc(t)}</b> <span class="sm">${esc((v.name||"").slice(0,26))}</span><div class="${c&&c.verdict==="COMPRAR"?"up":""}">${c?esc(VT[c.verdict]||c.verdict):"Sin análisis"}</div></div>`}).join("")}</div>`:`<div class="box"><p class="sm">Aún no tienes favoritos. Abre la ficha de una empresa y pulsa la estrella para guardarla aquí.</p></div>`);
   }else if(ESPTAB==="avisos"){
-    body=`<h3>Mis avisos</h3><div class="box"><p class="sm"><b>Telegram:</b> ${prem?(TELEGRAM_URL?`<a href="${esc(TELEGRAM_URL)}" target="_blank" rel="noopener">Unirme al canal de avisos</a>`:"muy pronto"):"es parte del plan Premium"}</p>
+    body=`<h3>Mis avisos</h3><div class="box"><p class="sm"><b>Telegram:</b> ${prem?(TELEGRAM_URL?`<a href="#" onclick="tgJoin();return false">Unirme al canal de avisos</a>`:"muy pronto"):"es parte del plan Premium"}</p>
     <p class="sm"><b>Telegram personal:</b> muy pronto. Cada suscriptor recibirá sus avisos en privado.</p>
     <p class="sm"><b>Resumen diario por correo:</b> ${prem?"":"es parte del plan Premium"}</p>
     ${prem&&EMAIL_FORM?`<div id="espEm">${fEmailForm("espEm",FBU.email)}</div>`:`<div class="row"><button class="btn on" onclick="planesModal()">Ver planes</button></div>`}</div>`;
