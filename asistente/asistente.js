@@ -13,7 +13,7 @@
   })();
   var KB = null, CFG = null, IDX = null, IDX_LANG = '';
   var root, fab, panel, msgs, input, chipsBox;
-  var asked = 0, open = false, greeted = false;
+  var asked = 0, open = false, greeted = false, CUR = '';
 
   /* ---------- idioma: sigue el de la página ---------- */
   function lang() {
@@ -43,15 +43,17 @@
     var L = lang();
     if (IDX && IDX_LANG === L) return;
     var docs = [], df = {};
+    var nL = 0; (KB.pages || []).forEach(function (p) { if (p.l === L) nL++; });
+    var any = nL < 4; /* si casi no hay páginas en este idioma, se usan todas */
     (KB.pages || []).forEach(function (p) {
-      if (p.l !== L) return;
+      if (p.l !== L && !any) return;
       docs.push({ u: p.u, t: p.t, d: p.d || '', f: toks(p.t), d2: toks(p.d), x: toks(p.x || ''), kind: 'page' });
       (p.s || []).forEach(function (s) {
         docs.push({ u: p.u + (s.a ? '#' + s.a : ''), t: s.h, d: s.p, pt: p.t, f: toks(s.h), d2: [], x: toks(s.p), kind: 'sec' });
       });
     });
     (KB.faq || []).forEach(function (q) {
-      if (q.l !== L) return;
+      if (q.l !== L && !any) return;
       docs.push({ u: q.u || '', t: q.q, d: q.a, f: toks(q.q), d2: toks(q.a), x: [], kind: 'faq', boost: 1.6 });
     });
     docs.forEach(function (d) {
@@ -63,6 +65,7 @@
   }
   function count(arr, w) { var c = 0; for (var i = 0; i < arr.length; i++) if (arr[i] === w) c++; return c; }
   function search(q) {
+    if (!KB) return [];
     build();
     var qt = toks(q);
     if (!qt.length) return [];
@@ -157,10 +160,11 @@
     panel.querySelector('.x').addEventListener('click', function () { toggle(false); });
     panel.querySelector('form').addEventListener('submit', function (e) { e.preventDefault(); var v = input.value.trim(); if (v) { input.value = ''; ask(v); } });
     document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && open) toggle(false); });
+    CUR = lang();
     texts();
     /* si la página cambia de idioma (botón ES/EN), el asistente lo sigue */
     try {
-      new MutationObserver(function () { if (IDX_LANG && IDX_LANG !== lang()) { texts(); resetChat(); } })
+      new MutationObserver(function () { if (CUR !== lang()) { CUR = lang(); texts(); resetChat(); } })
         .observe(document.documentElement, { attributes: true, attributeFilter: ['lang', 'data-lang'] });
     } catch (e) {}
   }
@@ -252,7 +256,7 @@
     asked++;
     var wait = bubble('bot', '<span class="c16a-typing"><i></i><i></i><i></i></span>');
     var t0 = Date.now();
-    answer(q, intentId).then(function (r) {
+    load().then(function () { return answer(q, intentId); }).then(function (r) {
       var delay = Math.max(0, 380 - (Date.now() - t0));
       setTimeout(function () {
         wait.remove();
@@ -327,24 +331,27 @@
       });
   }
 
-  /* ---------- carga ---------- */
-  var loading = null;
+  /* ---------- carga: la configuración es pequeña y va primero; el conocimiento se pide al abrir ---------- */
+  var loading = null, cfgLoading = null;
+  function loadCfg() {
+    if (CFG) return Promise.resolve();
+    if (cfgLoading) return cfgLoading;
+    cfgLoading = fetch(BASE + 'cfg.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) { CFG = j; }).catch(function () {});
+    return cfgLoading;
+  }
   function load() {
     if (KB) return Promise.resolve();
     if (loading) return loading;
     loading = fetch(BASE + 'kb.json', { cache: 'no-cache' }).then(function (r) { return r.json(); }).then(function (j) {
-      KB = j; CFG = j.cfg;
-    }).catch(function () {
-      KB = { pages: [], faq: [], cfg: CFG };
-    });
+      KB = j; if (!CFG) CFG = j.cfg;
+    }).catch(function () { KB = { pages: [], faq: [] }; });
     return loading;
   }
 
   function init() {
-    load().then(function () {
+    loadCfg().then(function () {
       if (!CFG) return;
       mount();
-      build();
       /* saludo discreto en pantallas grandes, una sola vez por visita */
       try {
         if (window.innerWidth > 900 && !sessionStorage.getItem('c16a_hi') && CFG.nudge !== false) {
