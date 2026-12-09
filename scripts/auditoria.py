@@ -91,7 +91,8 @@ def web_completa(today):
         check(a in ids.get("aprender.html", set()), f"index.html enlaza a aprender.html#{a}, que no existe")
     # 2) cada archivo de datos se lee y está al día
     for nombre, campo, max_dias in (("news.json", "updated", 3), ("13f.json", "updated", 120), ("insiders.json", "updated", 6),
-                                      ("market-data.json", None, None), ("signals.json", None, None), ("models.json", "updated", 10)):
+                                      ("market-data.json", None, None), ("signals.json", None, None), ("models.json", "updated", 10),
+                                      ("legends/latest.json", "updated", 5)):
         d = load(DATA / nombre)
         check(d is not None, f"No se puede leer data/{nombre}")
         if d is not None and campo:

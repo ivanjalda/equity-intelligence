@@ -58,6 +58,19 @@ def post_del_dia():
             "link": url_completa(d.get("enlace_es") or c.SITIO + "/")}
 
 
+def post_legends():
+    """Segunda publicación del día: «Veredicto de la Mesa de las Leyendas» (la prepara scripts/legends_table.py)."""
+    d = c.cargar("social/legends-%s.json" % c.hoy(), {})
+    if not d or not d.get("es") or not d.get("imagen"):
+        return None
+    img = d["imagen"]
+    return {"key": "legends-" + d["fecha"], "kind": "legends-verdict", "title": "Legends %s (%s)" % (d.get("ticker", ""), d["fecha"]),
+            "es": d["es"] + "\n\n" + " ".join(d.get("hashtags_es", [])),
+            "en": d.get("en", "") + "\n\n" + " ".join(d.get("hashtags_en", [])),
+            "image": url_completa(img if img.startswith("http") else c.SITIO + "/" + img.lstrip("/")),
+            "link": url_completa(d.get("enlace_es") or c.SITIO + "/")}
+
+
 # ------------------------------------------------------------------ cola
 def cargar_cola():
     q = c.cargar("social_queue.json", {})
@@ -187,8 +200,8 @@ def publicar(post, campana):
 
 
 # ------------------------------------------------------------------ ejecución
-def preparar_hoy(q, nets):
-    post = post_del_dia()
+def preparar_hoy(q, nets, post=None):
+    post = post or post_del_dia()
     if not post:
         print("Hoy no hay publicación preparada por el motor de mejora.")
         return None
@@ -284,6 +297,9 @@ def main():
         print(estado["aviso"])
         return 0
     preparar_hoy(q, nets)
+    lp = post_legends()
+    if lp:
+        preparar_hoy(q, nets, lp)
     publicar_vencidas(q)
     q["items"] = q["items"][-300:]
     q["vetoed_keys"] = q["vetoed_keys"][-1000:]

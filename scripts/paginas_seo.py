@@ -86,6 +86,7 @@ def cabecera(en, titulo, desc, canon, alt_es, alt_en, nav_extra=""):
     <span class="lang" translate="no">{lang}</span>
     <a class="bt" href="{'/en/learn.html' if en else '/aprender.html'}">{'Learn' if en else 'Aprender'}</a>
     <a class="bt" href="{'/en/how-it-works.html' if en else '/como-funciona.html'}">{'How it works' if en else 'Cómo funciona'}</a>
+    <a class="bt" href="{'/en/legends-table/' if en else '/mesa-de-las-leyendas/'}">{'Legends Table' if en else 'Mesa de las Leyendas'}</a>
     <a class="bt" href="{rel}">{'← Back to the site' if en else '← Volver a la web'}</a>
     <button class="bt" type="button" data-tema-btn onclick="cambiarTema()" title="Theme">☀</button>
   </div>

@@ -1,0 +1,47 @@
+name: Mesa de las Leyendas (Legends Table)
+
+# Cada día: aplica 13 métodos publicados de grandes inversores (reglas fijas, sin IA en los veredictos) a la
+# selección gratuita del día y escribe data/legends/latest.json, las páginas ES/EN, los informes PDF, el mapa del
+# sitio y la publicación social del día. Solo datos gratuitos (SEC EDGAR a través de data/fundamentals y precios de
+# la propia web). No cobra nada ni usa claves: SEC_USER_AGENT es solo un texto de contacto para la SEC.
+on:
+  schedule:
+    - cron: "12 7 * * *"      # después del motor principal (06:30 de martes a sábado) y antes de la mejora diaria (07:40)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: equity-data
+  cancel-in-progress: false
+
+jobs:
+  mesa:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Preparar imagen social (opcional)
+        run: pip install pillow || true
+      - name: Pruebas sin conexión
+        run: python tests/test_legends.py
+      - name: Calcular la mesa del día
+        env:
+          SEC_USER_AGENT: "EquityIntelligence community16jalda@gmail.com"
+        run: python scripts/legends_table.py
+      - name: Guardar
+        run: |
+          git config user.name "equity-intrinsic-bot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/legends data/social images/social mesa-de-las-leyendas en/legends-table sitemap.xml
+          git diff --cached --quiet && exit 0
+          git commit -m "Mesa de las Leyendas: $(date -u +%F)"
+          for i in 1 2 3 4 5; do
+            git pull --rebase -X theirs origin main && git push && exit 0
+            sleep 8
+          done
+          exit 1

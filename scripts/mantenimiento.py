@@ -7,7 +7,7 @@ from pathlib import Path
 
 HOY = date.today()
 SITIO = "https://equityintrinsic.com"
-PAGINAS = ["/", "/en/", "/aprender.html", "/como-funciona.html", "/riesgo.html", "/aviso-legal.html", "/privacidad.html", "/cookies.html", "/sitemap.xml", "/robots.txt"]
+PAGINAS = ["/", "/en/", "/aprender.html", "/como-funciona.html", "/mesa-de-las-leyendas/", "/en/legends-table/", "/riesgo.html", "/aviso-legal.html", "/privacidad.html", "/cookies.html", "/sitemap.xml", "/robots.txt"]
 estado = {"fecha": str(HOY), "hora": datetime.now(timezone.utc).strftime("%H:%M UTC"), "revisadas": 0, "arreglado": [], "pendiente": [], "ok": []}
 
 
