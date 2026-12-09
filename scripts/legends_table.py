@@ -76,7 +76,7 @@ def live_fund(t):
     """Plan B: lee las cuentas de EDGAR (companyfacts) con el motor principal. Devuelve {'st': ...} o None."""
     try:
         import engine
-        ua = os.environ.get("SEC_USER_AGENT") or "EquityIntrinsic community16jalda@gmail.com"
+        ua = os.environ.get("SEC_USER_AGENT") or "EquityIntrinsic contacto@equityintrinsic.com"
         tick = json.loads(engine.get("https://www.sec.gov/files/company_tickers.json", {"User-Agent": ua}))
         cik = next((v["cik_str"] for v in tick.values() if v["ticker"].upper() == t.replace(".", "-")), None)
         if not cik:
