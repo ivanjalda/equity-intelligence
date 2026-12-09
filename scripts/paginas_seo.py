@@ -232,6 +232,18 @@ def indice(en, filas):
     o += "</table>\n"
     o += f'<p><a class="cta" href="{"/en/" if en else "/"}">{"Open the full analysis" if en else "Abrir el análisis completo"}</a></p>\n'
     o += pie(en)
+    # Datos para Google: página de colección con la lista de empresas y migas de pan
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "name": titulo, "url": SITIO + canon, "description": desc, "inLanguage": "en" if en else "es",
+         "dateModified": HOY, "isPartOf": {"@id": SITIO + "/#web"}, "publisher": {"@id": SITIO + "/#org"},
+         "mainEntity": {"@type": "ItemList", "numberOfItems": len(filas), "itemListElement": [
+             {"@type": "ListItem", "position": i + 1, "name": f"{nom} ({t})",
+              "url": SITIO + (f"/en/intrinsic-value/{t}.html" if en else f"/valor-intrinseco/{t}.html")}
+             for i, (t, nom, c) in enumerate(filas[:100])]}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Equity Intrinsic", "item": SITIO + ("/en/" if en else "/")},
+            {"@type": "ListItem", "position": 2, "name": "Intrinsic value" if en else "Valor intrínseco", "item": SITIO + canon}]}]}
+    o = o.replace("</head>", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n</head>", 1)
     return o
 
 
