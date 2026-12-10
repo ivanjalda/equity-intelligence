@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-09",
- "hora": "11:13 UTC",
- "revisadas": 33,
+ "fecha": "2026-12-10",
+ "hora": "03:27 UTC",
+ "revisadas": 36,
  "arreglado": [],
  "pendiente": [
   "Sin análisis en la lista principal: ABBV, BA"
@@ -11,6 +11,8 @@
   "/en/",
   "/aprender.html",
   "/como-funciona.html",
+  "/mesa-de-las-leyendas/",
+  "/en/legends-table/",
   "/riesgo.html",
   "/aviso-legal.html",
   "/privacidad.html",
