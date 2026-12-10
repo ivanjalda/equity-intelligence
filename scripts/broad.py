@@ -287,6 +287,12 @@ def daily():
         b = bars.get(t)
         if not b or t in core:
             continue
+        # El modelo semanal puede haber quedado viejo (la SEC tarda en publicar el informe anual nuevo): si el último ejercicio
+        # supera MAX_DATOS_DIAS no se publica valoración ("datos insuficientes") y se retira la que hubiera de antes.
+        if m.get("ult") and (date.today() - date.fromisoformat(m["ult"])).days > MAX_DATOS_DIAS:
+            vals["items"].pop(t, None)
+            print(f"{t}: datos del ejercicio {m['ult']} demasiado viejos, no se publica valoración (datos insuficientes).")
+            continue
         market[t] = {"c": round(b["c"], 2), "o": round(b["o"], 2), "h": round(b["h"], 2), "l": round(b["l"], 2), "v": int(b["v"]), "type": "ACCIONES"}
         item = {k: v for k, v in m.items() if k != "chk"}
         vals["items"][t] = item
