@@ -1,0 +1,20 @@
+# Equity Intrinsic
+
+> Análisis gratuito del valor intrínseco de acciones de EE. UU., margen de seguridad, salud financiera y grandes fondos. No es asesoramiento financiero.
+
+## Páginas principales
+- [Aprender a leer el análisis](https://equityintrinsic.com/aprender.html): Guía sencilla para entender cada pantalla de Equity Intrinsic: valor intrínseco, margen de seguridad, veredictos, bonos,
+- [Aviso legal](https://equityintrinsic.com/aviso-legal.html): Quién es el titular de Equity Intrinsic, condiciones de uso y fuentes de los datos.
+- [Cómo funciona](https://equityintrinsic.com/como-funciona.html): Cómo calculamos el valor intrínseco, los veredictos y la fiabilidad, qué cubrimos, de dónde salen los datos y cuándo se 
+- [Política de cookies](https://equityintrinsic.com/cookies.html): Equity Intrinsic no usa cookies de seguimiento ni de publicidad.
+- [Cookie policy](https://equityintrinsic.com/en/cookies.html): Equity Intrinsic uses no tracking or advertising cookies.
+- [How it works](https://equityintrinsic.com/en/how-it-works.html): How we calculate intrinsic value, verdicts and reliability, what we cover, where the data comes from and when it is upda
+- [Learn to read the analysis](https://equityintrinsic.com/en/learn.html): A simple guide to understanding every screen of Equity Intrinsic: intrinsic value, margin of safety, verdicts, bonds, co
+- [Legal notice](https://equityintrinsic.com/en/legal-notice.html): Who owns Equity Intrinsic, terms of use and data sources.
+- [Privacy policy](https://equityintrinsic.com/en/privacy.html): What personal data Equity Intrinsic processes: practically none.
+- [Risk warning](https://equityintrinsic.com/en/risk-warning.html): Investing involves risk. Read this before using Equity Intrinsic information.
+- [Política de privacidad](https://equityintrinsic.com/privacidad.html): Qué datos tuyos trata Equity Intrinsic: prácticamente ninguno.
+- [Aviso de riesgo](https://equityintrinsic.com/riesgo.html): Invertir conlleva riesgo. Lee esto antes de usar la información de Equity Intrinsic.
+
+## Aviso
+Contenido educativo; no es asesoramiento financiero. Invertir implica riesgo, incluida la pérdida del capital, y los resultados pasados no garantizan resultados futuros.

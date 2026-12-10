@@ -1,0 +1,24 @@
+{
+ "aprender": [
+  "aprender.html"
+ ],
+ "aviso": [
+  "aviso-legal.html",
+  "riesgo.html"
+ ],
+ "en": [
+  "en/cookies.html",
+  "en/how-it-works.html",
+  "en/learn.html",
+  "en/legal-notice.html",
+  "en/privacy.html",
+  "en/risk-warning.html"
+ ],
+ "funciona": [
+  "como-funciona.html"
+ ],
+ "política": [
+  "cookies.html",
+  "privacidad.html"
+ ]
+}

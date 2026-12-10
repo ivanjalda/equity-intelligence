@@ -1,61 +1,61 @@
 # Instagram (7 días)
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-09
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-10
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Foto real con logo; sin renders.
 
-## Día 1 · Ss&C Technologies Holdings Inc (SSNC): intrinsic value estimate
-What almost nobody tells you about Ss&C Technologies Holdings Inc (SSNC): intrinsic value estim
+## Día 1 · Futu Holdings Ltd (FUTU): intrinsic value estimate
+What almost nobody tells you about Futu Holdings Ltd (FUTU): intrinsic value estimate
 
-Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow SSNC for free | llamada a la acción.
-Texto: SSNC intrinsic value estimate: $72.54 per share against a last close of $77.61, from 2 valuation methods and official SEC accounts. Information, not advice.
-#technologies #holdings #ssnc #intrinsic #value #estimate #equity
-Link en bio: https://equityintrinsic.com/en/intrinsic-value/SSNC.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow FUTU for free | llamada a la acción.
+Texto: FUTU intrinsic value estimate: $46.37 per share against a last close of $89.30, from 2 valuation methods and official SEC accounts. Information, not advice.
+#futu #holdings #intrinsic #value #estimate #equity
+Link en bio: https://equityintrinsic.com/en/intrinsic-value/FUTU.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 2 · Seagate Technology Holdings Plc (STX): intrinsic value estimate
-3 mistakes with Seagate Technology Holdings Plc (STX): intrinsic value estim that cost you time
+## Día 2 · Gap Inc (GAP): intrinsic value estimate
+3 mistakes with Gap Inc (GAP): intrinsic value estimate that cost you time
 
-Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow STX for free | llamada a la acción.
-Texto: STX intrinsic value estimate: $69.95 per share against a last close of $509.63, from 2 valuation methods and official SEC accounts. Information, not advice.
-#seagate #technology #holdings #intrinsic #value #estimate #equity
-Link en bio: https://equityintrinsic.com/en/intrinsic-value/STX.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow GAP for free | llamada a la acción.
+Texto: GAP intrinsic value estimate: $13.48 per share against a last close of $20.44, from 2 valuation methods and official SEC accounts. Information, not advice.
+#intrinsic #value #estimate #equity
+Link en bio: https://equityintrinsic.com/en/intrinsic-value/GAP.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 3 · Millicom International Cellular Sa (TIGO): intrinsic value estimate
-Millicom International Cellular Sa (TIGO): intrinsic value e: explained in 30 seconds
+## Día 3 · Godaddy Inc. (GDDY): intrinsic value estimate
+Godaddy Inc. (GDDY): intrinsic value estimate: explained in 30 seconds
 
-Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow TIGO for free | llamada a la acción.
-Texto: TIGO intrinsic value estimate: $32.60 per share against a last close of $81.06, from 2 valuation methods and official SEC accounts. Information, not advice.
-#millicom #international #cellular #tigo #intrinsic #value #estimate #equity
-Link en bio: https://equityintrinsic.com/en/intrinsic-value/TIGO.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow GDDY for free | llamada a la acción.
+Texto: GDDY intrinsic value estimate: $63.75 per share against a last close of $102.10, from 2 valuation methods and official SEC accounts. Information, not advice.
+#godaddy #gddy #intrinsic #value #estimate #equity
+Link en bio: https://equityintrinsic.com/en/intrinsic-value/GDDY.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 4 · Tjx Companies Inc /De/ (TJX): intrinsic value estimate
-If you do this with Tjx Companies Inc /De/ (TJX): intrinsic value estimate, stop now
+## Día 4 · Globus Medical Inc (GMED): intrinsic value estimate
+If you do this with Globus Medical Inc (GMED): intrinsic value estimate, stop now
 
-Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow TJX for free | llamada a la acción.
-Texto: TJX intrinsic value estimate: $114.57 per share against a last close of $137.27, from 2 valuation methods and official SEC accounts. Information, not advice.
-#companies #intrinsic #value #estimate #equity
-Link en bio: https://equityintrinsic.com/en/intrinsic-value/TJX.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow GMED for free | llamada a la acción.
+Texto: GMED intrinsic value estimate: $22.68 per share against a last close of $75.05, from 2 valuation methods and official SEC accounts. Information, not advice.
+#globus #medical #gmed #intrinsic #value #estimate #equity
+Link en bio: https://equityintrinsic.com/en/intrinsic-value/GMED.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 5 · Thermo Fisher Scientific Inc. (TMO): intrinsic value estimate
-The simplest way to understand Thermo Fisher Scientific Inc. (TMO): intrinsic value estimat
+## Día 5 · Alphabet Inc. (GOOG): intrinsic value estimate
+The simplest way to understand Alphabet Inc. (GOOG): intrinsic value estimate
 
-Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow TMO for free | llamada a la acción.
-Texto: TMO intrinsic value estimate: $216.22 per share against a last close of $709.34, from 2 valuation methods and official SEC accounts. Information, not advice.
-#thermo #fisher #scientific #intrinsic #value #estimate #equity
-Link en bio: https://equityintrinsic.com/en/intrinsic-value/TMO.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow GOOG for free | llamada a la acción.
+Texto: GOOG intrinsic value estimate: $220.99 per share against a last close of $278.59, from 2 valuation methods and official SEC accounts. Information, not advice.
+#alphabet #goog #intrinsic #value #estimate #equity
+Link en bio: https://equityintrinsic.com/en/intrinsic-value/GOOG.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 6 · Thomson Reuters Corp /Can/ (TRI): intrinsic value estimate
-What almost nobody tells you about Thomson Reuters Corp /Can/ (TRI): intrinsic value estimate
+## Día 6 · Garmin Ltd (GRMN): intrinsic value estimate
+What almost nobody tells you about Garmin Ltd (GRMN): intrinsic value estimate
 
-Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow TRI for free | llamada a la acción.
-Texto: TRI intrinsic value estimate: $51.58 per share against a last close of $109.88, from 2 valuation methods and official SEC accounts. Information, not advice.
-#thomson #reuters #corp #intrinsic #value #estimate #equity
-Link en bio: https://equityintrinsic.com/en/intrinsic-value/TRI.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow GRMN for free | llamada a la acción.
+Texto: GRMN intrinsic value estimate: $181.31 per share against a last close of $286.68, from 2 valuation methods and official SEC accounts. Information, not advice.
+#garmin #grmn #intrinsic #value #estimate #equity
+Link en bio: https://equityintrinsic.com/en/intrinsic-value/GRMN.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 7 · Tractor Supply Co /De/ (TSCO): intrinsic value estimate
-3 mistakes with Tractor Supply Co /De/ (TSCO): intrinsic value estimate that cost you time
+## Día 7 · Garrett Motion Inc. (GTX): intrinsic value estimate
+3 mistakes with Garrett Motion Inc. (GTX): intrinsic value estimate that cost you time
 
-Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow TSCO for free | llamada a la acción.
-Texto: TSCO intrinsic value estimate: $14.70 per share against a last close of $34.79, from 2 valuation methods and official SEC accounts. Information, not advice.
-#tractor #supply #tsco #intrinsic #value #estimate #equity
-Link en bio: https://equityintrinsic.com/en/intrinsic-value/TSCO.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow GTX for free | llamada a la acción.
+Texto: GTX intrinsic value estimate: $13.95 per share against a last close of $22.21, from 2 valuation methods and official SEC accounts. Information, not advice.
+#garrett #motion #intrinsic #value #estimate #equity
+Link en bio: https://equityintrinsic.com/en/intrinsic-value/GTX.html?utm_source=instagram&utm_medium=social&utm_campaign=post

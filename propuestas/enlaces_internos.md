@@ -1,6 +1,6 @@
 # Enlaces internos sugeridos
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-09
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-10
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -29,7 +29,7 @@
 | en/intrinsic-value/ABT.html | en/intrinsic-value/IDXX.html | Idexx Laboratories Inc /De (IDXX): intrinsic value estimate |
 | en/intrinsic-value/ABT.html | en/intrinsic-value/CRL.html | Charles River Laboratories International, Inc. (CRL): intrinsic value estimate |
 | en/intrinsic-value/ACGL.html | en/intrinsic-value/WEC.html | Wec Energy Group, Inc. (WEC): intrinsic value estimate |
-| en/intrinsic-value/ACGL.html | en/intrinsic-value/UNM.html | Unum Group (UNM): intrinsic value estimate |
+| en/intrinsic-value/ACGL.html | en/intrinsic-value/VCTR.html | Victory Capital Holdings, Inc. (VCTR): intrinsic value estimate |
 | en/intrinsic-value/ACM.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
 | en/intrinsic-value/ACM.html | en/intrinsic-value/ZM.html | Zoom Communications, Inc. (ZM): intrinsic value estimate |
 | en/intrinsic-value/ACN.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
@@ -44,6 +44,8 @@
 | en/intrinsic-value/ADP.html | en/intrinsic-value/ZM.html | Zoom Communications, Inc. (ZM): intrinsic value estimate |
 | en/intrinsic-value/ADSK.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
 | en/intrinsic-value/ADSK.html | en/intrinsic-value/ZM.html | Zoom Communications, Inc. (ZM): intrinsic value estimate |
+| en/intrinsic-value/AEIS.html | en/intrinsic-value/WMS.html | Advanced Drainage Systems, Inc. (WMS): intrinsic value estimate |
+| en/intrinsic-value/AEIS.html | en/intrinsic-value/WEC.html | Wec Energy Group, Inc. (WEC): intrinsic value estimate |
 | en/intrinsic-value/AEM.html | en/intrinsic-value/AEO.html | American Eagle Outfitters Inc (AEO): intrinsic value estimate |
 | en/intrinsic-value/AEM.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
 | en/intrinsic-value/AEO.html | en/intrinsic-value/URBN.html | Urban Outfitters Inc (URBN): intrinsic value estimate |
@@ -68,8 +70,8 @@
 | en/intrinsic-value/ALGN.html | en/intrinsic-value/MU.html | Micron Technology Inc (MU): intrinsic value estimate |
 | en/intrinsic-value/ALLE.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
 | en/intrinsic-value/ALLE.html | en/intrinsic-value/ZM.html | Zoom Communications, Inc. (ZM): intrinsic value estimate |
-| en/intrinsic-value/ALLY.html | en/intrinsic-value/SYF.html | Synchrony Financial (SYF): intrinsic value estimate |
-| en/intrinsic-value/ALLY.html | en/intrinsic-value/SF.html | Stifel Financial Corp (SF): intrinsic value estimate |
+| en/intrinsic-value/ALLY.html | en/intrinsic-value/VOYA.html | Voya Financial, Inc. (VOYA): intrinsic value estimate |
+| en/intrinsic-value/ALLY.html | en/intrinsic-value/UMBF.html | Umb Financial Corp (UMBF): intrinsic value estimate |
 | en/intrinsic-value/AMAT.html | en/intrinsic-value/VMC.html | Vulcan Materials Co (VMC): intrinsic value estimate |
 | en/intrinsic-value/AMAT.html | en/intrinsic-value/MLM.html | Martin Marietta Materials Inc (MLM): intrinsic value estimate |
 | en/intrinsic-value/AMCR.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
@@ -84,8 +86,8 @@
 | en/intrinsic-value/AMGN.html | en/intrinsic-value/ZM.html | Zoom Communications, Inc. (ZM): intrinsic value estimate |
 | en/intrinsic-value/AMKR.html | en/intrinsic-value/STX.html | Seagate Technology Holdings Plc (STX): intrinsic value estimate |
 | en/intrinsic-value/AMKR.html | en/intrinsic-value/MU.html | Micron Technology Inc (MU): intrinsic value estimate |
-| en/intrinsic-value/AMP.html | en/intrinsic-value/SYF.html | Synchrony Financial (SYF): intrinsic value estimate |
-| en/intrinsic-value/AMP.html | en/intrinsic-value/SF.html | Stifel Financial Corp (SF): intrinsic value estimate |
+| en/intrinsic-value/AMP.html | en/intrinsic-value/VOYA.html | Voya Financial, Inc. (VOYA): intrinsic value estimate |
+| en/intrinsic-value/AMP.html | en/intrinsic-value/UMBF.html | Umb Financial Corp (UMBF): intrinsic value estimate |
 | en/intrinsic-value/AMRZ.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
 | en/intrinsic-value/AMRZ.html | en/intrinsic-value/ZM.html | Zoom Communications, Inc. (ZM): intrinsic value estimate |
 | en/intrinsic-value/AMZN.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
@@ -129,7 +131,7 @@
 | en/intrinsic-value/BAC.html | en/intrinsic-value/PKG.html | Packaging Corp Of America (PKG): intrinsic value estimate |
 | en/intrinsic-value/BAC.html | en/intrinsic-value/MTB.html | M&T Bank Corp (MTB): intrinsic value estimate |
 | en/intrinsic-value/BAH.html | en/intrinsic-value/USFD.html | Us Foods Holding Corp. (USFD): intrinsic value estimate |
-| en/intrinsic-value/BAH.html | en/intrinsic-value/INGM.html | Ingram Micro Holding Corp (INGM): intrinsic value estimate |
+| en/intrinsic-value/BAH.html | en/intrinsic-value/PCTY.html | Paylocity Holding Corp (PCTY): intrinsic value estimate |
 | en/intrinsic-value/BALL.html | en/intrinsic-value/ZBRA.html | Zebra Technologies Corp (ZBRA): intrinsic value estimate |
 | en/intrinsic-value/BALL.html | en/intrinsic-value/XOM.html | Exxonmobil Holdings Corp (XOM): intrinsic value estimate |
 | en/intrinsic-value/BBWI.html | en/intrinsic-value/ITW.html | Illinois Tool Works Inc (ITW): intrinsic value estimate |
@@ -144,15 +146,13 @@
 | en/intrinsic-value/BIIB.html | en/intrinsic-value/ZM.html | Zoom Communications, Inc. (ZM): intrinsic value estimate |
 | en/intrinsic-value/BJ.html | en/intrinsic-value/ZBH.html | Zimmer Biomet Holdings, Inc. (ZBH): intrinsic value estimate |
 | en/intrinsic-value/BJ.html | en/intrinsic-value/YUMC.html | Yum China Holdings, Inc. (YUMC): intrinsic value estimate |
+| en/intrinsic-value/BLDR.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
+| en/intrinsic-value/BLDR.html | en/intrinsic-value/ZM.html | Zoom Communications, Inc. (ZM): intrinsic value estimate |
 | en/intrinsic-value/BLK.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
 | en/intrinsic-value/BLK.html | en/intrinsic-value/ZM.html | Zoom Communications, Inc. (ZM): intrinsic value estimate |
 | en/intrinsic-value/BMRN.html | en/intrinsic-value/WST.html | West Pharmaceutical Services Inc (WST): intrinsic value estimate |
 | en/intrinsic-value/BMRN.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
 | en/intrinsic-value/BNY.html | en/intrinsic-value/MTB.html | M&T Bank Corp (MTB): intrinsic value estimate |
 | en/intrinsic-value/BNY.html | en/intrinsic-value/BAC.html | Bank Of America Corp /De/ (BAC): intrinsic value estimate |
-| en/intrinsic-value/BR.html | en/intrinsic-value/SYF.html | Synchrony Financial (SYF): intrinsic value estimate |
-| en/intrinsic-value/BR.html | en/intrinsic-value/SWKS.html | Skyworks Solutions, Inc. (SWKS): intrinsic value estimate |
-| en/intrinsic-value/BRK.B.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
-| en/intrinsic-value/BRK.B.html | en/intrinsic-value/ZM.html | Zoom Communications, Inc. (ZM): intrinsic value estimate |
-| en/intrinsic-value/BSX.html | en/intrinsic-value/ZBRA.html | Zebra Technologies Corp (ZBRA): intrinsic value estimate |
-| en/intrinsic-value/BSX.html | en/intrinsic-value/XOM.html | Exxonmobil Holdings Corp (XOM): intrinsic value estimate |
+| en/intrinsic-value/BR.html | en/intrinsic-value/VOYA.html | Voya Financial, Inc. (VOYA): intrinsic value estimate |
+| en/intrinsic-value/BR.html | en/intrinsic-value/UMBF.html | Umb Financial Corp (UMBF): intrinsic value estimate |

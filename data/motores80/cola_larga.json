@@ -1,0 +1,704 @@
+{
+ "huecos": [
+  {
+   "cobertura": 0.0,
+   "idioma": "es",
+   "q": "valoración por flujos de caja descontados para principiantes"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "es",
+   "q": "compras de directivos insiders para principiantes"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "es",
+   "q": "cartera de Warren Buffett para principiantes"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "discounted cash flow valuation for beginners"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "insider buying signals for beginners"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "Warren Buffett portfolio for beginners"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "en",
+   "q": "13F hedge fund holdings for beginners"
+  },
+  {
+   "cobertura": 0.25,
+   "idioma": "es",
+   "q": "grandes fondos 13F para principiantes"
+  },
+  {
+   "cobertura": 0.33,
+   "idioma": "es",
+   "q": "acciones infravaloradas para principiantes"
+  },
+  {
+   "cobertura": 0.33,
+   "idioma": "es",
+   "q": "análisis fundamental para principiantes para principiantes"
+  },
+  {
+   "cobertura": 0.33,
+   "idioma": "en",
+   "q": "undervalued stocks for beginners"
+  },
+  {
+   "cobertura": 0.33,
+   "idioma": "en",
+   "q": "fundamental analysis for beginners for beginners"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "valor intrínseco de una acción para principiantes"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "margen de seguridad en inversión para principiantes"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "calculadora de valor intrínseco para principiantes"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "intrinsic value of a stock for beginners"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "how to calculate intrinsic value for beginners"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "margin of safety investing for beginners"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "intrinsic value calculator for beginners"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "cómo calcular el valor intrínseco para principiantes"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "es",
+   "q": "valoración por flujos de caja descontados paso a paso"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "es",
+   "q": "compras de directivos insiders paso a paso"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "es",
+   "q": "cartera de Warren Buffett paso a paso"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "discounted cash flow valuation step by step"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "insider buying signals step by step"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "Warren Buffett portfolio step by step"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "en",
+   "q": "13F hedge fund holdings step by step"
+  },
+  {
+   "cobertura": 0.25,
+   "idioma": "es",
+   "q": "grandes fondos 13F paso a paso"
+  },
+  {
+   "cobertura": 0.25,
+   "idioma": "es",
+   "q": "análisis fundamental para principiantes paso a paso"
+  },
+  {
+   "cobertura": 0.25,
+   "idioma": "en",
+   "q": "fundamental analysis for beginners step by step"
+  },
+  {
+   "cobertura": 0.33,
+   "idioma": "es",
+   "q": "acciones infravaloradas paso a paso"
+  },
+  {
+   "cobertura": 0.33,
+   "idioma": "en",
+   "q": "undervalued stocks step by step"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "valor intrínseco de una acción paso a paso"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "margen de seguridad en inversión paso a paso"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "calculadora de valor intrínseco paso a paso"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "intrinsic value of a stock step by step"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "how to calculate intrinsic value step by step"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "margin of safety investing step by step"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "intrinsic value calculator step by step"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "cómo calcular el valor intrínseco paso a paso"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "es",
+   "q": "valoración por flujos de caja descontados ejemplo"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "es",
+   "q": "compras de directivos insiders ejemplo"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "es",
+   "q": "cartera de Warren Buffett ejemplo"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "discounted cash flow valuation example"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "insider buying signals example"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "Warren Buffett portfolio example"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "en",
+   "q": "13F hedge fund holdings example"
+  },
+  {
+   "cobertura": 0.25,
+   "idioma": "es",
+   "q": "grandes fondos 13F ejemplo"
+  },
+  {
+   "cobertura": 0.25,
+   "idioma": "es",
+   "q": "análisis fundamental para principiantes ejemplo"
+  },
+  {
+   "cobertura": 0.25,
+   "idioma": "en",
+   "q": "fundamental analysis for beginners example"
+  },
+  {
+   "cobertura": 0.33,
+   "idioma": "es",
+   "q": "acciones infravaloradas ejemplo"
+  },
+  {
+   "cobertura": 0.33,
+   "idioma": "en",
+   "q": "undervalued stocks example"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "valor intrínseco de una acción ejemplo"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "margen de seguridad en inversión ejemplo"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "calculadora de valor intrínseco ejemplo"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "intrinsic value of a stock example"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "how to calculate intrinsic value example"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "margin of safety investing example"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "intrinsic value calculator example"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "cómo calcular el valor intrínseco ejemplo"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "es",
+   "q": "valoración por flujos de caja descontados calculadora"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "es",
+   "q": "compras de directivos insiders calculadora"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "es",
+   "q": "cartera de Warren Buffett calculadora"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "discounted cash flow valuation calculator"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "insider buying signals calculator"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "Warren Buffett portfolio calculator"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "en",
+   "q": "13F hedge fund holdings calculator"
+  },
+  {
+   "cobertura": 0.25,
+   "idioma": "es",
+   "q": "grandes fondos 13F calculadora"
+  },
+  {
+   "cobertura": 0.25,
+   "idioma": "es",
+   "q": "análisis fundamental para principiantes calculadora"
+  },
+  {
+   "cobertura": 0.25,
+   "idioma": "en",
+   "q": "fundamental analysis for beginners calculator"
+  },
+  {
+   "cobertura": 0.33,
+   "idioma": "es",
+   "q": "acciones infravaloradas calculadora"
+  },
+  {
+   "cobertura": 0.33,
+   "idioma": "en",
+   "q": "undervalued stocks calculator"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "valor intrínseco de una acción calculadora"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "margen de seguridad en inversión calculadora"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "intrinsic value of a stock calculator"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "how to calculate intrinsic value calculator"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "margin of safety investing calculator"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "cómo calcular el valor intrínseco calculadora"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
+   "q": "calculadora de valor intrínseco calculadora"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "en",
+   "q": "intrinsic value calculator calculator"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "es",
+   "q": "valoración por flujos de caja descontados errores comunes"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "es",
+   "q": "compras de directivos insiders errores comunes"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "es",
+   "q": "cartera de Warren Buffett errores comunes"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "discounted cash flow valuation common mistakes"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "insider buying signals common mistakes"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "Warren Buffett portfolio common mistakes"
+  },
+  {
+   "cobertura": 0.17,
+   "idioma": "en",
+   "q": "13F hedge fund holdings common mistakes"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "es",
+   "q": "grandes fondos 13F errores comunes"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "es",
+   "q": "análisis fundamental para principiantes errores comunes"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "en",
+   "q": "fundamental analysis for beginners common mistakes"
+  },
+  {
+   "cobertura": 0.25,
+   "idioma": "es",
+   "q": "acciones infravaloradas errores comunes"
+  },
+  {
+   "cobertura": 0.25,
+   "idioma": "en",
+   "q": "undervalued stocks common mistakes"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "es",
+   "q": "valor intrínseco de una acción errores comunes"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "es",
+   "q": "margen de seguridad en inversión errores comunes"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "es",
+   "q": "calculadora de valor intrínseco errores comunes"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "en",
+   "q": "intrinsic value of a stock common mistakes"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "en",
+   "q": "how to calculate intrinsic value common mistakes"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "en",
+   "q": "margin of safety investing common mistakes"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "en",
+   "q": "intrinsic value calculator common mistakes"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "cómo calcular el valor intrínseco errores comunes"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "es",
+   "q": "valoración por flujos de caja descontados guía completa"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "es",
+   "q": "compras de directivos insiders guía completa"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "es",
+   "q": "cartera de Warren Buffett guía completa"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "discounted cash flow valuation complete guide"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "insider buying signals complete guide"
+  },
+  {
+   "cobertura": 0.0,
+   "idioma": "en",
+   "q": "Warren Buffett portfolio complete guide"
+  },
+  {
+   "cobertura": 0.17,
+   "idioma": "en",
+   "q": "13F hedge fund holdings complete guide"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "es",
+   "q": "grandes fondos 13F guía completa"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "es",
+   "q": "análisis fundamental para principiantes guía completa"
+  },
+  {
+   "cobertura": 0.2,
+   "idioma": "en",
+   "q": "fundamental analysis for beginners complete guide"
+  },
+  {
+   "cobertura": 0.25,
+   "idioma": "es",
+   "q": "acciones infravaloradas guía completa"
+  },
+  {
+   "cobertura": 0.25,
+   "idioma": "en",
+   "q": "undervalued stocks complete guide"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "es",
+   "q": "valor intrínseco de una acción guía completa"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "es",
+   "q": "margen de seguridad en inversión guía completa"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "es",
+   "q": "calculadora de valor intrínseco guía completa"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "en",
+   "q": "intrinsic value of a stock complete guide"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "en",
+   "q": "how to calculate intrinsic value complete guide"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "en",
+   "q": "margin of safety investing complete guide"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "en",
+   "q": "intrinsic value calculator complete guide"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "cómo calcular el valor intrínseco guía completa"
+  },
+  {
+   "cobertura": 0.33,
+   "idioma": "es",
+   "q": "valoración por flujos de caja descontados fuentes de datos"
+  },
+  {
+   "cobertura": 0.33,
+   "idioma": "en",
+   "q": "discounted cash flow valuation data sources"
+  },
+  {
+   "cobertura": 0.33,
+   "idioma": "en",
+   "q": "13F hedge fund holdings data sources"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "es",
+   "q": "valor intrínseco de una acción fuentes de datos"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "es",
+   "q": "margen de seguridad en inversión fuentes de datos"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "es",
+   "q": "grandes fondos 13F fuentes de datos"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "es",
+   "q": "compras de directivos insiders fuentes de datos"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "es",
+   "q": "cartera de Warren Buffett fuentes de datos"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "es",
+   "q": "análisis fundamental para principiantes fuentes de datos"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "es",
+   "q": "calculadora de valor intrínseco fuentes de datos"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "en",
+   "q": "insider buying signals data sources"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "en",
+   "q": "Warren Buffett portfolio data sources"
+  },
+  {
+   "cobertura": 0.4,
+   "idioma": "en",
+   "q": "fundamental analysis for beginners data sources"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "cómo calcular el valor intrínseco fuentes de datos"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "acciones infravaloradas fuentes de datos"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "undervalued stocks data sources"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "en",
+   "q": "intrinsic value of a stock data sources"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "en",
+   "q": "how to calculate intrinsic value data sources"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "en",
+   "q": "margin of safety investing data sources"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "en",
+   "q": "intrinsic value calculator data sources"
+  }
+ ]
+}

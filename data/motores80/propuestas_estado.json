@@ -1,0 +1,55 @@
+{
+ "fecha": "2026-12-10",
+ "landings": [
+  {
+   "borrador": "13f-hedge-fund-holdings.html",
+   "cobertura": 0.25,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "404.html",
+   "cobertura": 0.0,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "discounted-cash-flow-valuation.html",
+   "cobertura": 0.0,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "fundamental-analysis-for-beginners.html",
+   "cobertura": 0.33,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "glosario-en.html",
+   "cobertura": 1.0,
+   "estado": "cubierta por otra página"
+  },
+  {
+   "borrador": "glosario-es.html",
+   "cobertura": 1.0,
+   "estado": "cubierta por otra página"
+  },
+  {
+   "borrador": "gracias.html",
+   "cobertura": 0.0,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "insider-buying-signals.html",
+   "cobertura": 0.0,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "undervalued-stocks.html",
+   "cobertura": 0.5,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "warren-buffett-portfolio.html",
+   "cobertura": 0.0,
+   "estado": "pendiente"
+  }
+ ]
+}

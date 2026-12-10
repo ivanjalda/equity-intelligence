@@ -1,0 +1,11 @@
+{
+ "faltan": [
+  "strict-transport-security",
+  "x-content-type-options",
+  "referrer-policy",
+  "permissions-policy",
+  "x-frame-options"
+ ],
+ "fecha": "2026-12-10",
+ "presentes": []
+}

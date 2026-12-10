@@ -1,6 +1,6 @@
 # Contacto con empresas e instituciones
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-09
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-10
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Nunca se envía solo.
 
