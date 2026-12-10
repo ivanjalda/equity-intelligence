@@ -14,6 +14,19 @@ NOW = datetime.now(timezone.utc)
 PHOTO = set()  # medios con foto: los que llevan |foto al final de su línea en noticias-fuentes.txt
 MAX_PER_FEED, MAX_AGE_DAYS, MAX_TOTAL = 12, 3, 80
 
+# Titulares que no son de mercado: cartas de consultorio personal («I'm 55 and...», «My husband's family...»)
+# y salud (COVID, variantes). Algunos medios los meten en su portada RSS; en una web de inversión restan seriedad.
+FUERA_DE_TEMA = re.compile(
+    r"^(i['’]m \d|i am \d|we['’]re \d|my (husband|wife|partner|mother|father|mom|dad|son|daughter|sister|brother|family|boyfriend|girlfriend|fianc)|"
+    r"our (son|daughter|family|parents)|tengo \d+ años|mi (marido|mujer|esposa|esposo|madre|padre|hijo|hija|familia|suegr))"
+    r"|\b(covid|coronavirus|measles|bird flu|h5n1|ghosted|in-laws|stepson|stepdaughter|sarampi[oó]n|gripe aviar)\b",
+    re.I,
+)
+
+
+def fuera_de_tema(t):
+    return bool(FUERA_DE_TEMA.search(t or ""))
+
 
 def local(tag):
     return tag.rsplit("}", 1)[-1].lower()
@@ -65,7 +78,7 @@ def read_feed(lang, name, url):
                     img = html.unescape(m.group(1))
         t, u = clean(f.get("title")), (f.get("link") or "").strip()
         d = parse_date(f.get("pubdate") or f.get("published") or f.get("updated") or f.get("date"))
-        if len(t) < 15 or not re.match(r"https?://", u):
+        if len(t) < 15 or not re.match(r"https?://", u) or fuera_de_tema(t):
             continue
         if d and (NOW - d > timedelta(days=MAX_AGE_DAYS) or d > NOW + timedelta(hours=1)):
             continue
@@ -108,7 +121,7 @@ def main():
     except Exception:
         pass
     for x in old:  # conserva titulares recientes de fuentes que hoy no respondieron
-        if x["u"] not in new and x.get("s") in fail and x.get("d") and NOW - parse_date(x["d"]) < timedelta(days=MAX_AGE_DAYS):
+        if x["u"] not in new and not fuera_de_tema(x.get("t")) and x.get("s") in fail and x.get("d") and NOW - parse_date(x["d"]) < timedelta(days=MAX_AGE_DAYS):
             new[x["u"]] = x
     items = sorted(new.values(), key=lambda x: x["d"] or "", reverse=True)[:MAX_TOTAL]
     OUT.parent.mkdir(exist_ok=True)
@@ -116,4 +129,5 @@ def main():
     print(f"Guardados {len(items)} titulares ({ok} fuentes bien, {len(fail)} con fallo: {', '.join(fail) or 'ninguna'})")
 
 
-main()
+if __name__ == "__main__":
+    main()
