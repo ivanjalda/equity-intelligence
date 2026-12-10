@@ -265,6 +265,12 @@ def downsample(rows):
 
 
 # ---------- SEC ----------
+# Antigüedad máxima (días) del último ejercicio con el que se publica una valoración. La revisión automática (scripts/auditoria.py)
+# rechaza datos de más de 800 días; aquí se deja un margen de 15 días porque la SEC tarda en publicar los informes nuevos y
+# la revisión puede ejecutarse varios días después del motor. Con datos más viejos no se publica valoración: queda "datos insuficientes".
+MAX_DATOS_DIAS = 785
+
+
 def annual(facts, names, unit):
     """Serie anual de una partida. Si la empresa cambió de etiqueta contable con los años, se unen todas
     (la primera de la lista manda en cada ejercicio)."""
@@ -444,7 +450,7 @@ def value_stock(t, cyc, facts, hist, price):
         diag(t, facts, eps, cfo, ni)
         return f"pocos datos oficiales (beneficio {len(eps)} años, flujo de caja {len(cfo)} años)"
     ends = list(eps)
-    if (date.today() - date.fromisoformat(ends[-1])).days > 800 or (date.today() - date.fromisoformat(list(cfo)[-1])).days > 800:
+    if (date.today() - date.fromisoformat(ends[-1])).days > MAX_DATOS_DIAS or (date.today() - date.fromisoformat(list(cfo)[-1])).days > MAX_DATOS_DIAS:
         return f"datos desactualizados (último ejercicio {ends[-1]}): no se valora"
     e_last = eps[ends[-1]]
     n_norm = 7 if cyc else 3
@@ -656,7 +662,7 @@ def bank_models(facts, t=None):
         print(f"{t}: banco/aseguradora sin datos suficientes (años de beneficio por acción: {len(eps)}, años de patrimonio: {len(eq)})")
         return None
     ends = list(eps)
-    if (date.today() - date.fromisoformat(ends[-1])).days > 800:
+    if (date.today() - date.fromisoformat(ends[-1])).days > MAX_DATOS_DIAS:
         return None
     roes = []
     for e in ends[-5:]:
@@ -705,7 +711,7 @@ def asset_models(facts, hist, price):
         return None
     ends = list(shs)
     last = ends[-1]
-    if (date.today() - date.fromisoformat(last)).days > 800:
+    if (date.today() - date.fromisoformat(last)).days > MAX_DATOS_DIAS:
         return None
     dates = [h[0] for h in hist]
 
