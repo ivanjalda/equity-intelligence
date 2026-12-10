@@ -2,7 +2,7 @@ name: Páginas de búsqueda por empresa
 
 on:
   schedule:
-    - cron: "10 8 * * 1"
+    - cron: "10 8 * * 1-6"  # cada día laborable tras el motor (06:30 UTC): el «último cierre» de las 1.002 páginas no se queda una semana atrasado
   workflow_dispatch:
 
 permissions:
