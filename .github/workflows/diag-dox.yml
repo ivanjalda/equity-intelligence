@@ -6,22 +6,5 @@ jobs:
   d:
     runs-on: ubuntu-latest
     steps:
-      - run: |
-          python3 - <<'P'
-          import json,urllib.request
-          H={"User-Agent":"EquityIntelligence contacto@equityintrinsic.com"}
-          def g(u): return json.load(urllib.request.urlopen(urllib.request.Request(u,headers=H),timeout=60))
-          tk=g("https://www.sec.gov/files/company_tickers.json")
-          for v in tk.values():
-              if v["ticker"] in("DOX","TSM","SQM"): print(v)
-          d=g("https://data.sec.gov/api/xbrl/companyfacts/CIK0001062579.json")
-          print(d["entityName"], list(d["facts"].keys()))
-          gaap=d["facts"].get("us-gaap",{})
-          for n in("NetCashProvidedByUsedInOperatingActivities","EarningsPerShareDiluted","NetIncomeLoss","Revenues","RevenueFromContractWithCustomerExcludingAssessedTax"):
-              for u,rows in gaap.get(n,{}).items() if False else gaap.get(n,{}).get("units",{}).items():
-                  print(n,u,len(rows),[(r.get("start"),r["end"],r["form"],r.get("fp"),r["filed"]) for r in rows[-4:]])
-          sub=g("https://data.sec.gov/submissions/CIK0001062579.json")
-          r=sub["filings"]["recent"]
-          print([(r["form"][i],r["filingDate"][i],r["reportDate"][i]) for i in range(40) if r["form"][i] in("10-K","20-F","10-K/A","20-F/A","6-K") ][:12])
-          print(sub.get("tickers"),sub.get("formerNames"),sub.get("fiscalYearEnd"))
-          P
+      - uses: actions/checkout@v4
+      - run: python3 scripts/_diag.py
