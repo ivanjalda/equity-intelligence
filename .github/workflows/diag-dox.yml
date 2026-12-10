@@ -1,5 +1,7 @@
 name: diag-dox
-on: workflow_dispatch
+on:
+  push:
+    branches: [diag-dox]
 jobs:
   d:
     runs-on: ubuntu-latest
