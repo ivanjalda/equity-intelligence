@@ -8,6 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import nucleo
 from nucleo import *
 import ventas_seo, calidad, meta   # registran los motores
+import amp_ideas, amp_ventas, amp_calidad   # ola 150: motores nuevos
 
 MAX_SEG = int(os.environ.get("M80_MAX_SEG", "240"))
 
@@ -79,7 +80,7 @@ def catalogo():
     est = leer(DATOS / "estado.json", {}).get("motores", {}); ex = CFG.get("existentes", [])
     nuevos = [m for m in REGISTRO.values() if m["id"] not in CFG.get("desactivar", [])]
     nv = sum(1 for m in nuevos if m["venta"])
-    L = [f"<!-- motores80:inicio -->", f"## Camino a 80 motores: catálogo del Equipo {CFG['equipo']} ({CFG['marca']})", "",
+    L = [f"<!-- motores80:inicio -->", f"## Camino a 150 motores: catálogo del Equipo {CFG['equipo']} ({CFG['marca']})", "",
          f"Informa a {CFG['director']} con `INFORME_AL_DIRECTOR.md` cada día. Todo se ejecuta en `motores80/ejecutar.py` (un solo flujo diario, hilos en paralelo).", "",
          f"- Motores reales ya existentes: **{sum(x.get('cuenta', 1) for x in ex)}**", f"- Motores nuevos (`motores80/`): **{len(nuevos)}** (de ellos de ventas/captación: **{nv}**)", f"- **Total: {sum(x.get('cuenta', 1) for x in ex) + len(nuevos)}**", "",
          "### Motores que ya existían (se mantienen)", "", "| Motor | Qué hace | Archivo | Cuándo | Estado |", "|---|---|---|---|---|"]

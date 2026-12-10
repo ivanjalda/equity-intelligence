@@ -320,5 +320,162 @@
    "archivo": "yarvis/director.py",
    "cuando": "cada 3 h"
   }
+ ],
+ "generadas": [
+  "valor-intrinseco/",
+  "en/intrinsic-value/",
+  "mesa-de-las-leyendas/",
+  "en/legends-table/"
+ ],
+ "paises": [
+  {
+   "nombre": "Estados Unidos",
+   "idioma": "es"
+  },
+  {
+   "nombre": "España",
+   "idioma": "es"
+  },
+  {
+   "nombre": "México",
+   "idioma": "es"
+  },
+  {
+   "nombre": "United States",
+   "idioma": "en"
+  },
+  {
+   "nombre": "United Kingdom",
+   "idioma": "en"
+  },
+  {
+   "nombre": "Canada",
+   "idioma": "en"
+  }
+ ],
+ "oferta_gratis_es": "Analiza gratis el valor intrínseco",
+ "oferta_gratis_en": "Analyze intrinsic value for free",
+ "descargo_es": "Contenido educativo; no es asesoramiento financiero. Invertir implica riesgo, incluida la pérdida del capital, y los resultados pasados no garantizan resultados futuros.",
+ "descargo_en": "Educational content; not financial advice. Investing involves risk, including loss of principal, and past performance does not guarantee future results.",
+ "frases_promesa": [
+  "rentabilidad (?:garantizada|asegurada)",
+  "garantizamos",
+  "garantizad[oa]s?",
+  "guaranteed (?:return|profit|gain)s?",
+  "sin riesgo",
+  "risk[- ]free",
+  "seguro que sube",
+  "sure to rise",
+  "can'?t lose",
+  "cannot lose",
+  "no puedes perder",
+  "double your money",
+  "duplica tu dinero",
+  "ganancias aseguradas",
+  "hazte rico",
+  "get rich",
+  "will outperform",
+  "superar[aá] al mercado",
+  "100 ?% (?:seguro|safe)",
+  "beneficio asegurado"
+ ],
+ "paginas_con_aviso": "valor intr[ií]nseco|intrinsic value|margen de seguridad|margin of safety|precio objetivo|price target|infravalorad|undervalued|cotiza a|trades at",
+ "modificadores_es": [
+  "para principiantes",
+  "paso a paso",
+  "ejemplo",
+  "calculadora",
+  "errores comunes",
+  "guía completa",
+  "fuentes de datos"
+ ],
+ "modificadores_en": [
+  "for beginners",
+  "step by step",
+  "example",
+  "calculator",
+  "common mistakes",
+  "complete guide",
+  "data sources"
+ ],
+ "objeciones": [
+  {
+   "q": "¿Es esto asesoramiento financiero?",
+   "palabras": [
+    "asesoramiento",
+    "financial advice"
+   ]
+  },
+  {
+   "q": "¿De dónde salen los datos?",
+   "palabras": [
+    "sec.gov",
+    "fuente",
+    "source",
+    "13f"
+   ]
+  },
+  {
+   "q": "¿Puedo perder dinero invirtiendo?",
+   "palabras": [
+    "riesgo",
+    "risk"
+   ]
+  },
+  {
+   "q": "¿Qué precisión tienen las valoraciones?",
+   "palabras": [
+    "prueba de acierto",
+    "backtest",
+    "precisión",
+    "accuracy"
+   ]
+  },
+  {
+   "q": "¿Cuánto cuesta y qué incluye Premium?",
+   "palabras": [
+    "premium",
+    "€",
+    "$"
+   ]
+  },
+  {
+   "q": "¿Cómo se calcula el valor intrínseco?",
+   "palabras": [
+    "flujos de caja",
+    "discounted cash",
+    "dcf",
+    "cómo funciona",
+    "how it works"
+   ]
+  },
+  {
+   "q": "¿Qué pasa con mis datos personales?",
+   "palabras": [
+    "privacidad",
+    "privacy"
+   ]
+  }
+ ],
+ "unidades_dual": false,
+ "pdf_permitidos": [
+  "mesa-de-las-leyendas/informes/",
+  "en/legends-table/reports/"
+ ],
+ "suscripcion_patrones": [
+  "suscrib",
+  "subscribe",
+  "newsletter",
+  "lista de espera",
+  "waitlist",
+  "premium",
+  "type=\"email\"",
+  "telegram"
+ ],
+ "avisos_pagina": [
+  "asesoramiento",
+  "riesgo",
+  "advice",
+  "risk"
  ]
 }

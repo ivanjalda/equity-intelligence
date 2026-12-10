@@ -2,6 +2,7 @@
 
 — Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR)
 Fecha: 2026-12-09 · Para: ALTAIR
+Motores: **177** (existentes 24 + nuevos 153; antes de la ola 150: 102) · de ventas: 81
 
 ## 1. Ventas y clientes nuevos
 

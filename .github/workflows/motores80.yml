@@ -29,6 +29,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Pillow para convertir imágenes pesadas a WebP (opcional, gratis)
+        run: pip install --quiet pillow || true
       - name: Ejecutar los motores (todo en una pasada, sin llaves hace modo reducido y no falla)
         env:
           GH_TOKEN: ${{ github.token }}

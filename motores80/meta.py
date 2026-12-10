@@ -43,6 +43,7 @@ def evolucion():
     ap = leer(DATOS / "aprendizaje.json", {}); notas = ap.get("notas", {})
     ideas = json.loads((RAIZ / "motores80" / "ideas.json").read_text(encoding="utf-8")) if (RAIZ / "motores80" / "ideas.json").exists() else []
     usadas = {x["id"] for x in leer(DATOS / "evolucion.json", {}).get("aceptadas", [])}
+    usadas |= set(REGISTRO)      # una idea cuyo id ya es un motor registrado está aceptada
     props = []; huecos = []
     # 1) 10 % inferior
     if notas:
@@ -97,7 +98,7 @@ def informe():
     dueno = [a for a in nucleo.ACCIONES if a["dueno"]]
     cif = leer(DATOS / "metricas_ventas.json", {}).get("cifras", {})
     ap = leer(DATOS / "aprendizaje.json", {}); ev = leer(DATOS / "evolucion.json", {})
-    L = [f"# Informe diario al director · {CFG['marca']}", "", f"{firma()}", f"Fecha: {HOY.isoformat()} · Para: {CFG['director']}", ""]
+    L = [f"# Informe diario al director · {CFG['marca']}", "", f"{firma()}", f"Fecha: {HOY.isoformat()} · Para: {CFG['director']}", f"Motores: **{sum(x.get('cuenta', 1) for x in CFG.get('existentes', [])) + sum(1 for m in REGISTRO.values() if m['id'] not in CFG.get('desactivar', []))}** (existentes {sum(x.get('cuenta', 1) for x in CFG.get('existentes', []))} + nuevos {sum(1 for m in REGISTRO.values() if m['id'] not in CFG.get('desactivar', []))}) · de ventas: {sum(1 for m in REGISTRO.values() if m['venta'])}", ""]
     L += ["## 1. Ventas y clientes nuevos", ""]
     L += [f"- {k}: {v}" for k, v in list(cif.items())[:8]] or ["- Todavía no hay cifras de altas leídas en los datos del repositorio."]
     ms = [r for k, r in res.items() if REGISTRO.get(k, {}).get("venta") and r["acciones"]]
