@@ -3,7 +3,7 @@
  "repo": "equity-intelligence",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-09T20:46:56+00:00",
+ "actualizado": "2026-12-10T09:31:50+00:00",
  "dominio": "equityintrinsic.com",
  "web": {
   "responde": true,
@@ -99,14 +99,74 @@
   ]
  },
  "ejecuciones": {
+  "social-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T07:38:06Z",
+   "fallos_recientes": 0
+  },
+  "weekly.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T04:41:38Z",
+   "fallos_recientes": 0
+  },
+  "auditoria.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T04:06:20Z",
+   "fallos_recientes": 2
+  },
+  "engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T04:05:42Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T03:27:20Z",
+   "fallos_recientes": 0
+  },
+  "diag-dox.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T02:49:57Z",
+   "fallos_recientes": 0
+  },
+  "enlaces.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T00:13:39Z",
+   "fallos_recientes": 0
+  },
+  "insiders.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T23:43:10Z",
+   "fallos_recientes": 0
+  },
+  "correo.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T23:39:07Z",
+   "fallos_recientes": 0
+  },
+  "mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T22:44:14Z",
+   "fallos_recientes": 0
+  },
+  "motores-diarios.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T21:44:50Z",
+   "fallos_recientes": 0
+  },
+  "noticias.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T21:07:25Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-09T20:47:03Z",
+   "fallos_recientes": 0
+  },
   "motores80.yml": {
    "resultado": "success",
    "fecha": "2026-12-09T19:49:10Z",
-   "fallos_recientes": 0
-  },
-  "social-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T17:54:57Z",
    "fallos_recientes": 0
   },
   "asistente.yml": {
@@ -119,44 +179,14 @@
    "fecha": "2026-12-09T13:52:05Z",
    "fallos_recientes": 0
   },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T11:13:59Z",
-   "fallos_recientes": 0
-  },
   "tesoreria.yml": {
    "resultado": "success",
    "fecha": "2026-12-09T07:10:10Z",
    "fallos_recientes": 0
   },
-  "noticias.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T05:51:10Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T05:41:01Z",
-   "fallos_recientes": 0
-  },
-  "auditoria.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T22:33:08Z",
-   "fallos_recientes": 0
-  },
-  "insiders.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T20:52:45Z",
-   "fallos_recientes": 0
-  },
   "paginas.yml": {
    "resultado": "success",
    "fecha": "2026-12-08T20:50:26Z",
-   "fallos_recientes": 0
-  },
-  "correo.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T20:45:10Z",
    "fallos_recientes": 0
   }
  },
