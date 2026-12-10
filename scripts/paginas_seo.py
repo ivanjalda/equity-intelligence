@@ -73,6 +73,12 @@ def cabecera(en, titulo, desc, canon, alt_es, alt_en, nav_extra=""):
 <link rel="alternate" hreflang="es" href="{SITIO}{alt_es}">
 <link rel="alternate" hreflang="en" href="{SITIO}{alt_en}">
 <link rel="alternate" hreflang="x-default" href="{SITIO}{alt_es}">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Equity Intrinsic">
+<meta property="og:title" content="{html.escape(titulo[:90])}">
+<meta property="og:description" content="{html.escape(desc[:200])}">
+<meta property="og:url" content="{SITIO}{canon}">
+<meta property="og:image" content="{SITIO}/logo-completo.png">
 <link rel="icon" type="image/png" href="/favicon-32.png">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="stylesheet" href="/estilo.css">
@@ -103,6 +109,8 @@ def pie(en):
   <p><a href="/en/legal-notice.html">Legal notice</a> <a href="/en/privacy.html">Privacy</a> <a href="/en/cookies.html">Cookies</a> <a href="/en/risk-warning.html">Risk warning</a> <a href="/en/how-it-works.html">How it works</a> <a href="/en/learn.html">Learn</a></p>
   <p>© Community16 LLC. New Mexico, USA.</p>
 </footer>
+<script src="/asistente/asistente.js" defer></script>
+<script defer src="/analitica.js"></script>
 </body>
 </html>
 '''
@@ -112,6 +120,8 @@ def pie(en):
   <p><a href="/aviso-legal.html">Aviso legal</a> <a href="/privacidad.html">Privacidad</a> <a href="/cookies.html">Cookies</a> <a href="/riesgo.html">Aviso de riesgo</a> <a href="/como-funciona.html">Cómo funciona</a> <a href="/aprender.html">Aprender</a></p>
   <p>© Community16 LLC. Nuevo México, EE. UU.</p>
 </footer>
+<script src="/asistente/asistente.js" defer></script>
+<script defer src="/analitica.js"></script>
 </body>
 </html>
 '''
