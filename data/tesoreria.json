@@ -8,7 +8,7 @@
   "mantener": true,
   "fuente": "data/signals.json"
  },
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "posiciones": 84,
  "valor_cartera_usd": 9989.11,
  "beneficio_total_usd": -10.89,
@@ -93,6 +93,12 @@
   },
   {
    "fecha": "2026-12-10",
+   "valor_usd": 9989.11,
+   "aciertos_pct": 40.5,
+   "posiciones": 84
+  },
+  {
+   "fecha": "2026-12-11",
    "valor_usd": 9989.11,
    "aciertos_pct": 40.5,
    "posiciones": 84
@@ -220,7 +226,7 @@
    "valor_usd": 10033.32
   },
   {
-   "fecha": "2026-12-10",
+   "fecha": "2026-12-11",
    "valor_usd": 9989.11
   }
  ]
