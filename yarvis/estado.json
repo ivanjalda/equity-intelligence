@@ -3,7 +3,7 @@
  "repo": "equity-intelligence",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-11T05:50:01+00:00",
+ "actualizado": "2026-12-11T23:22:04+00:00",
  "dominio": "equityintrinsic.com",
  "web": {
   "responde": true,
@@ -99,6 +99,36 @@
   ]
  },
  "ejecuciones": {
+  "asistente.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T22:19:23Z",
+   "fallos_recientes": 0
+  },
+  "social-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T18:09:03Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T14:58:53Z",
+   "fallos_recientes": 0
+  },
+  "tesoreria.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T11:48:19Z",
+   "fallos_recientes": 0
+  },
+  "noticias.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T05:54:50Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T05:50:09Z",
+   "fallos_recientes": 0
+  },
   "motores80.yml": {
    "resultado": "success",
    "fecha": "2026-12-11T04:38:38Z",
@@ -124,11 +154,6 @@
    "fecha": "2026-12-11T01:52:22Z",
    "fallos_recientes": 0
   },
-  "social-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-11T01:33:10Z",
-   "fallos_recientes": 0
-  },
   "mejora.yml": {
    "resultado": "success",
    "fecha": "2026-12-11T00:35:14Z",
@@ -136,7 +161,7 @@
   },
   "legends.yml": {
    "resultado": "failure",
-   "fecha": "2026-12-11T00:07:40Z",
+   "fecha": "2026-12-11T14:59:47Z",
    "fallos_recientes": 1
   },
   "motores-diarios.yml": {
@@ -147,31 +172,6 @@
   "engine.yml": {
    "resultado": "success",
    "fecha": "2026-12-10T23:58:12Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T22:34:03Z",
-   "fallos_recientes": 0
-  },
-  "asistente.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T21:15:48Z",
-   "fallos_recientes": 0
-  },
-  "tesoreria.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T10:51:05Z",
-   "fallos_recientes": 0
-  },
-  "noticias.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T09:43:20Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T09:31:58Z",
    "fallos_recientes": 0
   },
   "weekly.yml": {
