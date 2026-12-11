@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-10",
+ "fecha": "2026-12-11",
  "landings": [
   {
    "borrador": "13f-hedge-fund-holdings.html",
@@ -42,8 +42,23 @@
    "estado": "pendiente"
   },
   {
+   "borrador": "intrinsic-value-calculator.html",
+   "cobertura": 0.67,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "margen-de-seguridad-en-inversi-n.html",
+   "cobertura": 0.67,
+   "estado": "pendiente"
+  },
+  {
    "borrador": "undervalued-stocks.html",
    "cobertura": 0.5,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "valor-intr-nseco-de-una-acci-n.html",
+   "cobertura": 0.25,
    "estado": "pendiente"
   },
   {

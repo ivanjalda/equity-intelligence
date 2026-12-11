@@ -1,6 +1,6 @@
 # Guías sin captura de correo
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-10
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Colocar el bloque de alta tras el segundo h2 y al final.
 

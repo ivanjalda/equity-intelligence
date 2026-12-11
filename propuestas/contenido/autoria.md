@@ -1,6 +1,6 @@
 # Autoría visible
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-10
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. El dueño debe confirmar nombre y credenciales reales antes de publicarlos; este motor no los inventa.
 

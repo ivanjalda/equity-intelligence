@@ -1,6 +1,6 @@
 # Asuntos A/B
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-10
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-11
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo se anota un ganador con aperturas reales; nunca se envía nada desde aquí.
 
@@ -10,3 +10,6 @@
 - en/how-it-works.html: A «How it works: the essentials» · B «How to use «How it works» today» · resultado: pendiente de datos reales de Brevo
 - en/privacy.html: A «Privacy policy: the essentials» · B «How to use «Privacy policy» today» · resultado: pendiente de datos reales de Brevo
 - privacidad.html: A «Política de privacidad: lo esencial» · B «Cómo aplicar «Política de privacidad» hoy» · resultado: pendiente de datos reales de Brevo
+- aviso-legal.html: A «Aviso legal: lo esencial» · B «Cómo aplicar «Aviso legal» hoy» · resultado: pendiente de datos reales de Brevo
+- en/legal-notice.html: A «Legal notice: the essentials» · B «How to use «Legal notice» today» · resultado: pendiente de datos reales de Brevo
+- riesgo.html: A «Aviso de riesgo: lo esencial» · B «Cómo aplicar «Aviso de riesgo» hoy» · resultado: pendiente de datos reales de Brevo

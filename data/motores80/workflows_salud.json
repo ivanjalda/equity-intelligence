@@ -1,13 +1,13 @@
 {
  "fallando": {
   "Revisión automática de datos y cálculos": [
-   4,
+   3,
    2
   ]
  },
  "resumen": {
   "Asistente virtual (conocimiento)": [
-   2,
+   3,
    0
   ],
   "Compras de directivos (formulario 4)": [
@@ -19,27 +19,27 @@
    0
   ],
   "Mantenimiento automático": [
-   2,
+   3,
    0
   ],
   "Mejora diaria automática": [
-   1,
+   2,
    0
   ],
   "Mesa de las Leyendas (Legends Table)": [
-   1,
-   0
+   2,
+   1
   ],
   "Motor Equity Intelligence": [
-   4,
+   5,
    0
   ],
   "Motores del kit (suscriptores y viralidad)": [
-   1,
+   2,
    0
   ],
   "Motores80 (Equity Intrinsic) · 80 motores diarios con autoaprendizaje": [
-   1,
+   2,
    0
   ],
   "Noticias de mercado": [
@@ -47,11 +47,7 @@
    0
   ],
   "Publicación en redes con veto de 2 horas": [
-   3,
-   0
-  ],
-  "Páginas de búsqueda por empresa": [
-   1,
+   4,
    0
   ],
   "Resumen diario por correo": [
@@ -59,7 +55,7 @@
    0
   ],
   "Revisión automática de datos y cálculos": [
-   4,
+   3,
    2
   ],
   "Tesorería de prueba (dinero ficticio)": [
@@ -71,7 +67,7 @@
    0
   ],
   "Vigilante de enlaces": [
-   1,
+   2,
    0
   ],
   "diag-dox": [
@@ -79,7 +75,7 @@
    0
   ],
   "pages build and deployment": [
-   64,
+   57,
    0
   ]
  }

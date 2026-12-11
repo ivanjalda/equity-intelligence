@@ -47,6 +47,30 @@
    "aperturas_B": null,
    "fecha": "2026-12-10",
    "pagina": "privacidad.html"
+  },
+  {
+   "A": "Aviso legal: lo esencial",
+   "B": "Cómo aplicar «Aviso legal» hoy",
+   "aperturas_A": null,
+   "aperturas_B": null,
+   "fecha": "2026-12-11",
+   "pagina": "aviso-legal.html"
+  },
+  {
+   "A": "Legal notice: the essentials",
+   "B": "How to use «Legal notice» today",
+   "aperturas_A": null,
+   "aperturas_B": null,
+   "fecha": "2026-12-11",
+   "pagina": "en/legal-notice.html"
+  },
+  {
+   "A": "Aviso de riesgo: lo esencial",
+   "B": "Cómo aplicar «Aviso de riesgo» hoy",
+   "aperturas_A": null,
+   "aperturas_B": null,
+   "fecha": "2026-12-11",
+   "pagina": "riesgo.html"
   }
  ]
 }
