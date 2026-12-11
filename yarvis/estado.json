@@ -3,7 +3,7 @@
  "repo": "equity-intelligence",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-10T09:31:50+00:00",
+ "actualizado": "2026-12-11T05:50:01+00:00",
  "dominio": "equityintrinsic.com",
  "web": {
   "responde": true,
@@ -80,7 +80,7 @@
    "15 */3 * * *"
   ],
   "paginas.yml": [
-   "10 8 * * 1"
+   "10 8 * * 1-6"
   ],
   "prueba.yml": [
    "0 6 1 * *"
@@ -99,9 +99,79 @@
   ]
  },
  "ejecuciones": {
+  "motores80.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T04:38:38Z",
+   "fallos_recientes": 0
+  },
+  "auditoria.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T04:36:44Z",
+   "fallos_recientes": 2
+  },
+  "enlaces.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T02:45:30Z",
+   "fallos_recientes": 0
+  },
+  "insiders.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T02:00:35Z",
+   "fallos_recientes": 0
+  },
+  "correo.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T01:52:22Z",
+   "fallos_recientes": 0
+  },
   "social-publicar.yml": {
    "resultado": "success",
-   "fecha": "2026-12-10T07:38:06Z",
+   "fecha": "2026-12-11T01:33:10Z",
+   "fallos_recientes": 0
+  },
+  "mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-11T00:35:14Z",
+   "fallos_recientes": 0
+  },
+  "legends.yml": {
+   "resultado": "failure",
+   "fecha": "2026-12-11T00:07:40Z",
+   "fallos_recientes": 1
+  },
+  "motores-diarios.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T23:34:37Z",
+   "fallos_recientes": 0
+  },
+  "engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T23:58:12Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T22:34:03Z",
+   "fallos_recientes": 0
+  },
+  "asistente.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T21:15:48Z",
+   "fallos_recientes": 0
+  },
+  "tesoreria.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T10:51:05Z",
+   "fallos_recientes": 0
+  },
+  "noticias.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T09:43:20Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-10T09:31:58Z",
    "fallos_recientes": 0
   },
   "weekly.yml": {
@@ -109,88 +179,19 @@
    "fecha": "2026-12-10T04:41:38Z",
    "fallos_recientes": 0
   },
-  "auditoria.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T04:06:20Z",
-   "fallos_recientes": 2
-  },
-  "engine.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T04:05:42Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T03:27:20Z",
-   "fallos_recientes": 0
-  },
   "diag-dox.yml": {
    "resultado": "success",
    "fecha": "2026-12-10T02:49:57Z",
    "fallos_recientes": 0
-  },
-  "enlaces.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-10T00:13:39Z",
-   "fallos_recientes": 0
-  },
-  "insiders.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T23:43:10Z",
-   "fallos_recientes": 0
-  },
-  "correo.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T23:39:07Z",
-   "fallos_recientes": 0
-  },
-  "mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T22:44:14Z",
-   "fallos_recientes": 0
-  },
-  "motores-diarios.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T21:44:50Z",
-   "fallos_recientes": 0
-  },
-  "noticias.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T21:07:25Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T20:47:03Z",
-   "fallos_recientes": 0
-  },
-  "motores80.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T19:49:10Z",
-   "fallos_recientes": 0
-  },
-  "asistente.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T17:03:55Z",
-   "fallos_recientes": 0
-  },
-  "legends.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T13:52:05Z",
-   "fallos_recientes": 0
-  },
-  "tesoreria.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-09T07:10:10Z",
-   "fallos_recientes": 0
-  },
-  "paginas.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-08T20:50:26Z",
-   "fallos_recientes": 0
   }
  },
- "problemas": [],
+ "problemas": [
+  {
+   "gravedad": "alto",
+   "codigo": "fallo_legends.yml",
+   "texto": "La última ejecución de legends.yml falló"
+  }
+ ],
  "pendientes": [
   {
    "codigo": "cobro",
