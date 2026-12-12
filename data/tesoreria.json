@@ -8,68 +8,68 @@
   "mantener": true,
   "fuente": "data/signals.json"
  },
- "fecha": "2026-12-11",
- "posiciones": 84,
- "valor_cartera_usd": 9989.11,
- "beneficio_total_usd": -10.89,
- "beneficio_total_pct": -0.11,
- "beneficio_medio_por_posicion_pct": -0.13,
- "aciertos_pct": 40.5,
- "ganan_al_sp500_pct": 73.8,
- "mismo_dinero_en_sp500_usd": -342.17,
- "perdida_maxima_pct": -0.82,
+ "fecha": "2026-12-12",
+ "posiciones": 85,
+ "valor_cartera_usd": 9812.62,
+ "beneficio_total_usd": -187.38,
+ "beneficio_total_pct": -1.87,
+ "beneficio_medio_por_posicion_pct": -2.2,
+ "aciertos_pct": 29.4,
+ "ganan_al_sp500_pct": 68.2,
+ "mismo_dinero_en_sp500_usd": -578.77,
+ "perdida_maxima_pct": -2.58,
  "mejores": [
   {
    "ticker": "BRBR",
    "desde": "2026-11-14",
-   "ret_pct": 60.7
-  },
-  {
-   "ticker": "ALSN",
-   "desde": "2026-10-29",
-   "ret_pct": 20.29
-  },
-  {
-   "ticker": "COLM",
-   "desde": "2026-10-28",
-   "ret_pct": 17.1
-  },
-  {
-   "ticker": "G",
-   "desde": "2026-10-28",
-   "ret_pct": 15.61
+   "ret_pct": 58.33
   },
   {
    "ticker": "UNG",
    "desde": "2026-11-02",
-   "ret_pct": 14.0
+   "ret_pct": 24.46
+  },
+  {
+   "ticker": "ALSN",
+   "desde": "2026-10-29",
+   "ret_pct": 14.15
+  },
+  {
+   "ticker": "COLM",
+   "desde": "2026-10-28",
+   "ret_pct": 13.99
+  },
+  {
+   "ticker": "G",
+   "desde": "2026-10-28",
+   "ret_pct": 13.04
   }
  ],
  "peores": [
   {
    "ticker": "ODD",
    "desde": "2026-10-28",
-   "ret_pct": -38.17
+   "ret_pct": -40.35
   },
   {
    "ticker": "PLAB",
    "desde": "2026-11-05",
-   "ret_pct": -30.46
-  },
-  {
-   "ticker": "SFM",
-   "desde": "2026-10-28",
-   "ret_pct": -19.85
+   "ret_pct": -30.28
   },
   {
    "ticker": "OTEX",
    "desde": "2026-10-28",
-   "ret_pct": -18.91
+   "ret_pct": -22.8
   },
   {
-   "ticker": "ADBE",
+   "ticker": "SFM",
    "desde": "2026-10-28",
-   "ret_pct": -16.31
+   "ret_pct": -22.04
+  },
+  {
+   "ticker": "NICE",
+   "desde": "2026-11-05",
+   "ret_pct": -18.48
   }
  ],
  "historial": [
@@ -102,6 +102,12 @@
    "valor_usd": 9989.11,
    "aciertos_pct": 40.5,
    "posiciones": 84
+  },
+  {
+   "fecha": "2026-12-12",
+   "valor_usd": 9812.62,
+   "aciertos_pct": 29.4,
+   "posiciones": 85
   }
  ],
  "curva": [
@@ -226,8 +232,12 @@
    "valor_usd": 10033.32
   },
   {
-   "fecha": "2026-12-11",
-   "valor_usd": 9989.11
+   "fecha": "2026-12-10",
+   "valor_usd": 10028.46
+  },
+  {
+   "fecha": "2026-12-12",
+   "valor_usd": 9812.62
   }
  ]
 }
