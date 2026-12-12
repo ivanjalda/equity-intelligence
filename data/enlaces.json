@@ -1,11 +1,6 @@
 {
- "fecha": "2026-12-11 02:45 UTC",
+ "fecha": "2026-12-12 02:37 UTC",
  "total": 1014,
- "buenas": 1013,
- "rotas": [
-  {
-   "url": "https://equityintrinsic.com/en/intrinsic-value/PAAS.html",
-   "estado": 503
-  }
- ]
+ "buenas": 1014,
+ "rotas": []
 }
