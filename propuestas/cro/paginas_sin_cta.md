@@ -1,6 +1,6 @@
 # Páginas sin llamada a la acción
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-11
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Conversión = #planes, premium, cuentas, aprender.html
 
@@ -23,6 +23,7 @@
 - en/intrinsic-value/AEO.html
 - en/intrinsic-value/AEP.html
 - en/intrinsic-value/AFL.html
+- en/intrinsic-value/AGCO.html
 - en/intrinsic-value/AGI.html
 - en/intrinsic-value/AGX.html
 - en/intrinsic-value/AIG.html
@@ -66,6 +67,7 @@
 - en/intrinsic-value/BBWI.html
 - en/intrinsic-value/BBY.html
 - en/intrinsic-value/BEN.html
+- en/intrinsic-value/BFAM.html
 - en/intrinsic-value/BHP.html
 - en/intrinsic-value/BIIB.html
 - en/intrinsic-value/BJ.html
@@ -73,6 +75,7 @@
 - en/intrinsic-value/BLK.html
 - en/intrinsic-value/BMRN.html
 - en/intrinsic-value/BNY.html
+- en/intrinsic-value/BPOP.html
 - en/intrinsic-value/BR.html
 - en/intrinsic-value/BRK.B.html
 - en/intrinsic-value/BSX.html
@@ -151,6 +154,7 @@
 - en/intrinsic-value/DOW.html
 - en/intrinsic-value/DPZ.html
 - en/intrinsic-value/DRI.html
+- en/intrinsic-value/DTM.html
 - en/intrinsic-value/DVN.html
 - en/intrinsic-value/DXCM.html
 - en/intrinsic-value/DY.html
@@ -162,7 +166,9 @@
 - en/intrinsic-value/EHC.html
 - en/intrinsic-value/ELV.html
 - en/intrinsic-value/EME.html
+- en/intrinsic-value/EMN.html
 - en/intrinsic-value/EMR.html
+- en/intrinsic-value/ENSG.html
 - en/intrinsic-value/ENTG.html
 - en/intrinsic-value/EOG.html
 - en/intrinsic-value/EPAM.html
@@ -189,6 +195,7 @@
 - en/intrinsic-value/FIVE.html
 - en/intrinsic-value/FIX.html
 - en/intrinsic-value/FLEX.html
+- en/intrinsic-value/FLS.html
 - en/intrinsic-value/FNB.html
 - en/intrinsic-value/FND.html
 - en/intrinsic-value/FNF.html
@@ -284,6 +291,7 @@
 - en/intrinsic-value/LNG.html
 - en/intrinsic-value/LNT.html
 - en/intrinsic-value/LOW.html
+- en/intrinsic-value/LPX.html
 - en/intrinsic-value/LRCX.html
 - en/intrinsic-value/LULU.html
 - en/intrinsic-value/LVS.html
@@ -296,11 +304,3 @@
 - en/intrinsic-value/MAT.html
 - en/intrinsic-value/MCD.html
 - en/intrinsic-value/MCK.html
-- en/intrinsic-value/MCO.html
-- en/intrinsic-value/MDLZ.html
-- en/intrinsic-value/MEDP.html
-- en/intrinsic-value/MET.html
-- en/intrinsic-value/META.html
-- en/intrinsic-value/MGM.html
-- en/intrinsic-value/MHK.html
-- en/intrinsic-value/MKC.html

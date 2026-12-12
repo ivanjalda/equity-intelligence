@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "landings": [
   {
    "borrador": "13f-hedge-fund-holdings.html",
@@ -9,6 +9,11 @@
   {
    "borrador": "404.html",
    "cobertura": 0.0,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "acciones-infravaloradas.html",
+   "cobertura": 0.5,
    "estado": "pendiente"
   },
   {
@@ -37,6 +42,11 @@
    "estado": "pendiente"
   },
   {
+   "borrador": "grandes-fondos-13f.html",
+   "cobertura": 0.33,
+   "estado": "pendiente"
+  },
+  {
    "borrador": "insider-buying-signals.html",
    "cobertura": 0.0,
    "estado": "pendiente"
@@ -59,6 +69,11 @@
   {
    "borrador": "valor-intr-nseco-de-una-acci-n.html",
    "cobertura": 0.25,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "valoraci-n-por-flujos-de-caja-descontados.html",
+   "cobertura": 0.0,
    "estado": "pendiente"
   },
   {

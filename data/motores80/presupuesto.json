@@ -1,40 +1,40 @@
 {
- "fecha": "2026-12-11",
+ "fecha": "2026-12-12",
  "mas_lentos": [
   {
    "motor": "q34_enlaces_externos",
-   "ms": 12604
+   "ms": 12954
   },
   {
    "motor": "q23_secretos_escaneo",
-   "ms": 4945
+   "ms": 5587
   },
   {
    "motor": "q13_ancho_completo",
-   "ms": 3992
+   "ms": 4611
   },
   {
    "motor": "q21_correo_marca",
-   "ms": 3910
+   "ms": 4528
   },
   {
    "motor": "q25_cron_deriva",
-   "ms": 3856
-  },
-  {
-   "motor": "q24_workflows_salud",
-   "ms": 2839
+   "ms": 3852
   },
   {
    "motor": "v33_imagenes_discover",
-   "ms": 2770
+   "ms": 3536
+  },
+  {
+   "motor": "q24_workflows_salud",
+   "ms": 2979
   },
   {
    "motor": "q31_json_validez",
-   "ms": 2476
+   "ms": 2856
   }
  ],
  "presupuesto_min": 20,
- "segundos_motores_media": 54.6,
- "segundos_ultima": 17.6
+ "segundos_motores_media": 59.2,
+ "segundos_ultima": 17.9
 }

@@ -1,6 +1,6 @@
 # Títulos propuestos
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-11
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Revisar y aplicar a mano o con el revisor.
 
@@ -24,6 +24,7 @@
 | en/intrinsic-value/AEO.html | largo (101) | American Eagle Outfitters Inc (AEO) intrinsic value: | Equity Int |
 | en/intrinsic-value/AEP.html | largo (102) | American Electric Power Co Inc (AEP) intrinsic value: | Equity In |
 | en/intrinsic-value/AFL.html | largo (81) | Aflac Inc (AFL) intrinsic value: estimate and margin of | Equity  |
+| en/intrinsic-value/AGCO.html | largo (86) | Agco Corp /De (AGCO) intrinsic value: estimate and margin | Equit |
 | en/intrinsic-value/AGI.html | largo (87) | Alamos Gold Inc (AGI) intrinsic value: estimate and | Equity Intr |
 | en/intrinsic-value/AGX.html | largo (81) | Argan Inc (AGX) intrinsic value: estimate and margin of | Equity  |
 | en/intrinsic-value/AIG.html | largo (106) | American International Group, Inc. (AIG) intrinsic value: | Equit |
@@ -67,6 +68,7 @@
 | en/intrinsic-value/BBWI.html | largo (96) | Bath & Body Works, Inc. (BBWI) intrinsic value: estimate | Equity |
 | en/intrinsic-value/BBY.html | largo (87) | Best Buy Co Inc (BBY) intrinsic value: estimate and | Equity Intr |
 | en/intrinsic-value/BEN.html | largo (94) | Franklin Templeton Inc (BEN) intrinsic value: estimate | Equity I |
+| en/intrinsic-value/BFAM.html | largo (110) | Bright Horizons Family Solutions Inc. (BFAM) intrinsic | Equity I |
 | en/intrinsic-value/BHP.html | largo (85) | Bhp Group Ltd (BHP) intrinsic value: estimate and margin | Equity |
 | en/intrinsic-value/BIIB.html | largo (84) | Biogen Inc. (BIIB) intrinsic value: estimate and margin | Equity  |
 | en/intrinsic-value/BJ.html | largo (105) | Bj'S Wholesale Club Holdings, Inc. (BJ) intrinsic value: | Equity |
@@ -74,6 +76,7 @@
 | en/intrinsic-value/BLK.html | largo (87) | Blackrock, Inc. (BLK) intrinsic value: estimate and | Equity Intr |
 | en/intrinsic-value/BMRN.html | largo (100) | Biomarin Pharmaceutical Inc (BMRN) intrinsic value: | Equity Intr |
 | en/intrinsic-value/BNY.html | largo (100) | Bank Of New York Mellon Corp (BNY) intrinsic value: | Equity Intr |
+| en/intrinsic-value/BPOP.html | largo (86) | Popular, Inc. (BPOP) intrinsic value: estimate and margin | Equit |
 | en/intrinsic-value/BR.html | largo (107) | Broadridge Financial Solutions, Inc. (BR) intrinsic | Equity Intr |
 | en/intrinsic-value/BRK.B.html | largo (96) | Berkshire Hathaway Inc (BRK.B) intrinsic value: estimate | Equity |
 | en/intrinsic-value/BSX.html | largo (94) | Boston Scientific Corp (BSX) intrinsic value: estimate | Equity I |
@@ -123,6 +126,3 @@
 | en/intrinsic-value/CRH.html | largo (89) | Crh Public Ltd Co (CRH) intrinsic value: estimate and | Equity In |
 | en/intrinsic-value/CRL.html | largo (118) | Charles River Laboratories International, Inc. (CRL) | Equity Int |
 | en/intrinsic-value/CRM.html | largo (88) | Salesforce, Inc. (CRM) intrinsic value: estimate and | Equity Int |
-| en/intrinsic-value/CROX.html | largo (84) | Crocs, Inc. (CROX) intrinsic value: estimate and margin | Equity  |
-| en/intrinsic-value/CRS.html | largo (97) | Carpenter Technology Corp (CRS) intrinsic value: estimate | Equit |
-| en/intrinsic-value/CRUS.html | largo (91) | Cirrus Logic, Inc. (CRUS) intrinsic value: estimate and | Equity  |

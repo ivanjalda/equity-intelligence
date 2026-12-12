@@ -1,6 +1,6 @@
 # Contraste de colores
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-11
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Mínimo 4,5:1 para texto normal (3:1 para texto grande).
 

@@ -71,6 +71,30 @@
    "aperturas_B": null,
    "fecha": "2026-12-11",
    "pagina": "riesgo.html"
+  },
+  {
+   "A": "Risk warning: the essentials",
+   "B": "How to use «Risk warning» today",
+   "aperturas_A": null,
+   "aperturas_B": null,
+   "fecha": "2026-12-12",
+   "pagina": "en/risk-warning.html"
+  },
+  {
+   "A": "Cookie policy: the essentials",
+   "B": "How to use «Cookie policy» today",
+   "aperturas_A": null,
+   "aperturas_B": null,
+   "fecha": "2026-12-12",
+   "pagina": "en/cookies.html"
+  },
+  {
+   "A": "Política de cookies: lo esencial",
+   "B": "Cómo aplicar «Política de cookies» hoy",
+   "aperturas_A": null,
+   "aperturas_B": null,
+   "fecha": "2026-12-12",
+   "pagina": "cookies.html"
   }
  ]
 }

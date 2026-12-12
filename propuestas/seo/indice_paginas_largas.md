@@ -1,6 +1,6 @@
 # Índice en páginas largas
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-11
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo propuesta.
 

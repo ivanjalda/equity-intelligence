@@ -1,17 +1,21 @@
 {
  "fallando": {
+  "Mesa de las Leyendas (Legends Table)": [
+   2,
+   2
+  ],
   "Revisión automática de datos y cálculos": [
-   3,
+   4,
    2
   ]
  },
  "resumen": {
   "Asistente virtual (conocimiento)": [
-   3,
+   2,
    0
   ],
   "Compras de directivos (formulario 4)": [
-   2,
+   3,
    0
   ],
   "Director (informa a YARVIS)": [
@@ -23,12 +27,12 @@
    0
   ],
   "Mejora diaria automática": [
-   2,
+   3,
    0
   ],
   "Mesa de las Leyendas (Legends Table)": [
    2,
-   1
+   2
   ],
   "Motor Equity Intelligence": [
    5,
@@ -47,15 +51,19 @@
    0
   ],
   "Publicación en redes con veto de 2 horas": [
-   4,
+   3,
+   0
+  ],
+  "Páginas de búsqueda por empresa": [
+   1,
    0
   ],
   "Resumen diario por correo": [
-   2,
+   3,
    0
   ],
   "Revisión automática de datos y cálculos": [
-   3,
+   4,
    2
   ],
   "Tesorería de prueba (dinero ficticio)": [
@@ -67,7 +75,7 @@
    0
   ],
   "Vigilante de enlaces": [
-   2,
+   3,
    0
   ],
   "diag-dox": [
@@ -75,7 +83,7 @@
    0
   ],
   "pages build and deployment": [
-   57,
+   53,
    0
   ]
  }

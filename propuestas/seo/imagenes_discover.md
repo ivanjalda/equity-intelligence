@@ -1,6 +1,6 @@
 # Imágenes og pequeñas
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-11
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -19,12 +19,17 @@
 - en/intrinsic-value/ADSK.html: 620x650
 - en/intrinsic-value/AEIS.html: 620x650
 - en/intrinsic-value/AEM.html: 620x650
+- en/intrinsic-value/AEO.html: 620x650
 - en/intrinsic-value/AEP.html: 620x650
 - en/intrinsic-value/AFL.html: 620x650
+- en/intrinsic-value/AGCO.html: 620x650
 - en/intrinsic-value/AGI.html: 620x650
+- en/intrinsic-value/AGX.html: 620x650
 - en/intrinsic-value/AIG.html: 620x650
 - en/intrinsic-value/AIZ.html: 620x650
 - en/intrinsic-value/AJG.html: 620x650
+- en/intrinsic-value/ALC.html: 620x650
+- en/intrinsic-value/ALGN.html: 620x650
 - en/intrinsic-value/ALLE.html: 620x650
 - en/intrinsic-value/ALLY.html: 620x650
 - en/intrinsic-value/AMAT.html: 620x650
@@ -58,8 +63,10 @@
 - en/intrinsic-value/BAC.html: 620x650
 - en/intrinsic-value/BAH.html: 620x650
 - en/intrinsic-value/BALL.html: 620x650
+- en/intrinsic-value/BBWI.html: 620x650
 - en/intrinsic-value/BBY.html: 620x650
 - en/intrinsic-value/BEN.html: 620x650
+- en/intrinsic-value/BFAM.html: 620x650
 - en/intrinsic-value/BHP.html: 620x650
 - en/intrinsic-value/BIIB.html: 620x650
 - en/intrinsic-value/BJ.html: 620x650
@@ -67,6 +74,7 @@
 - en/intrinsic-value/BLK.html: 620x650
 - en/intrinsic-value/BMRN.html: 620x650
 - en/intrinsic-value/BNY.html: 620x650
+- en/intrinsic-value/BPOP.html: 620x650
 - en/intrinsic-value/BR.html: 620x650
 - en/intrinsic-value/BRK.B.html: 620x650
 - en/intrinsic-value/BSX.html: 620x650
@@ -145,6 +153,7 @@
 - en/intrinsic-value/DOW.html: 620x650
 - en/intrinsic-value/DPZ.html: 620x650
 - en/intrinsic-value/DRI.html: 620x650
+- en/intrinsic-value/DTM.html: 620x650
 - en/intrinsic-value/DVN.html: 620x650
 - en/intrinsic-value/DXCM.html: 620x650
 - en/intrinsic-value/DY.html: 620x650
@@ -155,7 +164,9 @@
 - en/intrinsic-value/EG.html: 620x650
 - en/intrinsic-value/ELV.html: 620x650
 - en/intrinsic-value/EME.html: 620x650
+- en/intrinsic-value/EMN.html: 620x650
 - en/intrinsic-value/EMR.html: 620x650
+- en/intrinsic-value/ENSG.html: 620x650
 - en/intrinsic-value/ENTG.html: 620x650
 - en/intrinsic-value/EOG.html: 620x650
 - en/intrinsic-value/EPAM.html: 620x650
@@ -172,6 +183,7 @@
 - en/intrinsic-value/FCN.html: 620x650
 - en/intrinsic-value/FCX.html: 620x650
 - en/intrinsic-value/FDS.html: 620x650
+- en/intrinsic-value/FDXF.html: 620x650
 - en/intrinsic-value/FFIV.html: 620x650
 - en/intrinsic-value/FHB.html: 620x650
 - en/intrinsic-value/FHN.html: 620x650
@@ -181,6 +193,7 @@
 - en/intrinsic-value/FIVE.html: 620x650
 - en/intrinsic-value/FIX.html: 620x650
 - en/intrinsic-value/FLEX.html: 620x650
+- en/intrinsic-value/FLS.html: 620x650
 - en/intrinsic-value/FNB.html: 620x650
 - en/intrinsic-value/FND.html: 620x650
 - en/intrinsic-value/FNF.html: 620x650
@@ -188,19 +201,6 @@
 - en/intrinsic-value/FOXA.html: 620x650
 - en/intrinsic-value/FTNT.html: 620x650
 - en/intrinsic-value/FTV.html: 620x650
+- en/intrinsic-value/FUTU.html: 620x650
 - en/intrinsic-value/GAP.html: 620x650
 - en/intrinsic-value/GD.html: 620x650
-- en/intrinsic-value/GDDY.html: 620x650
-- en/intrinsic-value/GE.html: 620x650
-- en/intrinsic-value/GEHC.html: 620x650
-- en/intrinsic-value/GEN.html: 620x650
-- en/intrinsic-value/GEV.html: 620x650
-- en/intrinsic-value/GILD.html: 620x650
-- en/intrinsic-value/GIS.html: 620x650
-- en/intrinsic-value/GLW.html: 620x650
-- en/intrinsic-value/GM.html: 620x650
-- en/intrinsic-value/GNRC.html: 620x650
-- en/intrinsic-value/GOOG.html: 620x650
-- en/intrinsic-value/GOOGL.html: 620x650
-- en/intrinsic-value/GPN.html: 620x650
-- en/intrinsic-value/GRMN.html: 620x650

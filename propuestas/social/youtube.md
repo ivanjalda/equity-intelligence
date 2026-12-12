@@ -1,55 +1,55 @@
 # YouTube
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-11
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Globus Medical Inc (GMED): intrinsic value estimate
-GMED intrinsic value estimate: $22.68 per share against a last close of $75.05, from 2 valuation methods and official SEC accounts. Information, not advice.
+## Valor intrínseco de Martin Marietta Materials Inc (MLM): e
+Estimación del valor intrínseco de MLM: 377,26 $ por acción frente a un último cierre de 542,90 $, con 2 métodos y cuentas oficiales de la SEC. Información, no asesoramiento.
 
 Capítulos:
-00:00 Financial health and key ratios
-02:00 How to read this
-04:00 Follow GMED for free
+00:00 Salud financiera y ratios clave
+02:00 Cómo leer esto
+04:00 Sigue MLM gratis
 
-Más: https://equityintrinsic.com/en/intrinsic-value/GMED.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://equityintrinsic.com/valor-intrinseco/MLM.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Alphabet Inc. (GOOG): intrinsic value estimate
-GOOG intrinsic value estimate: $220.99 per share against a last close of $278.59, from 2 valuation methods and official SEC accounts. Information, not advice.
-
-Capítulos:
-00:00 Financial health and key ratios
-02:00 How to read this
-04:00 Follow GOOG for free
-
-Más: https://equityintrinsic.com/en/intrinsic-value/GOOG.html?utm_source=youtube&utm_medium=social&utm_campaign=video
-
-## Garmin Ltd (GRMN): intrinsic value estimate
-GRMN intrinsic value estimate: $181.31 per share against a last close of $286.68, from 2 valuation methods and official SEC accounts. Information, not advice.
+## Valor intrínseco de Monolithic Power Systems, Inc. (MPWR):
+Estimación del valor intrínseco de MPWR: 331,25 $ por acción frente a un último cierre de 1.289,46 $, con 2 métodos y cuentas oficiales de la SEC. Información, no asesoramiento.
 
 Capítulos:
-00:00 Financial health and key ratios
-02:00 How to read this
-04:00 Follow GRMN for free
+00:00 Salud financiera y ratios clave
+02:00 Cómo leer esto
+04:00 Sigue MPWR gratis
 
-Más: https://equityintrinsic.com/en/intrinsic-value/GRMN.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://equityintrinsic.com/valor-intrinseco/MPWR.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Garrett Motion Inc. (GTX): intrinsic value estimate
-GTX intrinsic value estimate: $13.95 per share against a last close of $22.21, from 2 valuation methods and official SEC accounts. Information, not advice.
-
-Capítulos:
-00:00 Financial health and key ratios
-02:00 How to read this
-04:00 Follow GTX for free
-
-Más: https://equityintrinsic.com/en/intrinsic-value/GTX.html?utm_source=youtube&utm_medium=social&utm_campaign=video
-
-## Heico Corp (HEI): intrinsic value estimate
-HEI intrinsic value estimate: $120.25 per share against a last close of $359.56, from 2 valuation methods and official SEC accounts. Information, not advice.
+## Valor intrínseco de Nextera Energy Inc (NEE): estimación
+Estimación del valor intrínseco de NEE: 114,61 $ por acción frente a un último cierre de 82,43 $, con 2 métodos y cuentas oficiales de la SEC. Información, no asesoramiento.
 
 Capítulos:
-00:00 Financial health and key ratios
-02:00 How to read this
-04:00 Follow HEI for free
+00:00 Salud financiera y ratios clave
+02:00 Cómo leer esto
+04:00 Sigue NEE gratis
 
-Más: https://equityintrinsic.com/en/intrinsic-value/HEI.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://equityintrinsic.com/valor-intrinseco/NEE.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+
+## Valor intrínseco de Northrop Grumman Corp /De/ (NOC): esti
+Estimación del valor intrínseco de NOC: 280,63 $ por acción frente a un último cierre de 573,97 $, con 2 métodos y cuentas oficiales de la SEC. Información, no asesoramiento.
+
+Capítulos:
+00:00 Salud financiera y ratios clave
+02:00 Cómo leer esto
+04:00 Sigue NOC gratis
+
+Más: https://equityintrinsic.com/valor-intrinseco/NOC.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+
+## Valor intrínseco de New York Times Co (NYT): estimación
+Estimación del valor intrínseco de NYT: 58,90 $ por acción frente a un último cierre de 73,07 $, con 2 métodos y cuentas oficiales de la SEC. Información, no asesoramiento.
+
+Capítulos:
+00:00 Salud financiera y ratios clave
+02:00 Cómo leer esto
+04:00 Sigue NYT gratis
+
+Más: https://equityintrinsic.com/valor-intrinseco/NYT.html?utm_source=youtube&utm_medium=social&utm_campaign=video

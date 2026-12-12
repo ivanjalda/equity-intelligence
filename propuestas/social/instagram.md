@@ -1,61 +1,61 @@
 # Instagram (7 días)
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-11
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-12
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Foto real con logo; sin renders.
 
-## Día 1 · Globus Medical Inc (GMED): intrinsic value estimate
-What almost nobody tells you about Globus Medical Inc (GMED): intrinsic value estimate
+## Día 1 · Valor intrínseco de Martin Marietta Materials Inc (MLM): estimación
+Lo que casi nadie te cuenta sobre Valor intrínseco de Martin Marietta Materials Inc (MLM): est
 
-Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow GMED for free | llamada a la acción.
-Texto: GMED intrinsic value estimate: $22.68 per share against a last close of $75.05, from 2 valuation methods and official SEC accounts. Information, not advice.
-#globus #medical #gmed #intrinsic #value #estimate #equity
-Link en bio: https://equityintrinsic.com/en/intrinsic-value/GMED.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Salud financiera y ratios clave | Cómo leer esto | Sigue MLM gratis | llamada a la acción.
+Texto: Estimación del valor intrínseco de MLM: 377,26 $ por acción frente a un último cierre de 542,90 $, con 2 métodos y cuentas oficiales de la SEC. Información, no asesoramiento.
+#valor #intrínseco #martin #marietta #materials #estimación #equity #intrinsic
+Link en bio: https://equityintrinsic.com/valor-intrinseco/MLM.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 2 · Alphabet Inc. (GOOG): intrinsic value estimate
-3 mistakes with Alphabet Inc. (GOOG): intrinsic value estimate that cost you time
+## Día 2 · Valor intrínseco de Monolithic Power Systems, Inc. (MPWR): estimación
+3 errores con Valor intrínseco de Monolithic Power Systems, Inc. (MPWR): e que te cuestan tiempo
 
-Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow GOOG for free | llamada a la acción.
-Texto: GOOG intrinsic value estimate: $220.99 per share against a last close of $278.59, from 2 valuation methods and official SEC accounts. Information, not advice.
-#alphabet #goog #intrinsic #value #estimate #equity
-Link en bio: https://equityintrinsic.com/en/intrinsic-value/GOOG.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Salud financiera y ratios clave | Cómo leer esto | Sigue MPWR gratis | llamada a la acción.
+Texto: Estimación del valor intrínseco de MPWR: 331,25 $ por acción frente a un último cierre de 1.289,46 $, con 2 métodos y cuentas oficiales de la SEC. Información, no asesoramiento.
+#valor #intrínseco #monolithic #power #systems #mpwr #estimación #equity #intrinsic
+Link en bio: https://equityintrinsic.com/valor-intrinseco/MPWR.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 3 · Garmin Ltd (GRMN): intrinsic value estimate
-Garmin Ltd (GRMN): intrinsic value estimate: explained in 30 seconds
+## Día 3 · Valor intrínseco de Nextera Energy Inc (NEE): estimación
+Valor intrínseco de Nextera Energy Inc (NEE): estimación: explicado en 30 segundos
 
-Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow GRMN for free | llamada a la acción.
-Texto: GRMN intrinsic value estimate: $181.31 per share against a last close of $286.68, from 2 valuation methods and official SEC accounts. Information, not advice.
-#garmin #grmn #intrinsic #value #estimate #equity
-Link en bio: https://equityintrinsic.com/en/intrinsic-value/GRMN.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Salud financiera y ratios clave | Cómo leer esto | Sigue NEE gratis | llamada a la acción.
+Texto: Estimación del valor intrínseco de NEE: 114,61 $ por acción frente a un último cierre de 82,43 $, con 2 métodos y cuentas oficiales de la SEC. Información, no asesoramiento.
+#valor #intrínseco #nextera #energy #estimación #equity #intrinsic
+Link en bio: https://equityintrinsic.com/valor-intrinseco/NEE.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 4 · Garrett Motion Inc. (GTX): intrinsic value estimate
-If you do this with Garrett Motion Inc. (GTX): intrinsic value estimate, stop now
+## Día 4 · Valor intrínseco de Northrop Grumman Corp /De/ (NOC): estimación
+Si haces esto con Valor intrínseco de Northrop Grumman Corp /De/ (NOC): estima, para ya
 
-Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow GTX for free | llamada a la acción.
-Texto: GTX intrinsic value estimate: $13.95 per share against a last close of $22.21, from 2 valuation methods and official SEC accounts. Information, not advice.
-#garrett #motion #intrinsic #value #estimate #equity
-Link en bio: https://equityintrinsic.com/en/intrinsic-value/GTX.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Salud financiera y ratios clave | Cómo leer esto | Sigue NOC gratis | llamada a la acción.
+Texto: Estimación del valor intrínseco de NOC: 280,63 $ por acción frente a un último cierre de 573,97 $, con 2 métodos y cuentas oficiales de la SEC. Información, no asesoramiento.
+#valor #intrínseco #northrop #grumman #corp #estimación #equity #intrinsic
+Link en bio: https://equityintrinsic.com/valor-intrinseco/NOC.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 5 · Heico Corp (HEI): intrinsic value estimate
-The simplest way to understand Heico Corp (HEI): intrinsic value estimate
+## Día 5 · Valor intrínseco de New York Times Co (NYT): estimación
+La forma más sencilla de entender Valor intrínseco de New York Times Co (NYT): estimación
 
-Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow HEI for free | llamada a la acción.
-Texto: HEI intrinsic value estimate: $120.25 per share against a last close of $359.56, from 2 valuation methods and official SEC accounts. Information, not advice.
-#heico #corp #intrinsic #value #estimate #equity
-Link en bio: https://equityintrinsic.com/en/intrinsic-value/HEI.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Salud financiera y ratios clave | Cómo leer esto | Sigue NYT gratis | llamada a la acción.
+Texto: Estimación del valor intrínseco de NYT: 58,90 $ por acción frente a un último cierre de 73,07 $, con 2 métodos y cuentas oficiales de la SEC. Información, no asesoramiento.
+#valor #intrínseco #york #times #estimación #equity #intrinsic
+Link en bio: https://equityintrinsic.com/valor-intrinseco/NYT.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 6 · Hp Inc (HPQ): intrinsic value estimate
-What almost nobody tells you about Hp Inc (HPQ): intrinsic value estimate
+## Día 6 · Valor intrínseco de Oneok Inc /New/ (OKE): estimación
+Lo que casi nadie te cuenta sobre Valor intrínseco de Oneok Inc /New/ (OKE): estimación
 
-Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow HPQ for free | llamada a la acción.
-Texto: HPQ intrinsic value estimate: $28.58 per share against a last close of $31.11, from 2 valuation methods and official SEC accounts. Information, not advice.
-#intrinsic #value #estimate #equity
-Link en bio: https://equityintrinsic.com/en/intrinsic-value/HPQ.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Salud financiera y ratios clave | Cómo leer esto | Sigue OKE gratis | llamada a la acción.
+Texto: Estimación del valor intrínseco de OKE: 126,51 $ por acción frente a un último cierre de 92,15 $, con 2 métodos y cuentas oficiales de la SEC. Información, no asesoramiento.
+#valor #intrínseco #oneok #estimación #equity #intrinsic
+Link en bio: https://equityintrinsic.com/valor-intrinseco/OKE.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 7 · Hubbell Inc (HUBB): intrinsic value estimate
-3 mistakes with Hubbell Inc (HUBB): intrinsic value estimate that cost you time
+## Día 7 · Valor intrínseco de O Reilly Automotive Inc (ORLY): estimación
+3 errores con Valor intrínseco de O Reilly Automotive Inc (ORLY): estimaci que te cuestan tiempo
 
-Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow HUBB for free | llamada a la acción.
-Texto: HUBB intrinsic value estimate: $405.60 per share against a last close of $442.48, from 2 valuation methods and official SEC accounts. Information, not advice.
-#hubbell #hubb #intrinsic #value #estimate #equity
-Link en bio: https://equityintrinsic.com/en/intrinsic-value/HUBB.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Salud financiera y ratios clave | Cómo leer esto | Sigue ORLY gratis | llamada a la acción.
+Texto: Estimación del valor intrínseco de ORLY: 23,66 $ por acción frente a un último cierre de 90,95 $, con 2 métodos y cuentas oficiales de la SEC. Información, no asesoramiento.
+#valor #intrínseco #reilly #automotive #orly #estimación #equity #intrinsic
+Link en bio: https://equityintrinsic.com/valor-intrinseco/ORLY.html?utm_source=instagram&utm_medium=social&utm_campaign=post
