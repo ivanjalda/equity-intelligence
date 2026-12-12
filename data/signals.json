@@ -586,5 +586,12 @@
   "verdict": "COMPRAR",
   "price": 27.31,
   "spy": 724.36
+ },
+ {
+  "date": "2026-12-11",
+  "ticker": "CRM",
+  "verdict": "COMPRAR",
+  "price": 169.42,
+  "spy": 703.5
  }
 ]
