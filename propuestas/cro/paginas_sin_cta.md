@@ -1,6 +1,6 @@
 # Páginas sin llamada a la acción
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-12
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Conversión = #planes, premium, cuentas, aprender.html
 
@@ -33,6 +33,7 @@
 - en/intrinsic-value/ALGN.html
 - en/intrinsic-value/ALLE.html
 - en/intrinsic-value/ALLY.html
+- en/intrinsic-value/ALSN.html
 - en/intrinsic-value/AMAT.html
 - en/intrinsic-value/AMCR.html
 - en/intrinsic-value/AMD.html
@@ -56,7 +57,9 @@
 - en/intrinsic-value/ATEN.html
 - en/intrinsic-value/AU.html
 - en/intrinsic-value/AVGO.html
+- en/intrinsic-value/AVY.html
 - en/intrinsic-value/AXP.html
+- en/intrinsic-value/AXS.html
 - en/intrinsic-value/AZN.html
 - en/intrinsic-value/AZO.html
 - en/intrinsic-value/B.html
@@ -66,6 +69,7 @@
 - en/intrinsic-value/BALL.html
 - en/intrinsic-value/BBWI.html
 - en/intrinsic-value/BBY.html
+- en/intrinsic-value/BCPC.html
 - en/intrinsic-value/BEN.html
 - en/intrinsic-value/BFAM.html
 - en/intrinsic-value/BHP.html
@@ -139,6 +143,7 @@
 - en/intrinsic-value/CW.html
 - en/intrinsic-value/D.html
 - en/intrinsic-value/DAL.html
+- en/intrinsic-value/DCI.html
 - en/intrinsic-value/DE.html
 - en/intrinsic-value/DECK.html
 - en/intrinsic-value/DELL.html
@@ -182,6 +187,7 @@
 - en/intrinsic-value/F.html
 - en/intrinsic-value/FANG.html
 - en/intrinsic-value/FAST.html
+- en/intrinsic-value/FBIN.html
 - en/intrinsic-value/FCN.html
 - en/intrinsic-value/FCX.html
 - en/intrinsic-value/FDS.html
@@ -204,6 +210,7 @@
 - en/intrinsic-value/FTNT.html
 - en/intrinsic-value/FTV.html
 - en/intrinsic-value/FUTU.html
+- en/intrinsic-value/G.html
 - en/intrinsic-value/GAP.html
 - en/intrinsic-value/GD.html
 - en/intrinsic-value/GDDY.html
@@ -214,6 +221,7 @@
 - en/intrinsic-value/GGG.html
 - en/intrinsic-value/GILD.html
 - en/intrinsic-value/GIS.html
+- en/intrinsic-value/GL.html
 - en/intrinsic-value/GLW.html
 - en/intrinsic-value/GM.html
 - en/intrinsic-value/GMED.html
@@ -252,6 +260,7 @@
 - en/intrinsic-value/INCY.html
 - en/intrinsic-value/INFY.html
 - en/intrinsic-value/INGM.html
+- en/intrinsic-value/INSW.html
 - en/intrinsic-value/INTC.html
 - en/intrinsic-value/INTU.html
 - en/intrinsic-value/IQV.html
@@ -280,6 +289,7 @@
 - en/intrinsic-value/KSS.html
 - en/intrinsic-value/L.html
 - en/intrinsic-value/LDOS.html
+- en/intrinsic-value/LECO.html
 - en/intrinsic-value/LEN.html
 - en/intrinsic-value/LH.html
 - en/intrinsic-value/LHX.html
@@ -294,13 +304,3 @@
 - en/intrinsic-value/LPX.html
 - en/intrinsic-value/LRCX.html
 - en/intrinsic-value/LULU.html
-- en/intrinsic-value/LVS.html
-- en/intrinsic-value/LYB.html
-- en/intrinsic-value/MA.html
-- en/intrinsic-value/MAMA.html
-- en/intrinsic-value/MANH.html
-- en/intrinsic-value/MAR.html
-- en/intrinsic-value/MAS.html
-- en/intrinsic-value/MAT.html
-- en/intrinsic-value/MCD.html
-- en/intrinsic-value/MCK.html

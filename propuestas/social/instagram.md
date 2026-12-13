@@ -1,61 +1,61 @@
 # Instagram (7 días)
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-12
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Foto real con logo; sin renders.
 
-## Día 1 · Valor intrínseco de Martin Marietta Materials Inc (MLM): estimación
-Lo que casi nadie te cuenta sobre Valor intrínseco de Martin Marietta Materials Inc (MLM): est
+## Día 1 · Brinker International, Inc (EAT): intrinsic value estimate
+What almost nobody tells you about Brinker International, Inc (EAT): intrinsic value estimate
 
-Carrusel: portada con logo + Salud financiera y ratios clave | Cómo leer esto | Sigue MLM gratis | llamada a la acción.
-Texto: Estimación del valor intrínseco de MLM: 377,26 $ por acción frente a un último cierre de 542,90 $, con 2 métodos y cuentas oficiales de la SEC. Información, no asesoramiento.
-#valor #intrínseco #martin #marietta #materials #estimación #equity #intrinsic
-Link en bio: https://equityintrinsic.com/valor-intrinseco/MLM.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow EAT for free | llamada a la acción.
+Texto: EAT intrinsic value estimate: $255.88 per share against a last close of $214.76, from 2 valuation methods and official SEC accounts. Information, not advice.
+#brinker #international #intrinsic #value #estimate #equity
+Link en bio: https://equityintrinsic.com/en/intrinsic-value/EAT.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 2 · Valor intrínseco de Monolithic Power Systems, Inc. (MPWR): estimación
-3 errores con Valor intrínseco de Monolithic Power Systems, Inc. (MPWR): e que te cuestan tiempo
+## Día 2 · Emcor Group, Inc. (EME): intrinsic value estimate
+3 mistakes with Emcor Group, Inc. (EME): intrinsic value estimate that cost you time
 
-Carrusel: portada con logo + Salud financiera y ratios clave | Cómo leer esto | Sigue MPWR gratis | llamada a la acción.
-Texto: Estimación del valor intrínseco de MPWR: 331,25 $ por acción frente a un último cierre de 1.289,46 $, con 2 métodos y cuentas oficiales de la SEC. Información, no asesoramiento.
-#valor #intrínseco #monolithic #power #systems #mpwr #estimación #equity #intrinsic
-Link en bio: https://equityintrinsic.com/valor-intrinseco/MPWR.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow EME for free | llamada a la acción.
+Texto: EME intrinsic value estimate: $682.18 per share against a last close of $639.48, from 2 valuation methods and official SEC accounts. Information, not advice.
+#emcor #group #intrinsic #value #estimate #equity
+Link en bio: https://equityintrinsic.com/en/intrinsic-value/EME.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 3 · Valor intrínseco de Nextera Energy Inc (NEE): estimación
-Valor intrínseco de Nextera Energy Inc (NEE): estimación: explicado en 30 segundos
+## Día 3 · Eastman Chemical Co (EMN): intrinsic value estimate
+Eastman Chemical Co (EMN): intrinsic value estimate: explained in 30 seconds
 
-Carrusel: portada con logo + Salud financiera y ratios clave | Cómo leer esto | Sigue NEE gratis | llamada a la acción.
-Texto: Estimación del valor intrínseco de NEE: 114,61 $ por acción frente a un último cierre de 82,43 $, con 2 métodos y cuentas oficiales de la SEC. Información, no asesoramiento.
-#valor #intrínseco #nextera #energy #estimación #equity #intrinsic
-Link en bio: https://equityintrinsic.com/valor-intrinseco/NEE.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow EMN for free | llamada a la acción.
+Texto: EMN intrinsic value estimate: $59.72 per share against a last close of $56.18, from 2 valuation methods and official SEC accounts. Information, not advice.
+#eastman #chemical #intrinsic #value #estimate #equity
+Link en bio: https://equityintrinsic.com/en/intrinsic-value/EMN.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 4 · Valor intrínseco de Northrop Grumman Corp /De/ (NOC): estimación
-Si haces esto con Valor intrínseco de Northrop Grumman Corp /De/ (NOC): estima, para ya
+## Día 4 · Emerson Electric Co (EMR): intrinsic value estimate
+If you do this with Emerson Electric Co (EMR): intrinsic value estimate, stop now
 
-Carrusel: portada con logo + Salud financiera y ratios clave | Cómo leer esto | Sigue NOC gratis | llamada a la acción.
-Texto: Estimación del valor intrínseco de NOC: 280,63 $ por acción frente a un último cierre de 573,97 $, con 2 métodos y cuentas oficiales de la SEC. Información, no asesoramiento.
-#valor #intrínseco #northrop #grumman #corp #estimación #equity #intrinsic
-Link en bio: https://equityintrinsic.com/valor-intrinseco/NOC.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow EMR for free | llamada a la acción.
+Texto: EMR intrinsic value estimate: $77.63 per share against a last close of $154.38, from 2 valuation methods and official SEC accounts. Information, not advice.
+#emerson #electric #intrinsic #value #estimate #equity
+Link en bio: https://equityintrinsic.com/en/intrinsic-value/EMR.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 5 · Valor intrínseco de New York Times Co (NYT): estimación
-La forma más sencilla de entender Valor intrínseco de New York Times Co (NYT): estimación
+## Día 5 · Ensign Group, Inc (ENSG): intrinsic value estimate
+The simplest way to understand Ensign Group, Inc (ENSG): intrinsic value estimate
 
-Carrusel: portada con logo + Salud financiera y ratios clave | Cómo leer esto | Sigue NYT gratis | llamada a la acción.
-Texto: Estimación del valor intrínseco de NYT: 58,90 $ por acción frente a un último cierre de 73,07 $, con 2 métodos y cuentas oficiales de la SEC. Información, no asesoramiento.
-#valor #intrínseco #york #times #estimación #equity #intrinsic
-Link en bio: https://equityintrinsic.com/valor-intrinseco/NYT.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow ENSG for free | llamada a la acción.
+Texto: ENSG intrinsic value estimate: $165.95 per share against a last close of $196.19, from 2 valuation methods and official SEC accounts. Information, not advice.
+#ensign #group #ensg #intrinsic #value #estimate #equity
+Link en bio: https://equityintrinsic.com/en/intrinsic-value/ENSG.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 6 · Valor intrínseco de Oneok Inc /New/ (OKE): estimación
-Lo que casi nadie te cuenta sobre Valor intrínseco de Oneok Inc /New/ (OKE): estimación
+## Día 6 · Epam Systems, Inc. (EPAM): intrinsic value estimate
+What almost nobody tells you about Epam Systems, Inc. (EPAM): intrinsic value estimate
 
-Carrusel: portada con logo + Salud financiera y ratios clave | Cómo leer esto | Sigue OKE gratis | llamada a la acción.
-Texto: Estimación del valor intrínseco de OKE: 126,51 $ por acción frente a un último cierre de 92,15 $, con 2 métodos y cuentas oficiales de la SEC. Información, no asesoramiento.
-#valor #intrínseco #oneok #estimación #equity #intrinsic
-Link en bio: https://equityintrinsic.com/valor-intrinseco/OKE.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow EPAM for free | llamada a la acción.
+Texto: EPAM intrinsic value estimate: $117.11 per share against a last close of $155.08, from 2 valuation methods and official SEC accounts. Information, not advice.
+#epam #systems #intrinsic #value #estimate #equity
+Link en bio: https://equityintrinsic.com/en/intrinsic-value/EPAM.html?utm_source=instagram&utm_medium=social&utm_campaign=post
 
-## Día 7 · Valor intrínseco de O Reilly Automotive Inc (ORLY): estimación
-3 errores con Valor intrínseco de O Reilly Automotive Inc (ORLY): estimaci que te cuestan tiempo
+## Día 7 · Eaton Corp Plc (ETN): intrinsic value estimate
+3 mistakes with Eaton Corp Plc (ETN): intrinsic value estimate that cost you time
 
-Carrusel: portada con logo + Salud financiera y ratios clave | Cómo leer esto | Sigue ORLY gratis | llamada a la acción.
-Texto: Estimación del valor intrínseco de ORLY: 23,66 $ por acción frente a un último cierre de 90,95 $, con 2 métodos y cuentas oficiales de la SEC. Información, no asesoramiento.
-#valor #intrínseco #reilly #automotive #orly #estimación #equity #intrinsic
-Link en bio: https://equityintrinsic.com/valor-intrinseco/ORLY.html?utm_source=instagram&utm_medium=social&utm_campaign=post
+Carrusel: portada con logo + Financial health and key ratios | How to read this | Follow ETN for free | llamada a la acción.
+Texto: ETN intrinsic value estimate: $245.17 per share against a last close of $320.37, from 2 valuation methods and official SEC accounts. Information, not advice.
+#eaton #corp #intrinsic #value #estimate #equity
+Link en bio: https://equityintrinsic.com/en/intrinsic-value/ETN.html?utm_source=instagram&utm_medium=social&utm_campaign=post

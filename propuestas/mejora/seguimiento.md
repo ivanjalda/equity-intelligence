@@ -1,12 +1,15 @@
 # Seguimiento de propuestas de páginas
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-12
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. No se borra nada solo; el director decide.
 
 - 13f-hedge-fund-holdings.html: pendiente (cobertura 25 %)
 - 404.html: pendiente (cobertura 0 %)
 - acciones-infravaloradas.html: pendiente (cobertura 50 %)
+- an-lisis-fundamental-para-principiantes.html: pendiente (cobertura 0 %)
+- cartera-de-warren-buffett.html: pendiente (cobertura 0 %)
+- compras-de-directivos-insiders.html: pendiente (cobertura 0 %)
 - discounted-cash-flow-valuation.html: pendiente (cobertura 0 %)
 - fundamental-analysis-for-beginners.html: pendiente (cobertura 33 %)
 - glosario-en.html: cubierta por otra página (cobertura 100 %)

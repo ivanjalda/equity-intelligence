@@ -1,7 +1,64 @@
 {
  "aceptadas": [],
- "estado": "datos insuficientes: la puntuación necesita al menos 5 ejecuciones por motor",
- "fecha": "2026-12-12",
+ "estado": "8 propuestas",
+ "fecha": "2026-12-13",
  "huecos": [],
- "propuestas": []
+ "propuestas": [
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "q01_enlaces_internos_rotos",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "q02_imagenes_alt",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "q04_titulos_duplicados",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "q06_canonical_hreflang",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "q09_robots_noindex",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "q11_imagenes_pesadas",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "q13_ancho_completo",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "q14_accesibilidad",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  }
+ ]
 }

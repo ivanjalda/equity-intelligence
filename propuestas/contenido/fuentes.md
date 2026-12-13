@@ -1,6 +1,6 @@
 # Datos sin fuente enlazada
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-12
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Añadir enlace a la fuente primaria (estudio, organismo, SEC...).
 

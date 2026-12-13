@@ -1,6 +1,6 @@
 # Imágenes og pequeñas
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-12
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -32,6 +32,7 @@
 - en/intrinsic-value/ALGN.html: 620x650
 - en/intrinsic-value/ALLE.html: 620x650
 - en/intrinsic-value/ALLY.html: 620x650
+- en/intrinsic-value/ALSN.html: 620x650
 - en/intrinsic-value/AMAT.html: 620x650
 - en/intrinsic-value/AMCR.html: 620x650
 - en/intrinsic-value/AMD.html: 620x650
@@ -55,7 +56,9 @@
 - en/intrinsic-value/ATEN.html: 620x650
 - en/intrinsic-value/AU.html: 620x650
 - en/intrinsic-value/AVGO.html: 620x650
+- en/intrinsic-value/AVY.html: 620x650
 - en/intrinsic-value/AXP.html: 620x650
+- en/intrinsic-value/AXS.html: 620x650
 - en/intrinsic-value/AZN.html: 620x650
 - en/intrinsic-value/AZO.html: 620x650
 - en/intrinsic-value/B.html: 620x650
@@ -65,6 +68,7 @@
 - en/intrinsic-value/BALL.html: 620x650
 - en/intrinsic-value/BBWI.html: 620x650
 - en/intrinsic-value/BBY.html: 620x650
+- en/intrinsic-value/BCPC.html: 620x650
 - en/intrinsic-value/BEN.html: 620x650
 - en/intrinsic-value/BFAM.html: 620x650
 - en/intrinsic-value/BHP.html: 620x650
@@ -138,6 +142,7 @@
 - en/intrinsic-value/CW.html: 620x650
 - en/intrinsic-value/D.html: 620x650
 - en/intrinsic-value/DAL.html: 620x650
+- en/intrinsic-value/DCI.html: 620x650
 - en/intrinsic-value/DE.html: 620x650
 - en/intrinsic-value/DECK.html: 620x650
 - en/intrinsic-value/DELL.html: 620x650
@@ -180,6 +185,7 @@
 - en/intrinsic-value/F.html: 620x650
 - en/intrinsic-value/FANG.html: 620x650
 - en/intrinsic-value/FAST.html: 620x650
+- en/intrinsic-value/FBIN.html: 620x650
 - en/intrinsic-value/FCN.html: 620x650
 - en/intrinsic-value/FCX.html: 620x650
 - en/intrinsic-value/FDS.html: 620x650
@@ -198,9 +204,3 @@
 - en/intrinsic-value/FND.html: 620x650
 - en/intrinsic-value/FNF.html: 620x650
 - en/intrinsic-value/FNV.html: 620x650
-- en/intrinsic-value/FOXA.html: 620x650
-- en/intrinsic-value/FTNT.html: 620x650
-- en/intrinsic-value/FTV.html: 620x650
-- en/intrinsic-value/FUTU.html: 620x650
-- en/intrinsic-value/GAP.html: 620x650
-- en/intrinsic-value/GD.html: 620x650

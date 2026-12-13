@@ -1,6 +1,6 @@
 # Títulos propuestos
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-12
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Revisar y aplicar a mano o con el revisor.
 
@@ -34,6 +34,7 @@
 | en/intrinsic-value/ALGN.html | largo (93) | Align Technology Inc (ALGN) intrinsic value: estimate and | Equit |
 | en/intrinsic-value/ALLE.html | largo (85) | Allegion Plc (ALLE) intrinsic value: estimate and margin | Equity |
 | en/intrinsic-value/ALLY.html | largo (92) | Ally Financial Inc. (ALLY) intrinsic value: estimate and | Equity |
+| en/intrinsic-value/ALSN.html | largo (106) | Allison Transmission Holdings Inc (ALSN) intrinsic value: | Equit |
 | en/intrinsic-value/AMAT.html | largo (98) | Applied Materials Inc /De (AMAT) intrinsic value: | Equity Intrin |
 | en/intrinsic-value/AMCR.html | largo (82) | Amcor Plc (AMCR) intrinsic value: estimate and margin of | Equity |
 | en/intrinsic-value/AMD.html | largo (98) | Advanced Micro Devices Inc (AMD) intrinsic value: | Equity Intrin |
@@ -57,7 +58,9 @@
 | en/intrinsic-value/ATEN.html | largo (91) | A10 Networks, Inc. (ATEN) intrinsic value: estimate and | Equity  |
 | en/intrinsic-value/AU.html | largo (92) | Anglogold Ashanti Plc (AU) intrinsic value: estimate and | Equity |
 | en/intrinsic-value/AVGO.html | largo (86) | Broadcom Inc. (AVGO) intrinsic value: estimate and margin | Equit |
+| en/intrinsic-value/AVY.html | largo (91) | Avery Dennison Corp (AVY) intrinsic value: estimate and | Equity  |
 | en/intrinsic-value/AXP.html | largo (91) | American Express Co (AXP) intrinsic value: estimate and | Equity  |
+| en/intrinsic-value/AXS.html | largo (97) | Axis Capital Holdings Ltd (AXS) intrinsic value: estimate | Equit |
 | en/intrinsic-value/AZN.html | largo (87) | Astrazeneca Plc (AZN) intrinsic value: estimate and | Equity Intr |
 | en/intrinsic-value/AZO.html | largo (84) | Autozone Inc (AZO) intrinsic value: estimate and margin | Equity  |
 | en/intrinsic-value/B.html | largo (89) | Barrick Mining Corp (B) intrinsic value: estimate and | Equity In |
@@ -67,6 +70,7 @@
 | en/intrinsic-value/BALL.html | largo (82) | Ball Corp (BALL) intrinsic value: estimate and margin of | Equity |
 | en/intrinsic-value/BBWI.html | largo (96) | Bath & Body Works, Inc. (BBWI) intrinsic value: estimate | Equity |
 | en/intrinsic-value/BBY.html | largo (87) | Best Buy Co Inc (BBY) intrinsic value: estimate and | Equity Intr |
+| en/intrinsic-value/BCPC.html | largo (85) | Balchem Corp (BCPC) intrinsic value: estimate and margin | Equity |
 | en/intrinsic-value/BEN.html | largo (94) | Franklin Templeton Inc (BEN) intrinsic value: estimate | Equity I |
 | en/intrinsic-value/BFAM.html | largo (110) | Bright Horizons Family Solutions Inc. (BFAM) intrinsic | Equity I |
 | en/intrinsic-value/BHP.html | largo (85) | Bhp Group Ltd (BHP) intrinsic value: estimate and margin | Equity |
@@ -122,7 +126,3 @@
 | en/intrinsic-value/COST.html | largo (99) | Costco Wholesale Corp /New (COST) intrinsic value: | Equity Intri |
 | en/intrinsic-value/CPAY.html | largo (85) | Corpay, Inc. (CPAY) intrinsic value: estimate and margin | Equity |
 | en/intrinsic-value/CPB.html | largo (85) | Campbell'S Co (CPB) intrinsic value: estimate and margin | Equity |
-| en/intrinsic-value/CPRT.html | largo (83) | Copart Inc (CPRT) intrinsic value: estimate and margin of | Equit |
-| en/intrinsic-value/CRH.html | largo (89) | Crh Public Ltd Co (CRH) intrinsic value: estimate and | Equity In |
-| en/intrinsic-value/CRL.html | largo (118) | Charles River Laboratories International, Inc. (CRL) | Equity Int |
-| en/intrinsic-value/CRM.html | largo (88) | Salesforce, Inc. (CRM) intrinsic value: estimate and | Equity Int |

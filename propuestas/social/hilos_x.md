@@ -1,37 +1,37 @@
 # Hilos para X/Threads
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-12
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Publicación siempre con el aviso de Telegram «🚫 No publicar».
 
-## Aviso legal
-- Aviso legal: explicado en 30 segundos 🧵
-- 1/ 1. Quién es el titular de esta web
-- 2/ 2. Qué es esta web
-- 3/ 3. Uso de la web
-- 4/ 4. Propiedad intelectual
-- Todo explicado aquí: https://equityintrinsic.com/aviso-legal.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido educativo; no es asesoramiento financiero. Invertir implica riesgo, incluida la pérdida del capital, y los resultados pasados no garantizan res
-
-## Legal notice
-- Legal notice: explained in 30 seconds 🧵
-- 1/ 1. Who owns this website
-- 2/ 2. What this website is
-- 3/ 3. Use of the website
-- 4/ 4. Intellectual property
-- Full guide: https://equityintrinsic.com/en/legal-notice.html?utm_source=x&utm_medium=social&utm_campaign=thread · Educational content; not financial advice. Investing involves risk, including loss of principal, and past performance does not guarantee future results.
-
-## Aviso de riesgo
-- Aviso de riesgo: explicado en 30 segundos 🧵
-- 1/ Lo esencial
-- 2/ Sobre los datos
-- 3/ Según el tipo de activo
-- 4/ Tu situación personal
-- Todo explicado aquí: https://equityintrinsic.com/riesgo.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido educativo; no es asesoramiento financiero. Invertir implica riesgo, incluida la pérdida del capital, y los resultados pasados no garantizan resultad
-
 ## Risk warning
-- Risk warning: explained in 30 seconds 🧵
+- If you do this with Risk warning, stop now 🧵
 - 1/ The essentials
 - 2/ About the data
 - 3/ By type of asset
 - 4/ Your personal situation
 - Full guide: https://equityintrinsic.com/en/risk-warning.html?utm_source=x&utm_medium=social&utm_campaign=thread · Educational content; not financial advice. Investing involves risk, including loss of principal, and past performance does not guarantee future results.
+
+## Cookie policy
+- If you do this with Cookie policy, stop now 🧵
+- 1/ What cookies are
+- 2/ What exactly we use
+- 3/ Third-party services
+- 4/ How to delete what is stored
+- Full guide: https://equityintrinsic.com/en/cookies.html?utm_source=x&utm_medium=social&utm_campaign=thread · Educational content; not financial advice. Investing involves risk, including loss of principal, and past performance does not guarantee future results.
+
+## Política de cookies
+- Si haces esto con Política de cookies, para ya 🧵
+- 1/ Qué son las cookies
+- 2/ Qué usamos exactamente
+- 3/ Servicios de terceros
+- 4/ Cómo borrar lo que se guarda
+- Todo explicado aquí: https://equityintrinsic.com/cookies.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido educativo; no es asesoramiento financiero. Invertir implica riesgo, incluida la pérdida del capital, y los resultados pasados no garantizan resulta
+
+## Aprender a leer el análisis
+- Si haces esto con Aprender a leer el análisis, para ya 🧵
+- 1/ Empieza aquí
+- 2/ Cómo calculamos lo que vale
+- 3/ Calidad y riesgo de la empresa
+- 4/ Más allá de las acciones
+- Todo explicado aquí: https://equityintrinsic.com/aprender.html?utm_source=x&utm_medium=social&utm_campaign=hilo · Contenido educativo; no es asesoramiento financiero. Invertir implica riesgo, incluida la pérdida del capital, y los resultados pasados no garantizan result

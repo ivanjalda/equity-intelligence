@@ -1,9 +1,688 @@
 {
- "fecha": "2026-12-12",
- "mejores": [],
+ "fecha": "2026-12-13",
+ "mejores": [
+  "v02_landings_borrador",
+  "q37_ortografia_basica",
+  "q12_bloqueo_render",
+  "q08_sitemap_cobertura",
+  "q03_meta_descripcion"
+ ],
  "minimo_ejecuciones": 5,
- "notas": {},
- "peores": [],
- "sin_datos_suficientes": 151,
+ "notas": {
+  "q01_enlaces_internos_rotos": {
+   "aporte": 0.0,
+   "area": "tecnica",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q02_imagenes_alt": {
+   "aporte": 0.0,
+   "area": "accesibilidad",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q03_meta_descripcion": {
+   "aporte": 1.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 93.8,
+   "novedad": 0.75,
+   "venta": false
+  },
+  "q04_titulos_duplicados": {
+   "aporte": 0.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q05_estructura_h1": {
+   "aporte": 1.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q06_canonical_hreflang": {
+   "aporte": 0.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q07_jsonld_validez": {
+   "aporte": 0.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 58.8,
+   "novedad": 0.75,
+   "venta": false
+  },
+  "q08_sitemap_cobertura": {
+   "aporte": 1.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 93.8,
+   "novedad": 0.75,
+   "venta": false
+  },
+  "q09_robots_noindex": {
+   "aporte": 0.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q10_peso_paginas": {
+   "aporte": 1.0,
+   "area": "rendimiento",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q11_imagenes_pesadas": {
+   "aporte": 0.0,
+   "area": "rendimiento",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q12_bloqueo_render": {
+   "aporte": 1.0,
+   "area": "rendimiento",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 93.8,
+   "novedad": 0.75,
+   "venta": false
+  },
+  "q13_ancho_completo": {
+   "aporte": 0.0,
+   "area": "diseno",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q14_accesibilidad": {
+   "aporte": 0.0,
+   "area": "accesibilidad",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q15_legibilidad": {
+   "aporte": 1.0,
+   "area": "contenido",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q16_contenido_fresco": {
+   "aporte": 0.0,
+   "area": "contenido",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q17_contenido_delgado": {
+   "aporte": 1.0,
+   "area": "contenido",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q18_contenido_duplicado": {
+   "aporte": 0.0,
+   "area": "contenido",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q19_canibalizacion": {
+   "aporte": 0.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q20_paridad_bilingue": {
+   "aporte": 0.0,
+   "area": "contenido",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q21_correo_marca": {
+   "aporte": 0.0,
+   "area": "legal",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q22_legal_avisos": {
+   "aporte": 0.0,
+   "area": "legal",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q23_secretos_escaneo": {
+   "aporte": 0.0,
+   "area": "seguridad",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q24_workflows_salud": {
+   "aporte": 0.8,
+   "area": "fiabilidad",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 93.0,
+   "novedad": 1.0,
+   "venta": false
+  },
+  "q25_cron_deriva": {
+   "aporte": 1.0,
+   "area": "fiabilidad",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 87.5,
+   "novedad": 0.5,
+   "venta": false
+  },
+  "q26_minutos_actions": {
+   "aporte": 0.2,
+   "area": "coste",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 72.0,
+   "novedad": 1.0,
+   "venta": false
+  },
+  "q27_tamano_repo": {
+   "aporte": 0.0,
+   "area": "coste",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 65.0,
+   "novedad": 1.0,
+   "venta": false
+  },
+  "q28_terceros": {
+   "aporte": 1.0,
+   "area": "seguridad",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q29_contenido_mixto": {
+   "aporte": 0.0,
+   "area": "seguridad",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q30_sitio_vivo": {
+   "aporte": 0.0,
+   "area": "fiabilidad",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 65.0,
+   "novedad": 1.0,
+   "venta": false
+  },
+  "q31_json_validez": {
+   "aporte": 0.0,
+   "area": "fiabilidad",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 65.0,
+   "novedad": 1.0,
+   "venta": false
+  },
+  "q32_pwa_manifest": {
+   "aporte": 1.0,
+   "area": "tecnica",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q33_widgets_presentes": {
+   "aporte": 0.2,
+   "area": "comunidad",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 53.2,
+   "novedad": 0.25,
+   "venta": false
+  },
+  "q34_enlaces_externos": {
+   "aporte": 0.0,
+   "area": "fiabilidad",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q36_cadena_ia": {
+   "aporte": 1.0,
+   "area": "ia",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "q37_ortografia_basica": {
+   "aporte": 1.0,
+   "area": "contenido",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 93.8,
+   "novedad": 0.75,
+   "venta": false
+  },
+  "q38_actividad_git": {
+   "aporte": 0.0,
+   "area": "fiabilidad",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 65.0,
+   "novedad": 1.0,
+   "venta": false
+  },
+  "q39_integridad_indexnow": {
+   "aporte": 0.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": false
+  },
+  "v01_brecha_palabras": {
+   "aporte": 1.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v02_landings_borrador": {
+   "aporte": 1.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 100.0,
+   "novedad": 1.0,
+   "venta": true
+  },
+  "v03_faq_schema": {
+   "aporte": 0.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v04_titulos_ctr": {
+   "aporte": 1.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 93.8,
+   "novedad": 0.75,
+   "venta": true
+  },
+  "v05_enlaces_sugeridos": {
+   "aporte": 1.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v06_pinterest_pines": {
+   "aporte": 1.0,
+   "area": "social",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v07_tiktok_guiones": {
+   "aporte": 1.0,
+   "area": "social",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v08_instagram_calendario": {
+   "aporte": 1.0,
+   "area": "social",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v09_youtube_titulos": {
+   "aporte": 1.0,
+   "area": "social",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v10_email_bienvenida": {
+   "aporte": 1.0,
+   "area": "email",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v11_email_reactivacion": {
+   "aporte": 1.0,
+   "area": "email",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v12_newsletter_semana": {
+   "aporte": 1.0,
+   "area": "email",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v13_lead_magnets": {
+   "aporte": 1.0,
+   "area": "email",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 93.8,
+   "novedad": 0.75,
+   "venta": true
+  },
+  "v14_cta_auditoria": {
+   "aporte": 1.0,
+   "area": "cro",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 93.8,
+   "novedad": 0.75,
+   "venta": true
+  },
+  "v15_embudo_mapa": {
+   "aporte": 0.0,
+   "area": "cro",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v16_cro_movil": {
+   "aporte": 1.0,
+   "area": "cro",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 93.8,
+   "novedad": 0.75,
+   "venta": true
+  },
+  "v17_afiliados_alianzas": {
+   "aporte": 1.0,
+   "area": "alianzas",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v18_foros_respuestas": {
+   "aporte": 0.0,
+   "area": "comunidad",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v19_marketplace_borradores": {
+   "aporte": 1.0,
+   "area": "marketplace",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v20_backlinks_directorios": {
+   "aporte": 1.0,
+   "area": "alianzas",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v21_notas_prensa": {
+   "aporte": 1.0,
+   "area": "alianzas",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v22_precios_propuesta": {
+   "aporte": 1.0,
+   "area": "precios",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v23_prueba_social": {
+   "aporte": 0.0,
+   "area": "cro",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v24_utm_enlaces": {
+   "aporte": 1.0,
+   "area": "social",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v25_clusters_contenido": {
+   "aporte": 0.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v26_calendario_estacional": {
+   "aporte": 1.0,
+   "area": "social",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v27_comparativas": {
+   "aporte": 1.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v28_preguntas_gente": {
+   "aporte": 1.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v29_b2b_alianzas": {
+   "aporte": 1.0,
+   "area": "alianzas",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v30_referidos": {
+   "aporte": 1.0,
+   "area": "email",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v31_metricas_ventas": {
+   "aporte": 0.0,
+   "area": "cro",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 40.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v32_og_social": {
+   "aporte": 0.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 58.8,
+   "novedad": 0.75,
+   "venta": true
+  },
+  "v33_imagenes_discover": {
+   "aporte": 1.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 93.8,
+   "novedad": 0.75,
+   "venta": true
+  },
+  "v34_schema_oportunidades": {
+   "aporte": 1.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v35_fragmento_destacado": {
+   "aporte": 1.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 75.0,
+   "novedad": 0.0,
+   "venta": true
+  },
+  "v36_intencion_cobertura": {
+   "aporte": 0.0,
+   "area": "seo",
+   "ejecuciones": 5,
+   "fiabilidad": 1.0,
+   "nota": 58.8,
+   "novedad": 0.75,
+   "venta": true
+  }
+ },
+ "peores": [
+  "v03_faq_schema",
+  "v15_embudo_mapa",
+  "v18_foros_respuestas",
+  "v23_prueba_social",
+  "v25_clusters_contenido"
+ ],
+ "sin_datos_suficientes": 77,
  "ventana": 30
 }

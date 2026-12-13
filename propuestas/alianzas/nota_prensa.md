@@ -1,12 +1,12 @@
 # Nota de prensa
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-12
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 **Costco Wholesale Corp /New (COST): intrinsic value estimate**
 
-Equity Intrinsic publica costco wholesale corp /new (cost): intrinsic value estimate (2026-12-12). COST intrinsic value estimate: $562.71 per share against a last close of $1,066.32, from 3 valuation methods and official SEC accounts. Information, not advice.
+Equity Intrinsic publica costco wholesale corp /new (cost): intrinsic value estimate (2026-12-12). COST intrinsic value estimate: $562.45 per share against a last close of $1,048.88, from 3 valuation methods and official SEC accounts. Information, not advice.
 
 Más: https://equityintrinsic.com/en/intrinsic-value/COST.html
 Contacto de prensa: contacto@equityintrinsic.com

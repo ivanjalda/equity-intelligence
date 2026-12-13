@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-12",
+ "fecha": "2026-12-13",
  "landings": [
   {
    "borrador": "13f-hedge-fund-holdings.html",
@@ -14,6 +14,21 @@
   {
    "borrador": "acciones-infravaloradas.html",
    "cobertura": 0.5,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "an-lisis-fundamental-para-principiantes.html",
+   "cobertura": 0.0,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "cartera-de-warren-buffett.html",
+   "cobertura": 0.0,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "compras-de-directivos-insiders.html",
+   "cobertura": 0.0,
    "estado": "pendiente"
   },
   {

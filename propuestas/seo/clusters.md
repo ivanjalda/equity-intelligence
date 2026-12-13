@@ -1,37 +1,37 @@
 # Grupos de contenido
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-12
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-13
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## intrinsic (545 páginas)
+## value (561 páginas)
 Eje sugerido: en/intrinsic-value/index.html
 
-## value (545 páginas)
+## intrinsic (561 páginas)
 Eje sugerido: en/intrinsic-value/index.html
 
-## valor (545 páginas)
+## intrínseco (561 páginas)
 Eje sugerido: valor-intrinseco/index.html
 
-## intrínseco (545 páginas)
+## valor (561 páginas)
 Eje sugerido: valor-intrinseco/index.html
 
-## estimate (544 páginas)
+## estimate (560 páginas)
 Eje sugerido: en/intrinsic-value/A.html
 
-## estimación (544 páginas)
+## estimación (560 páginas)
 Eje sugerido: valor-intrinseco/A.html
+
+## holdings (56 páginas)
+Eje sugerido: en/intrinsic-value/ALSN.html
 
 ## group (50 páginas)
 Eje sugerido: en/intrinsic-value/ACGL.html
 
-## holdings (50 páginas)
-Eje sugerido: en/intrinsic-value/BJ.html
-
-## international (38 páginas)
+## international (42 páginas)
 Eje sugerido: en/intrinsic-value/AIG.html
 
-## technologies (32 páginas)
+## technologies (36 páginas)
 Eje sugerido: en/intrinsic-value/A.html
 
 ## financial (32 páginas)
