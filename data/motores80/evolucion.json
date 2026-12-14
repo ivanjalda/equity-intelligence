@@ -1,62 +1,97 @@
 {
  "aceptadas": [],
- "estado": "8 propuestas",
- "fecha": "2026-12-13",
+ "estado": "13 propuestas",
+ "fecha": "2026-12-14",
  "huecos": [],
  "propuestas": [
   {
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q01_enlaces_internos_rotos",
+   "motor": "i04_migas_pan",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
   {
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q02_imagenes_alt",
+   "motor": "i09_mejor_hora_publicar",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
   {
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q04_titulos_duplicados",
+   "motor": "i14_pruebas_titulares",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
   {
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q06_canonical_hreflang",
+   "motor": "i15_formularios_cortos",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
   {
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q09_robots_noindex",
+   "motor": "i16_preguntas_objeciones",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
   {
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q11_imagenes_pesadas",
+   "motor": "i28_preguntas_comentarios",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
   {
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q13_ancho_completo",
+   "motor": "i31_carga_perezosa",
    "nota": 40.0,
    "tipo": "reemplazo"
   },
   {
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "q14_accesibilidad",
+   "motor": "i33_pruebas_formularios",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "i34_cookies_consentimiento",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "i35_contraste_colores",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "n04_friccion_pagina_pago",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "n05_bloque_siguiente_paso",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "n16_schema_organizacion",
    "nota": 40.0,
    "tipo": "reemplazo"
   }

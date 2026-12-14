@@ -1,6 +1,6 @@
 # Preguntas de los lectores
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-13
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Cada duda real es un artículo posible.
 

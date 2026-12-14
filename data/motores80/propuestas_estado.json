@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-13",
+ "fecha": "2026-12-14",
  "landings": [
   {
    "borrador": "13f-hedge-fund-holdings.html",
@@ -19,6 +19,11 @@
   {
    "borrador": "an-lisis-fundamental-para-principiantes.html",
    "cobertura": 0.0,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "calculadora-de-valor-intr-nseco.html",
+   "cobertura": 0.25,
    "estado": "pendiente"
   },
   {
@@ -62,12 +67,22 @@
    "estado": "pendiente"
   },
   {
+   "borrador": "how-to-calculate-intrinsic-value.html",
+   "cobertura": 0.67,
+   "estado": "pendiente"
+  },
+  {
    "borrador": "insider-buying-signals.html",
    "cobertura": 0.0,
    "estado": "pendiente"
   },
   {
    "borrador": "intrinsic-value-calculator.html",
+   "cobertura": 0.67,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "intrinsic-value-of-a-stock.html",
    "cobertura": 0.67,
    "estado": "pendiente"
   },

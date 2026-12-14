@@ -1,6 +1,6 @@
 # Grupos de Facebook
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-10
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Nada se publica solo; no inventamos grupos.
 

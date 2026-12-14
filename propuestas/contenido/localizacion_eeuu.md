@@ -1,6 +1,6 @@
 # Localización para EE. UU.
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-13
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-14
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Cambiar el texto a mano; los precios solo se proponen.
 
