@@ -1,7 +1,7 @@
 {
- "fecha": "2026-12-14",
- "hora": "13:57 UTC",
- "revisadas": 41,
+ "fecha": "2026-12-15",
+ "hora": "13:53 UTC",
+ "revisadas": 42,
  "arreglado": [
   "«Mesa de las Leyendas (Legends Table)» había fallado: la he vuelto a lanzar."
  ],
@@ -32,7 +32,8 @@
   "48678629876",
   "48906026041",
   "49037985802",
-  "49174934920"
+  "49174934920",
+  "49456170659"
  ],
  "resumen": "1 cosas por revisar"
 }
