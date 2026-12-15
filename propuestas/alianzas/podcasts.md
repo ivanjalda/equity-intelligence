@@ -1,6 +1,6 @@
 # Podcasts para invitados
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-10
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-15
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Nada se envía solo; verificar cada programa a mano.
 
@@ -13,11 +13,11 @@ Búsquedas para encontrar programas reales:
 - site:podcasts.apple.com margen de seguridad en inversión
 
 Temas de charla (con enlace a la página que los respalda):
-- Aprender a leer el análisis → https://equityintrinsic.com/aprender.html
-- Learn to read the analysis → https://equityintrinsic.com/en/learn.html
-- Cómo funciona → https://equityintrinsic.com/como-funciona.html
+- How it works → https://equityintrinsic.com/en/how-it-works.html
+- Privacy policy → https://equityintrinsic.com/en/privacy.html
+- Política de privacidad → https://equityintrinsic.com/privacidad.html
 
 Mensaje base:
-> Hola, soy del equipo de Equity Intrinsic (equityintrinsic.com). Preparamos contenido útil sobre Aprender a leer el análisis.  Si te encaja, te enviamos datos y ejemplos para tu audiencia. Sin compromiso.
+> Hi, I'm with the Equity Intrinsic team (equityintrinsic.com). We publish practical content on How it works.  Happy to share data and examples for your audience. No strings attached.
 
 Aviso en la charla: Contenido educativo; no es asesoramiento financiero. Invertir implica riesgo, incluida la pérdida del capital, y los resultados pasados no garantizan resultados futuros.

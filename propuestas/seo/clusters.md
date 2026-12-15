@@ -1,6 +1,6 @@
 # Grupos de contenido
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-14
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-15
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -10,10 +10,10 @@ Eje sugerido: en/intrinsic-value/index.html
 ## intrinsic (561 páginas)
 Eje sugerido: en/intrinsic-value/index.html
 
-## valor (561 páginas)
+## intrínseco (561 páginas)
 Eje sugerido: valor-intrinseco/index.html
 
-## intrínseco (561 páginas)
+## valor (561 páginas)
 Eje sugerido: valor-intrinseco/index.html
 
 ## estimate (560 páginas)

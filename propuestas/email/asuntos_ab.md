@@ -1,6 +1,6 @@
 # Asuntos A/B
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-14
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-15
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo se anota un ganador con aperturas reales; nunca se envía nada desde aquí.
 

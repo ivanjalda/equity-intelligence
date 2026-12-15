@@ -1,6 +1,6 @@
 # Seguimiento de propuestas de páginas
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-14
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-15
 
 > PROPUESTA: nada de esto se publica ni se envía solo. No se borra nada solo; el director decide.
 
@@ -22,6 +22,7 @@
 - intrinsic-value-calculator.html: pendiente (cobertura 67 %)
 - intrinsic-value-of-a-stock.html: pendiente (cobertura 67 %)
 - margen-de-seguridad-en-inversi-n.html: pendiente (cobertura 67 %)
+- margin-of-safety-investing.html: pendiente (cobertura 67 %)
 - undervalued-stocks.html: pendiente (cobertura 50 %)
 - valor-intr-nseco-de-una-acci-n.html: pendiente (cobertura 25 %)
 - valoraci-n-por-flujos-de-caja-descontados.html: pendiente (cobertura 0 %)

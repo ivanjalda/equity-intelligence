@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-14",
+ "fecha": "2026-12-15",
  "landings": [
   {
    "borrador": "13f-hedge-fund-holdings.html",
@@ -88,6 +88,11 @@
   },
   {
    "borrador": "margen-de-seguridad-en-inversi-n.html",
+   "cobertura": 0.67,
+   "estado": "pendiente"
+  },
+  {
+   "borrador": "margin-of-safety-investing.html",
    "cobertura": 0.67,
    "estado": "pendiente"
   },
