@@ -1,0 +1,11 @@
+{
+ "demanda_mas_vista": [],
+ "estado": "sin datos suficientes",
+ "generado": "2026-12-15T05:15:15+00:00",
+ "metodo": "media de las últimas semanas + tendencia (4 o más semanas); rango = mínimo y máximo reales",
+ "minimo_necesario": 3,
+ "negocio": "Equity Intrinsic",
+ "predicciones": {},
+ "semana_prevista": "2026-W52",
+ "semanas_reales_disponibles": 0
+}

@@ -1,0 +1,99 @@
+{
+ "fuentes": {
+  "https://finbox.com": {
+   "estado": "leida",
+   "portada": {
+    "descripcion": "",
+    "h1": [],
+    "titulo": "The Complete Toolbox For Investors | finbox.com"
+   },
+   "secciones_top": [],
+   "urls_en_sitemap": 0
+  },
+  "https://simplywall.st": {
+   "estado": "leida",
+   "portada": {
+    "descripcion": "All-in-one platform to improve your portfolios, speed up research and find winning stocks.",
+    "h1": [
+     "Welcome to your Portfolio Command Center."
+    ],
+    "titulo": "Free Portfolio Tracker, Stock Insights and Community - Simply Wall St"
+   },
+   "secciones_top": [
+    [
+     "stocks",
+     843
+    ]
+   ],
+   "urls_en_sitemap": 843
+  },
+  "https://valueinvesting.io": {
+   "estado": "leida",
+   "portada": {
+    "descripcion": "ValueInvesting.io is the ultimate valuation platform with a world-class value investing screener. We provide accurate intrinsic value for global stocks using DC",
+    "h1": [
+     "Comprehensive Value Investing Platform"
+    ],
+    "titulo": "Comprehensive Value Investing Platform | ValueInvesting.io"
+   },
+   "secciones_top": [
+    [
+     "adbe",
+     7
+    ],
+    [
+     "amcr",
+     7
+    ],
+    [
+     "rcel",
+     7
+    ],
+    [
+     "calx",
+     7
+    ],
+    [
+     "amrc",
+     7
+    ],
+    [
+     "aosl",
+     7
+    ],
+    [
+     "bah",
+     7
+    ],
+    [
+     "cdxs",
+     7
+    ],
+    [
+     "cmre",
+     7
+    ],
+    [
+     "crmd",
+     7
+    ],
+    [
+     "env",
+     7
+    ],
+    [
+     "lmnr",
+     7
+    ]
+   ],
+   "urls_en_sitemap": 67099
+  },
+  "https://www.gurufocus.com": {
+   "estado": "robots.txt no permite mirar"
+  }
+ },
+ "generado": "2026-12-15T05:15:15+00:00",
+ "ideas_secciones_que_nos_faltan": [],
+ "negocio": "Equity Intrinsic",
+ "nota": "Solo estructura pública (sitemap y portada). No se copia contenido."
+}
