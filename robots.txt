@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://equityintrinsic.com/sitemap.xml
+Sitemap: https://equityintrinsic.com/sitemap-c16.xml

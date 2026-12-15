@@ -1,0 +1,23 @@
+# Equity Intrinsic
+
+> Análisis gratuito del valor intrínseco de acciones de EE. UU.: tres métodos de valoración, margen de seguridad, salud financiera, grandes fondos e historial público de aciertos.
+
+Equity Intrinsic (https://equityintrinsic.com/) is a website of Community16 LLC, available in Spanish and English.
+
+## Main pages
+- [Equity Intrinsic | Valor intrínseco y plazos de inversión](https://equityintrinsic.com/)
+- [Aprender a leer el análisis | Equity Intrinsic](https://equityintrinsic.com/aprender.html)
+- [Cómo funciona | Equity Intrinsic](https://equityintrinsic.com/como-funciona.html)
+- [Equity Intrinsic | Intrinsic value and investment horizons for U.S. stocks](https://equityintrinsic.com/en/)
+- [La Mesa de las Leyendas: 13 métodos de grandes inversores aplicados a una acción | Equity Intrinsic](https://equityintrinsic.com/mesa-de-las-leyendas/)
+- [Aviso de riesgo | Equity Intrinsic](https://equityintrinsic.com/riesgo.html)
+- [Valor intrínseco de 500 acciones de EE. UU. | Equity Intrinsic](https://equityintrinsic.com/valor-intrinseco/)
+- [Intrinsic value of 500 U.S. stocks | Equity Intrinsic](https://equityintrinsic.com/en/intrinsic-value/)
+- [The Legends Table: 13 famous investing methods applied to one stock | Equity Intrinsic](https://equityintrinsic.com/en/legends-table/)
+
+## Site map
+- [XML sitemap](https://equityintrinsic.com/sitemap.xml)
+
+## Optional
+- [Aviso legal | Equity Intrinsic](https://equityintrinsic.com/aviso-legal.html)
+- [Política de privacidad | Equity Intrinsic](https://equityintrinsic.com/privacidad.html)
