@@ -3,6 +3,12 @@ name: Motor Equity Intelligence
 on:
   schedule:
     - cron: "30 6 * * 2-6"   # martes a sábado de madrugada (el plan gratuito da el cierre del día anterior)
+    # Horarios de respaldo: GitHub retrasa a veces el de las 06:30 más de 15 horas (12/12 corrió a las 22:37 y el
+    # del martes 15/12 a las 20:15 aún no había salido), y la web se quedaba con el cierre del 11/12. Si el cierre
+    # que toca ya está guardado, la pasada se salta entera; si se repite el mismo día, no repite avisos de Telegram.
+    - cron: "13 1 * * 2-6"
+    - cron: "47 11 * * 2-6"
+    - cron: "19 16 * * 2-6"
   workflow_dispatch:          # permite ejecutarlo a mano
 
 permissions:
@@ -18,36 +24,62 @@ jobs:
     timeout-minutes: 180
     steps:
       - uses: actions/checkout@v4
+      - name: ¿Ya está el último cierre?
+        id: guard
+        run: |
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import json, datetime, os
+          hoy = datetime.datetime.now(datetime.timezone.utc).date()
+          prev = hoy - datetime.timedelta(days=1)
+          while prev.weekday() >= 5:          # sábado o domingo: el último día de bolsa es el viernes
+              prev -= datetime.timedelta(days=1)
+          try:
+              upd = json.load(open("data/valuations.json")).get("updated", "")
+              d = json.load(open("data/market-data.json")).get("SPY", {}).get("d", "")
+          except Exception:
+              upd, d = "", ""
+          manual = os.environ.get("EVENTO") == "workflow_dispatch"
+          print("saltar=" + ("1" if (not manual and d >= prev.isoformat()) else "0"))
+          print("repetido=" + ("1" if upd == hoy.isoformat() else "0"))
+          PY
+          cat "$GITHUB_OUTPUT"
+        env:
+          EVENTO: ${{ github.event_name }}
       - uses: actions/setup-python@v5
+        if: steps.guard.outputs.saltar != '1'
         with:
           python-version: "3.12"
       - name: Lista principal (valoraciones, gráficos y aviso)
+        if: steps.guard.outputs.saltar != '1'
         env:
           SEC_USER_AGENT: "EquityIntelligence contacto@equityintrinsic.com"
           POLYGON_KEY: ${{ secrets.POLYGON_KEY }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ steps.guard.outputs.repetido != '1' && secrets.TELEGRAM_BOT_TOKEN || '' }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_CHAT_ID_EN: ${{ secrets.TELEGRAM_CHAT_ID_EN }}
         run: python scripts/engine.py
       - name: Mercado amplio (miles de acciones)
+        if: steps.guard.outputs.saltar != '1'
         continue-on-error: true
         env:
           SEC_USER_AGENT: "EquityIntelligence contacto@equityintrinsic.com"
           POLYGON_KEY: ${{ secrets.POLYGON_KEY }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ steps.guard.outputs.repetido != '1' && secrets.TELEGRAM_BOT_TOKEN || '' }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_CHAT_ID_EN: ${{ secrets.TELEGRAM_CHAT_ID_EN }}
         run: python scripts/broad.py daily
       - name: Bonos, índices y materias primas
+        if: steps.guard.outputs.saltar != '1'
         continue-on-error: true
         env:
           SEC_USER_AGENT: "EquityIntelligence contacto@equityintrinsic.com"
           FRED_API_KEY: ${{ secrets.FRED_API_KEY }}
-          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_BOT_TOKEN: ${{ steps.guard.outputs.repetido != '1' && secrets.TELEGRAM_BOT_TOKEN || '' }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           TELEGRAM_CHAT_ID_EN: ${{ secrets.TELEGRAM_CHAT_ID_EN }}
         run: python scripts/macro.py
       - name: Guardar resultados
+        if: steps.guard.outputs.saltar != '1'
         run: |
           git config user.name "equity-bot"
           git config user.email "equity-bot@users.noreply.github.com"

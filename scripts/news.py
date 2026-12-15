@@ -14,10 +14,12 @@ NOW = datetime.now(timezone.utc)
 PHOTO = set()  # medios con foto: los que llevan |foto al final de su línea en noticias-fuentes.txt
 MAX_PER_FEED, MAX_AGE_DAYS, MAX_TOTAL = 12, 3, 80
 
-# Titulares que no son de mercado: cartas de consultorio personal («I'm 55 and...», «My husband's family...»)
+# Titulares que no son de mercado: cartas de consultorio personal («I'm 55 and...», «My husband's family...», «My late mother...»)
 # y salud (COVID, variantes). Algunos medios los meten en su portada RSS; en una web de inversión restan seriedad.
 FUERA_DE_TEMA = re.compile(
-    r"^(i['’]m \d|i am \d|we['’]re \d|my (husband|wife|partner|mother|father|mom|dad|son|daughter|sister|brother|family|boyfriend|girlfriend|fianc)|"
+    # puede empezar con una cita: «‘I’m so stressed’: My wife wants…», «‘We’ll never run out of money’: My husband and I…»
+    r"^(?:[‘“'\"].{1,80}?[’”'\"]:\s*)?"
+    r"(i['’]m \d|i am \d|we['’]re \d|my (?:late |ex-?|elderly |adult )?(husband|wife|partner|mother|father|mom|dad|son|daughter|sister|brother|family|boyfriend|girlfriend|fianc|parents|grandmother|grandfather|stepmother|stepfather)|"
     r"our (son|daughter|family|parents)|tengo \d+ años|mi (marido|mujer|esposa|esposo|madre|padre|hijo|hija|familia|suegr))"
     r"|\b(covid|coronavirus|measles|bird flu|h5n1|ghosted|in-laws|stepson|stepdaughter|sarampi[oó]n|gripe aviar)\b",
     re.I,
