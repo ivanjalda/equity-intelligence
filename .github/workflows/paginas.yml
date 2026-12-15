@@ -3,6 +3,9 @@ name: Páginas de búsqueda por empresa
 on:
   schedule:
     - cron: "10 8 * * 1-6"  # cada día laborable tras el motor (06:30 UTC): el «último cierre» de las 1.002 páginas no se queda una semana atrasado
+  workflow_run:            # y justo después de cada pasada del motor, por si GitHub lo retrasa
+    workflows: ["Motor Equity Intelligence"]
+    types: [completed]
   workflow_dispatch:
 
 permissions:
@@ -14,6 +17,7 @@ concurrency:
 
 jobs:
   paginas:
+    if: github.event_name != 'workflow_run' || github.event.workflow_run.conclusion == 'success'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
