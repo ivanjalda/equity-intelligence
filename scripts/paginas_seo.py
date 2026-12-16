@@ -138,6 +138,37 @@ def jsonld(en, nombre, t, url, desc):
     return '<script type="application/ld+json">' + json.dumps(d, ensure_ascii=False) + "</script>\n"
 
 
+PARES = {}  # empresas con ficha propia: ticker -> (nombre, calc); se rellena antes de escribir las páginas
+
+
+def parecidas(t, en):
+    """Hasta 6 empresas del mismo sector según el código SIC oficial de la SEC (primero el mismo código,
+    luego el mismo grupo de 2 cifras), solo entre las que tienen ficha. Datos reales; nada inventado."""
+    sic = str((ITEMS.get(t) or {}).get("sic") or "")
+    if len(sic) < 2:
+        return ""
+    vol = lambda x: (M.get(x, {}).get("c") or 0) * (M.get(x, {}).get("v") or 0)
+    mismo = sorted([x for x in PARES if x != t and str((ITEMS.get(x) or {}).get("sic") or "") == sic], key=vol, reverse=True)
+    grupo = sorted([x for x in PARES if x != t and x not in mismo and str((ITEMS.get(x) or {}).get("sic") or "")[:2] == sic[:2]], key=vol, reverse=True)
+    sel = (mismo + grupo)[:6]
+    if len(sel) < 2:
+        return ""
+    pre = "/en/intrinsic-value/" if en else "/valor-intrinseco/"
+    li = ""
+    for x in sel:
+        nom, c = PARES[x]
+        et = VER.get(c["verdict"], ("-", "-"))[1 if en else 0]
+        mg = ""
+        if c.get("mg") is not None and c["mg"] >= 0:
+            mg = (f" · margin {c['mg']:.0f}%" if en else f" · margen {c['mg']:.0f} %")
+        li += f'<li><a href="{pre}{x}.html">{html.escape(nom)} ({x})</a> <span class="sm">{html.escape(et)}{mg}</span></li>\n'
+    if en:
+        return (f'<h2>Similar companies</h2>\n<p class="sm">Same industry group as {html.escape(t)} (official SEC SIC code {html.escape(sic)}). '
+                f'Compare their estimates before deciding.</p>\n<ul class="pares">\n{li}</ul>\n')
+    return (f'<h2>Empresas parecidas</h2>\n<p class="sm">Mismo sector que {html.escape(t)} (código SIC oficial de la SEC {html.escape(sic)}). '
+            f'Compara sus estimaciones antes de decidir.</p>\n<ul class="pares">\n{li}</ul>\n')
+
+
 def pagina(t, c, en):
     v = c["v"]; p = c["p"]; nom = v.get("name") or t
     ver = VER.get(c["verdict"], ("Sin etiqueta", "No label"))[0 if not en else 1]
@@ -203,6 +234,7 @@ def pagina(t, c, en):
     if v.get("review"):
         o += (f"<p>Next scheduled review: {html.escape(v['review'])}.</p>\n" if en else f"<p>Próxima revisión prevista: {html.escape(v['review'])}.</p>\n")
     qt = urllib.parse.quote(t)
+    o += parecidas(t, en)
     if en:
         o += f'''<h2>How to read this</h2>
 <p>Intrinsic value is an estimate of what a business is worth from its own numbers, not from its daily price. We combine several methods because each has blind spots, and we show the spread so you can see how much they disagree. Our data comes from official SEC filings and market prices; it can be wrong or out of date. This page is general information, not personalized financial advice, and it does not promise any return.</p>
@@ -278,6 +310,7 @@ for t, v in ITEMS.items():
 extra.sort(reverse=True)
 for _, t, nom, c in extra[:450]:
     filas.append((t, nom, c))
+PARES.update({t: (nom, c) for t, nom, c in filas})
 (raiz / "valor-intrinseco").mkdir(exist_ok=True)
 (raiz / "en/intrinsic-value").mkdir(parents=True, exist_ok=True)
 urls = []
