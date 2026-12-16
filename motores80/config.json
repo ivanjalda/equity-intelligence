@@ -44,7 +44,8 @@
   "#planes",
   "premium",
   "cuentas",
-  "aprender.html"
+  "?planes=1",
+  "cuenta=crear"
  ],
  "correo_marca": "contacto@equityintrinsic.com",
  "correos_prohibidos": [
