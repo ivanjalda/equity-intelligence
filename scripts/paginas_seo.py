@@ -31,7 +31,7 @@ MET = [("dcf", "Flujo de caja descontado", "Discounted cash flow"), ("graham", "
 VER = {"COMPRAR": ("Oportunidad según el modelo", "Opportunity per the model"),
        "REVISAR": ("Barata, pero con datos por revisar", "Cheap, but data to review"),
        "ESPERAR": ("Mejor esperar", "Better to wait"), "CARO": ("Cara ahora", "Expensive right now")}
-SALUD = {"Sólida": "Strong", "Media": "Fair", "Frágil": "Weak"}
+SALUD = {"Sólida": "Strong", "Aceptable": "Acceptable", "Media": "Fair", "Frágil": "Weak"}
 
 
 def calc(t):
@@ -242,7 +242,7 @@ def pagina(t, c, en):
 <p>Free account: verdict and estimated value of every company, markets, news and up to 5 favorites.</p>
 <p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/?t={qt}">See the full analysis of {html.escape(t)}</a></p>
 <p class="sm">Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a> · <a href="/en/how-it-works.html">How it works</a></p></div>
-<p><a href="/en/intrinsic-value/">All companies</a> · <a href="{ruta_es}">Ver en español</a></p>
+<p><a href="/en/intrinsic-value/">All companies</a> · <a href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a> · <a href="{ruta_es}">Ver en español</a></p>
 '''
     else:
         o += f'''<h2>Cómo leer esto</h2>
@@ -251,7 +251,7 @@ def pagina(t, c, en):
 <p>Cuenta gratis: veredicto y valor estimado de cada empresa, mercados, noticias y hasta 5 favoritas.</p>
 <p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/?t={qt}">Ver el análisis completo de {html.escape(t)}</a></p>
 <p class="sm">Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a> · <a href="/como-funciona.html">Cómo funciona</a></p></div>
-<p><a href="/valor-intrinseco/">Todas las empresas</a> · <a href="{ruta_en}">View in English</a></p>
+<p><a href="/valor-intrinseco/">Todas las empresas</a> · <a href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a> · <a href="{ruta_en}">View in English</a></p>
 '''
     o += pie(en)
     return o
@@ -267,6 +267,8 @@ def indice(en, filas):
     o += f"<h1>{'Intrinsic value of U.S. stocks' if en else 'Valor intrínseco de acciones de EE. UU.'}</h1>\n"
     o += ("<p>Pick a company to see its estimate, the methods behind it and its financial health. Updated with each daily and weekly data run.</p>\n" if en else
           "<p>Elige una empresa para ver su estimación, los métodos que la forman y su salud financiera. Se actualiza con cada cálculo diario y semanal.</p>\n")
+    o += ('<p><a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">See today\'s undervalued stocks</a></p>\n' if en else
+          '<p><a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Ver las acciones infravaloradas de hoy</a></p>\n')
     o += '<table class="tb"><tr><th>' + ("Company" if en else "Empresa") + "</th><th>" + ("Last close" if en else "Último cierre") + "</th><th>" + ("Model label" if en else "Etiqueta del modelo") + "</th></tr>\n"
     for t, nom, c in filas:
         pre = f"/en/intrinsic-value/{t}.html" if en else f"/valor-intrinseco/{t}.html"
@@ -286,6 +288,77 @@ def indice(en, filas):
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": "Equity Intrinsic", "item": SITIO + ("/en/" if en else "/")},
             {"@type": "ListItem", "position": 2, "name": "Intrinsic value" if en else "Valor intrínseco", "item": SITIO + canon}]}]}
+    o = o.replace("</head>", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n</head>", 1)
+    return o
+
+
+def infravaloradas(en, filas):
+    """Lista de hoy de las empresas que el modelo marca como «Oportunidad según el modelo» (margen de seguridad >= 25 %,
+    salud no frágil, fiabilidad de datos no baja), con sus cifras reales. Información, no recomendación."""
+    ruta_es, ruta_en = "/valor-intrinseco/acciones-infravaloradas.html", "/en/intrinsic-value/undervalued-stocks.html"
+    canon = ruta_en if en else ruta_es
+    sel = [(t, nom, c) for t, nom, c in filas if c["verdict"] == "COMPRAR" and c["iv"] and c["mg"] is not None]
+    sel.sort(key=lambda x: -x[2]["mg"])
+    fechas = sorted({M.get(t, {}).get("d", "") for t, _, _ in filas if M.get(t, {}).get("d")})
+    fecha = fechas[-1] if fechas else HOY
+    N, T = len(sel), len(filas)
+    if en:
+        titulo = f"Undervalued U.S. stocks today: {N} below intrinsic value | Equity Intrinsic"
+        desc = f"{N} of {T} U.S. stocks close at least 25% below their estimated intrinsic value (close of {fecha}), from official SEC accounts. Margin of safety and financial health for each. Information, not advice."
+        h1 = "Undervalued U.S. stocks by intrinsic value"
+    else:
+        titulo = f"Acciones infravaloradas de EE. UU. hoy: {N} por debajo de su valor intrínseco | Equity Intrinsic"
+        desc = f"{N} de {T} acciones de EE. UU. cierran al menos un 25 % por debajo de su valor intrínseco estimado (cierre del {fecha}), con cuentas oficiales de la SEC. Margen de seguridad y salud financiera de cada una. Información, no asesoramiento."
+        h1 = "Acciones infravaloradas de EE. UU. según su valor intrínseco"
+    o = cabecera(en, titulo, desc, canon, ruta_es, ruta_en)
+    o += f"<h1>{html.escape(h1)}</h1>\n"
+    if en:
+        o += f"<p><b>{N}</b> of the <b>{T}</b> U.S. companies we follow close at least 25% below our intrinsic value estimate, and their financial health is not rated weak. Last close: <b>{fecha}</b>. This is a screen from a simplified model built on official SEC filings, not a recommendation to buy.</p>\n"
+        o += '<div class="planbox"><h2>Get this list free every day</h2><p>Free account: verdict and estimated value of every company, markets, news and up to 5 favorites.</p><p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/">Open the full analysis</a></p><p class="sm">Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a></p></div>\n'
+        o += '<table class="tb"><tr><th>Company</th><th>Last close</th><th>Estimate per share</th><th>Margin of safety</th><th>Financial health</th></tr>\n'
+    else:
+        o += f"<p><b>{N}</b> de las <b>{T}</b> empresas de EE. UU. que seguimos cierran al menos un 25 % por debajo de nuestra estimación de valor intrínseco, y su salud financiera no está calificada como frágil. Último cierre: <b>{fecha}</b>. Es un filtro de un modelo simplificado con cuentas oficiales de la SEC, no una recomendación de compra.</p>\n"
+        o += '<div class="planbox"><h2>Recibe esta lista gratis cada día</h2><p>Cuenta gratis: veredicto y valor estimado de cada empresa, mercados, noticias y hasta 5 favoritas.</p><p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/">Abrir el análisis completo</a></p><p class="sm">Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a></p></div>\n'
+        o += '<table class="tb"><tr><th>Empresa</th><th>Último cierre</th><th>Estimación por acción</th><th>Margen de seguridad</th><th>Salud financiera</th></tr>\n'
+    for t, nom, c in sel:
+        pre = f"/en/intrinsic-value/{t}.html" if en else f"/valor-intrinseco/{t}.html"
+        sal = c["v"].get("health") or ""
+        sal = (SALUD.get(sal, sal) if en else sal) or "-"
+        if en:
+            o += f'<tr><td><a href="{pre}">{html.escape(nom)} ({t})</a></td><td>${n(c["p"], True)}</td><td>${n(c["iv"], True)}</td><td>{c["mg"]:.0f}%</td><td>{html.escape(sal)}</td></tr>\n'
+        else:
+            o += f'<tr><td><a href="{pre}">{html.escape(nom)} ({t})</a></td><td>{n(c["p"], False)} $</td><td>{n(c["iv"], False)} $</td><td>{c["mg"]:.0f} %</td><td>{html.escape(sal)}</td></tr>\n'
+    o += "</table>\n"
+    if en:
+        faq = [("What is an undervalued stock?", "A stock whose market price is below an estimate of what the business is worth from its own numbers (its intrinsic value). The gap between the two is the margin of safety."),
+               ("How is this list chosen?", "We average several valuation methods (discounted cash flow, peer multiples and others when the data allows) from official SEC filings. A company enters when its last close is at least 25% below that average, its financial health is not rated weak and its data reliability is not low."),
+               ("How often is it updated?", "Every trading day, after the market close data run. The date of the last close is shown at the top."),
+               ("Is this a recommendation to buy?", "No. It is general information from a simplified model. A low price can reflect real problems the model does not see, and estimates can be wrong or out of date. Investing involves the risk of losing money.")]
+        o += "<h2>How to read this list</h2>\n<p>A big margin of safety is a reason to look closer, not a reason to buy: a cheap price can reflect real problems (a value trap). Open each company to see the methods behind its estimate, how much they disagree, its scenarios and its next scheduled review.</p>\n<h2>Frequently asked questions</h2>\n"
+    else:
+        faq = [("¿Qué es una acción infravalorada?", "Una acción cuyo precio de mercado está por debajo de una estimación de lo que vale el negocio por sus propias cifras (su valor intrínseco). La distancia entre ambos es el margen de seguridad."),
+               ("¿Cómo se elige esta lista?", "Hacemos la media de varios métodos de valoración (flujo de caja descontado, múltiplos de empresas parecidas y otros cuando los datos lo permiten) con las cuentas oficiales de la SEC. Una empresa entra cuando su último cierre está al menos un 25 % por debajo de esa media, su salud financiera no está calificada como frágil y la fiabilidad de sus datos no es baja."),
+               ("¿Cada cuánto se actualiza?", "Cada día de mercado, después del cálculo con los precios de cierre. Arriba se indica la fecha del último cierre."),
+               ("¿Es una recomendación de compra?", "No. Es información general de un modelo simplificado. Un precio bajo puede reflejar problemas reales que el modelo no ve, y las estimaciones pueden ser erróneas o estar desfasadas. Invertir conlleva riesgo de perder dinero.")]
+        o += "<h2>Cómo leer esta lista</h2>\n<p>Un margen de seguridad grande es un motivo para mirar más de cerca, no para comprar: un precio barato puede reflejar problemas reales (una trampa de valor). Abre cada empresa para ver los métodos de su estimación, cuánto discrepan, sus escenarios y su próxima revisión.</p>\n<h2>Preguntas frecuentes</h2>\n"
+    for q, a in faq:
+        o += f"<h3>{html.escape(q)}</h3>\n<p>{html.escape(a)}</p>\n"
+    if en:
+        o += f'<p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/intrinsic-value/">All {T} companies</a></p>\n<p><a href="{ruta_es}">Ver en español</a></p>\n'
+    else:
+        o += f'<p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/valor-intrinseco/">Las {T} empresas</a></p>\n<p><a href="{ruta_en}">View in English</a></p>\n'
+    o += pie(en)
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "CollectionPage", "name": titulo, "url": SITIO + canon, "description": desc, "inLanguage": "en" if en else "es", "dateModified": HOY,
+         "publisher": {"@type": "Organization", "name": "Equity Intrinsic", "url": SITIO + "/", "parentOrganization": {"@type": "Organization", "name": "Community16 LLC"}},
+         "mainEntity": {"@type": "ItemList", "numberOfItems": N, "itemListElement": [
+             {"@type": "ListItem", "position": i + 1, "name": f"{nom} ({t})", "url": SITIO + (f"/en/intrinsic-value/{t}.html" if en else f"/valor-intrinseco/{t}.html")}
+             for i, (t, nom, c) in enumerate(sel)]}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Equity Intrinsic", "item": SITIO + ("/en/" if en else "/")},
+            {"@type": "ListItem", "position": 2, "name": "Intrinsic value" if en else "Valor intrínseco", "item": SITIO + ("/en/intrinsic-value/" if en else "/valor-intrinseco/")},
+            {"@type": "ListItem", "position": 3, "name": h1, "item": SITIO + canon}]},
+        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]}
     o = o.replace("</head>", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n</head>", 1)
     return o
 
@@ -320,7 +393,9 @@ for t, nom, c in filas:
     urls += [f"/valor-intrinseco/{t}.html", f"/en/intrinsic-value/{t}.html"]
 (raiz / "valor-intrinseco/index.html").write_text(indice(False, filas), encoding="utf-8")
 (raiz / "en/intrinsic-value/index.html").write_text(indice(True, filas), encoding="utf-8")
-urls = ["/valor-intrinseco/", "/en/intrinsic-value/"] + urls
+(raiz / "valor-intrinseco/acciones-infravaloradas.html").write_text(infravaloradas(False, filas), encoding="utf-8")
+(raiz / "en/intrinsic-value/undervalued-stocks.html").write_text(infravaloradas(True, filas), encoding="utf-8")
+urls = ["/valor-intrinseco/", "/en/intrinsic-value/", "/valor-intrinseco/acciones-infravaloradas.html", "/en/intrinsic-value/undervalued-stocks.html"] + urls
 
 # mapa del sitio: se quitan las líneas generadas antes y se ponen las de hoy
 sm = raiz / "sitemap.xml"
