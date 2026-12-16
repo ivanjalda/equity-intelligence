@@ -2,14 +2,14 @@
  "cambios_en_vivo": [],
  "director": "ALTAIR",
  "equipo": "Atalaya",
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "firma": "— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR)",
  "motores": {
   "i01_enlaces_ancla_variados": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 20,
-   "ms": 4,
+   "ms": 5,
    "resumen": "12 anclas genéricas y 8 anclas repetidas en exceso"
   },
   "i04_migas_pan": {
@@ -23,14 +23,14 @@
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 140,
-   "ms": 849,
+   "ms": 919,
    "resumen": "140 combinaciones sin cubrir de 140"
   },
   "i06_resumen_tabla_contenido": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 2,
-   "ms": 2,
+   "ms": 3,
    "resumen": "2 páginas largas sin índice"
   },
   "i07_carruseles_cuadro": {
@@ -51,42 +51,42 @@
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 5,
+   "ms": 7,
    "resumen": "sin datos de rendimiento aún (0 medidas): se registran las horas publicadas"
   },
   "i10_reciclar_contenido": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 20,
-   "resumen": "0 publicaciones listas para reciclar de 16"
+   "ms": 22,
+   "resumen": "0 publicaciones listas para reciclar de 17"
   },
   "i11_asuntos_ab": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 5,
+   "ms": 4,
    "resumen": "0 pruebas nuevas; 12 en registro"
   },
   "i12_segmentos_intereses": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 5,
-   "ms": 5,
+   "ms": 3,
    "resumen": "5 segmentos propuestos"
   },
   "i13_secuencia_premium": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 4,
-   "ms": 4,
+   "ms": 3,
    "resumen": "secuencia de 4 correos preparada"
   },
   "i14_pruebas_titulares": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 4,
+   "ms": 5,
    "resumen": "0 pruebas de titular en registro"
   },
   "i15_formularios_cortos": {
@@ -100,63 +100,21 @@
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 161,
+   "ms": 188,
    "resumen": "0 objeciones sin responder de 7"
   },
   "i17_garantia_visible": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 7,
-   "ms": 3,
+   "ms": 50,
    "resumen": "7 páginas con botón de conversión sin garantía ni condiciones cerca (7 botones)"
-  },
-  "i18_podcasts_invitado": {
-   "acciones": 1,
-   "estado": "ok",
-   "hallazgos": 3,
-   "ms": 4,
-   "resumen": "3 temas de charla y 6 búsquedas"
-  },
-  "i19_guest_posts": {
-   "acciones": 1,
-   "estado": "ok",
-   "hallazgos": 4,
-   "ms": 3,
-   "resumen": "4 temas de artículo de invitado"
-  },
-  "i21_preguntas_quora": {
-   "acciones": 1,
-   "estado": "ok",
-   "hallazgos": 6,
-   "ms": 4,
-   "resumen": "6 temas de Quora preparados"
-  },
-  "i23_guia_pdf_gumroad": {
-   "acciones": 1,
-   "estado": "ok",
-   "hallazgos": 1,
-   "ms": 5,
-   "resumen": "ficha de guía PDF preparada (sin generar el PDF)"
-  },
-  "i25_anual_vs_mensual": {
-   "acciones": 1,
-   "estado": "ok",
-   "hallazgos": 1,
-   "ms": 2,
-   "resumen": "plan anual calculado para 1 planes"
-  },
-  "i27_actualizar_cifras": {
-   "acciones": 0,
-   "estado": "ok",
-   "hallazgos": 0,
-   "ms": 3,
-   "resumen": "0 páginas con años anteriores a 2025"
   },
   "i28_preguntas_comentarios": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 526,
+   "ms": 767,
    "resumen": "sin dudas recibidas aún"
   },
   "i29_resumen_en_una_linea": {
@@ -170,7 +128,7 @@
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 1,
-   "ms": 35,
+   "ms": 36,
    "resumen": "1 imágenes pesadas; 0 convertidas hoy (0 KB menos)"
   },
   "i31_carga_perezosa": {
@@ -184,98 +142,77 @@
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 4,
+   "ms": 5,
    "resumen": "0 destinos probados, 0 caídos; 0 con formulario por JavaScript"
   },
   "i34_cookies_consentimiento": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 27,
+   "ms": 31,
    "resumen": "0 páginas con seguimiento sin consentimiento"
   },
   "i35_contraste_colores": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 7,
+   "ms": 9,
    "resumen": "0 reglas CSS con contraste bajo de 0"
   },
   "i36_calidad_borradores": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 1,
-   "ms": 360,
+   "ms": 394,
    "resumen": "1 borradores a revisar"
   },
   "i37_motores_sin_uso": {
    "acciones": 1,
    "estado": "ok",
-   "hallazgos": 49,
+   "hallazgos": 77,
    "ms": 1,
-   "resumen": "31 motores mudos; 18 carpetas de propuestas sin mención"
+   "resumen": "60 motores mudos; 17 carpetas de propuestas sin mención"
   },
   "n01_cta_texto_generico": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 1,
-   "ms": 5,
+   "ms": 6,
    "resumen": "1 páginas con botón de conversión genérico"
   },
   "n02_cta_mitad_pagina": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 2,
-   "ms": 4,
+   "ms": 3,
    "resumen": "2 páginas largas con poca llamada a la acción"
   },
   "n04_friccion_pagina_pago": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 4,
+   "ms": 9,
    "resumen": "1 páginas de conversión puntuadas; 0 por debajo de 80"
   },
   "n05_bloque_siguiente_paso": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 5,
+   "ms": 2,
    "resumen": "0 guías con bloque de siguiente paso listo"
-  },
-  "n06_pagina_gracias": {
-   "acciones": 1,
-   "estado": "ok",
-   "hallazgos": 1,
-   "ms": 5,
-   "resumen": "sin página de gracias: borrador creado"
-  },
-  "n07_pagina_404_util": {
-   "acciones": 1,
-   "estado": "ok",
-   "hallazgos": 1,
-   "ms": 6,
-   "resumen": "404 ausente o pobre: borrador creado"
   },
   "n08_captura_email_cobertura": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 5,
-   "ms": 7,
+   "ms": 9,
    "resumen": "5 guías sin captura de correo"
-  },
-  "n09_encuesta_baja": {
-   "acciones": 1,
-   "estado": "ok",
-   "hallazgos": 3,
-   "ms": 4,
-   "resumen": "borrador listo con 3 novedades reales"
   },
   "n12_pinterest_imagenes_verticales": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 12,
-   "ms": 4,
+   "ms": 2,
    "resumen": "12 de 12 páginas sin imagen vertical"
   },
   "n13_calendario_editorial_30d": {
@@ -289,7 +226,7 @@
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 10,
-   "ms": 1,
+   "ms": 4,
    "resumen": "sin feed: creado borrador con 10 entradas en propuestas/feeds/rss.xml"
   },
   "n16_schema_organizacion": {
@@ -317,49 +254,49 @@
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 6,
+   "ms": 2,
    "resumen": "0 páginas con afiliados sin aviso"
   },
   "n20_coherencia_oferta": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 176,
+   "ms": 205,
    "resumen": "0 duraciones de prueba y 0 precios distintos; 0 incoherencias"
   },
   "n21_precio_claro": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 4,
-   "ms": 5,
+   "ms": 6,
    "resumen": "4 páginas con precio poco claro"
   },
   "n22_localizacion_ee_uu": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 2,
-   "ms": 7,
+   "ms": 5,
    "resumen": "2 páginas en inglés por localizar"
   },
   "n23_conversion_en_vivo": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 72,
+   "ms": 186,
    "resumen": "1 páginas probadas, 0 sin respuesta 200"
   },
   "n24_seguimiento_propuestas": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 21,
-   "ms": 236,
+   "ms": 255,
    "resumen": "21 borradores pendientes, 2 ya cubiertos o aplicados"
   },
   "n25_antiguedad_propuestas": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 11,
+   "ms": 12,
    "resumen": "0 propuestas con más de 14 días"
   },
   "n26_presupuesto_tiempo": {
@@ -367,55 +304,55 @@
    "estado": "ok",
    "hallazgos": 153,
    "ms": 1,
-   "resumen": "63 s de motores al día (5 % del presupuesto de 20 min)"
+   "resumen": "66 s de motores al día (6 % del presupuesto de 20 min)"
   },
   "n27_riesgo_resenas_inventadas": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 8,
+   "ms": 9,
    "resumen": "0 páginas con valoraciones estructuradas, 0 sin respaldo visible"
   },
   "n28_promesas_rentabilidad": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 116,
+   "ms": 94,
    "resumen": "0 páginas con posibles promesas"
   },
   "n29_aviso_por_pagina": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 101,
-   "resumen": "0 páginas sensibles sin aviso de 1134"
+   "ms": 73,
+   "resumen": "0 páginas sensibles sin aviso de 1180"
   },
   "n30_fecha_visible": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 6,
+   "ms": 53,
    "resumen": "0 páginas con contenido sin fecha de actualización"
   },
   "n31_fuentes_citadas": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 4,
-   "ms": 7,
+   "ms": 43,
    "resumen": "4 páginas con cifras y sin fuente enlazada"
   },
   "n38_alt_calidad": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 2,
+   "ms": 8,
    "resumen": "0 imágenes con alt pobre y 0 alt repetidos en exceso"
   },
   "n39_meta_desc_duplicadas": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 3,
+   "ms": 6,
    "resumen": "0 descripciones repetidas en 0 páginas"
   },
   "n42_img_dimensiones": {
@@ -436,77 +373,77 @@
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 264,
+   "ms": 308,
    "resumen": "0 PDF/libros fuera de la lista permitida, 0 sospechosos de ser de pago"
   },
   "n46_profundidad_rastreo": {
    "acciones": 1,
    "estado": "ok",
-   "hallazgos": 120,
+   "hallazgos": 166,
    "ms": 5,
-   "resumen": "0 páginas a más de 3 clics y 120 inalcanzables desde la portada"
+   "resumen": "0 páginas a más de 3 clics y 166 inalcanzables desde la portada"
   },
   "q01_enlaces_internos_rotos": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 86,
+   "ms": 130,
    "resumen": "0 enlaces internos rotos"
   },
   "q02_imagenes_alt": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 1,
+   "ms": 0,
    "resumen": "0 textos alternativos añadidos en vivo"
   },
   "q03_meta_descripcion": {
    "acciones": 0,
    "estado": "ok",
-   "hallazgos": 564,
+   "hallazgos": 585,
    "ms": 0,
-   "resumen": "0 descripciones añadidas; 564 fuera de 70-170 caracteres"
+   "resumen": "0 descripciones añadidas; 585 fuera de 70-170 caracteres"
   },
   "q04_titulos_duplicados": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 11,
+   "ms": 35,
    "resumen": "0 títulos repetidos (0 páginas)"
   },
   "q05_estructura_h1": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 2,
-   "ms": 47,
+   "ms": 165,
    "resumen": "2 páginas con encabezados mejorables"
   },
   "q06_canonical_hreflang": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 83,
+   "ms": 26,
    "resumen": "0 problemas de canonical/hreflang"
   },
   "q07_jsonld_validez": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 13,
-   "resumen": "1140 bloques JSON-LD, 0 con problema"
+   "ms": 6,
+   "resumen": "1186 bloques JSON-LD, 0 con problema"
   },
   "q08_sitemap_cobertura": {
    "acciones": 1,
    "estado": "ok",
-   "hallazgos": 126,
-   "ms": 116,
-   "resumen": "1014 URL en el mapa; faltan 126; sobran 0"
+   "hallazgos": 172,
+   "ms": 109,
+   "resumen": "1014 URL en el mapa; faltan 172; sobran 0"
   },
   "q09_robots_noindex": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 66,
+   "ms": 17,
    "resumen": "0 avisos en robots; 0 páginas con noindex"
   },
   "q10_peso_paginas": {
@@ -520,21 +457,21 @@
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 90,
+   "ms": 150,
    "resumen": "0 imágenes de más de 300 KB"
   },
   "q12_bloqueo_render": {
    "acciones": 1,
    "estado": "ok",
-   "hallazgos": 1142,
+   "hallazgos": 1188,
    "ms": 1,
-   "resumen": "1142 scripts bloqueantes en 1140 páginas"
+   "resumen": "1188 scripts bloqueantes en 1186 páginas"
   },
   "q13_ancho_completo": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 4655,
+   "ms": 5389,
    "resumen": "0 archivos con max-width fijo en contenedores principales"
   },
   "q14_accesibilidad": {
@@ -548,14 +485,14 @@
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 2,
-   "ms": 98,
+   "ms": 36,
    "resumen": "2 páginas con frases muy largas"
   },
   "q16_contenido_fresco": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 86,
+   "ms": 106,
    "resumen": "0 páginas sin tocar en más de 180 días"
   },
   "q17_contenido_delgado": {
@@ -569,14 +506,14 @@
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 2308,
+   "ms": 2985,
    "resumen": "0 pares casi idénticos"
   },
   "q19_canibalizacion": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 10,
+   "ms": 6,
    "resumen": "0 grupos de páginas que compiten"
   },
   "q20_paridad_bilingue": {
@@ -590,7 +527,7 @@
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 4576,
+   "ms": 5389,
    "resumen": "0 archivos muestran un correo personal"
   },
   "q22_legal_avisos": {
@@ -604,64 +541,64 @@
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 5419,
+   "ms": 6290,
    "resumen": "0 posibles claves en el repositorio"
   },
   "q24_workflows_salud": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 1,
-   "ms": 2484,
-   "resumen": "20 automatizaciones vistas; 1 fallan a menudo"
+   "ms": 3144,
+   "resumen": "21 automatizaciones vistas; 1 fallan a menudo"
   },
   "q25_cron_deriva": {
    "acciones": 0,
    "estado": "ok",
-   "hallazgos": 4,
-   "ms": 2907,
-   "resumen": "18 programadas; 4 sin ejecución en 2 días"
+   "hallazgos": 0,
+   "ms": 3455,
+   "resumen": "19 programadas; 0 sin ejecución en 2 días"
   },
   "q26_minutos_actions": {
    "acciones": 0,
    "estado": "ok",
-   "hallazgos": 0,
-   "ms": 629,
-   "resumen": "7 min de ejecución en las últimas 24 h (17 ejecuciones)"
+   "hallazgos": 1,
+   "ms": 716,
+   "resumen": "67 min de ejecución en las últimas 24 h (26 ejecuciones)"
   },
   "q27_tamano_repo": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 440,
-   "resumen": "32 MB en 3433 archivos; mayor: data/insiders.json (1592 KB)"
+   "ms": 451,
+   "resumen": "34 MB en 3526 archivos; mayor: data/insiders.json (1989 KB)"
   },
   "q28_terceros": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 1,
-   "ms": 5,
+   "ms": 6,
    "resumen": "1 dominios externos cargados"
   },
   "q29_contenido_mixto": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 40,
+   "ms": 45,
    "resumen": "0 páginas con recursos http://"
   },
   "q30_sitio_vivo": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 171,
-   "resumen": "web código 200, 84 ms, certificado 60 días"
+   "ms": 330,
+   "resumen": "web código 200, 200 ms, certificado 59 días"
   },
   "q31_json_validez": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 2541,
-   "resumen": "2152 JSON revisados, 0 rotos"
+   "ms": 2754,
+   "resumen": "2194 JSON revisados, 0 rotos"
   },
   "q32_pwa_manifest": {
    "acciones": 0,
@@ -674,14 +611,14 @@
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 7,
+   "ms": 8,
    "resumen": "todas las páginas cargan los componentes"
   },
   "q34_enlaces_externos": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 17034,
+   "ms": 14815,
    "resumen": "30 enlaces externos probados, 0 fallan"
   },
   "q36_cadena_ia": {
@@ -694,16 +631,16 @@
   "q37_ortografia_basica": {
    "acciones": 0,
    "estado": "ok",
-   "hallazgos": 520,
-   "ms": 104,
-   "resumen": "520 páginas con repeticiones o espacios raros"
+   "hallazgos": 543,
+   "ms": 120,
+   "resumen": "543 páginas con repeticiones o espacios raros"
   },
   "q38_actividad_git": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 3,
-   "resumen": "15 cambios en 24 h por 6 autores"
+   "ms": 4,
+   "resumen": "24 cambios en 24 h por 9 autores"
   },
   "q39_integridad_indexnow": {
    "acciones": 0,
@@ -716,14 +653,14 @@
    "acciones": 3,
    "estado": "ok",
    "hallazgos": 19,
-   "ms": 577,
+   "ms": 716,
    "resumen": "19 palabras clave sin página propia de 20"
   },
   "v02_landings_borrador": {
    "acciones": 3,
    "estado": "ok",
    "hallazgos": 3,
-   "ms": 941,
+   "ms": 838,
    "resumen": "3 borradores de página en propuestas/landings/"
   },
   "v03_faq_schema": {
@@ -736,233 +673,233 @@
   "v04_titulos_ctr": {
    "acciones": 1,
    "estado": "ok",
-   "hallazgos": 1124,
-   "ms": 32,
-   "resumen": "1124 títulos mejorables"
+   "hallazgos": 1170,
+   "ms": 17,
+   "resumen": "1170 títulos mejorables"
   },
   "v05_enlaces_sugeridos": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 150,
-   "ms": 2102,
+   "ms": 2370,
    "resumen": "150 enlaces internos sugeridos"
   },
   "v06_pinterest_pines": {
    "acciones": 14,
    "estado": "ok",
    "hallazgos": 14,
-   "ms": 24,
+   "ms": 109,
    "resumen": "14 pines planificados; 14 sin imagen válida"
   },
   "v07_tiktok_guiones": {
    "acciones": 7,
    "estado": "ok",
    "hallazgos": 7,
-   "ms": 91,
+   "ms": 108,
    "resumen": "7 guiones"
   },
   "v08_instagram_calendario": {
    "acciones": 7,
    "estado": "ok",
    "hallazgos": 7,
-   "ms": 66,
+   "ms": 80,
    "resumen": "7 publicaciones preparadas"
   },
   "v09_youtube_titulos": {
    "acciones": 5,
    "estado": "ok",
    "hallazgos": 5,
-   "ms": 137,
+   "ms": 91,
    "resumen": "5 fichas de vídeo"
   },
   "v10_email_bienvenida": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 5,
-   "ms": 43,
+   "ms": 130,
    "resumen": "secuencia de 5 correos preparada"
   },
   "v11_email_reactivacion": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 2,
-   "ms": 117,
+   "ms": 103,
    "resumen": "2 flujos preparados"
   },
   "v12_newsletter_semana": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 5,
-   "ms": 235,
+   "ms": 42,
    "resumen": "5 novedades en el boletín"
   },
   "v13_lead_magnets": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 8,
-   "ms": 92,
+   "ms": 102,
    "resumen": "8 ideas de regalo gratuito"
   },
   "v14_cta_auditoria": {
    "acciones": 1,
    "estado": "ok",
-   "hallazgos": 567,
-   "ms": 39,
-   "resumen": "567 páginas sin llamada a la acción"
+   "hallazgos": 590,
+   "ms": 98,
+   "resumen": "590 páginas sin llamada a la acción"
   },
   "v15_embudo_mapa": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 74,
+   "ms": 20,
    "resumen": "0 páginas a más de 3 clics de la conversión"
   },
   "v16_cro_movil": {
    "acciones": 1,
    "estado": "ok",
-   "hallazgos": 568,
-   "ms": 140,
-   "resumen": "568 páginas con problemas de móvil"
+   "hallazgos": 591,
+   "ms": 47,
+   "resumen": "591 páginas con problemas de móvil"
   },
   "v17_afiliados_alianzas": {
    "acciones": 3,
    "estado": "ok",
    "hallazgos": 3,
-   "ms": 88,
+   "ms": 100,
    "resumen": "3 segmentos de alianza"
   },
   "v18_foros_respuestas": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 57,
+   "ms": 150,
    "resumen": "0 respuestas preparadas"
   },
   "v19_marketplace_borradores": {
    "acciones": 3,
    "estado": "ok",
    "hallazgos": 3,
-   "ms": 62,
+   "ms": 81,
    "resumen": "3 plataformas con ficha"
   },
   "v20_backlinks_directorios": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 7,
-   "ms": 295,
+   "ms": 92,
    "resumen": "7 directorios pendientes de 7"
   },
   "v21_notas_prensa": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 1,
-   "ms": 96,
+   "ms": 57,
    "resumen": "nota de prensa preparada"
   },
   "v22_precios_propuesta": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 92,
+   "ms": 103,
    "resumen": "1 planes revisados, 0 con precio muy bajo"
   },
   "v23_prueba_social": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 66,
+   "ms": 93,
    "resumen": "0 páginas de conversión sin opiniones"
   },
   "v24_utm_enlaces": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 120,
-   "ms": 59,
+   "ms": 167,
    "resumen": "120 enlaces con UTM"
   },
   "v25_clusters_contenido": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 115,
+   "ms": 156,
    "resumen": "12 grupos y 0 páginas huérfanas"
   },
   "v26_calendario_estacional": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 2,
-   "ms": 115,
+   "ms": 105,
    "resumen": "2 fechas con oportunidad"
   },
   "v27_comparativas": {
    "acciones": 3,
    "estado": "ok",
    "hallazgos": 3,
-   "ms": 182,
+   "ms": 92,
    "resumen": "3 comparativas propuestas"
   },
   "v28_preguntas_gente": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 78,
-   "ms": 2210,
+   "ms": 2817,
    "resumen": "78 búsquedas sin página de 80"
   },
   "v29_b2b_alianzas": {
    "acciones": 2,
    "estado": "ok",
    "hallazgos": 2,
-   "ms": 176,
+   "ms": 164,
    "resumen": "2 segmentos B2B"
   },
   "v30_referidos": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 1,
-   "ms": 97,
+   "ms": 145,
    "resumen": "programa de recomendación propuesto"
   },
   "v31_metricas_ventas": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 180,
+   "ms": 169,
    "resumen": "1 cifras de ventas/altas leídas; 0 cambiaron"
   },
   "v32_og_social": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 3,
-   "resumen": "0 páginas con vista previa completada; 36 sin imagen og"
+   "ms": 2,
+   "resumen": "0 páginas con vista previa completada; 34 sin imagen og"
   },
   "v33_imagenes_discover": {
    "acciones": 1,
    "estado": "ok",
-   "hallazgos": 1140,
-   "ms": 4298,
-   "resumen": "1104 imágenes og menores de 1200 px; 36 páginas sin og:image"
+   "hallazgos": 1186,
+   "ms": 5070,
+   "resumen": "1152 imágenes og menores de 1200 px; 34 páginas sin og:image"
   },
   "v34_schema_oportunidades": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 19,
-   "ms": 89,
+   "ms": 34,
    "resumen": "19 oportunidades de datos estructurados"
   },
   "v35_fragmento_destacado": {
    "acciones": 1,
    "estado": "ok",
    "hallazgos": 24,
-   "ms": 159,
+   "ms": 82,
    "resumen": "24 preguntas sin respuesta de 25-90 palabras"
   },
   "v36_intencion_cobertura": {
    "acciones": 0,
    "estado": "ok",
    "hallazgos": 0,
-   "ms": 84,
-   "resumen": "aprender 1128 · comparar 6 · comprar 6"
+   "ms": 123,
+   "resumen": "aprender 1174 · comparar 6 · comprar 6"
   },
   "x01_aprendizaje": {
    "acciones": 1,
@@ -986,5 +923,5 @@
    "resumen": "informe escrito con 5 acciones"
   }
  },
- "segundos": 22.0
+ "segundos": 20.8
 }

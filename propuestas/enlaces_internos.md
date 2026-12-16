@@ -1,6 +1,6 @@
 # Enlaces internos sugeridos
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-15
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -28,16 +28,18 @@
 | en/intrinsic-value/AAPL.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |
 | en/intrinsic-value/ABT.html | en/intrinsic-value/IDXX.html | Idexx Laboratories Inc /De (IDXX): intrinsic value estimate |
 | en/intrinsic-value/ABT.html | en/intrinsic-value/CRL.html | Charles River Laboratories International, Inc. (CRL): intrinsic value estimate |
+| en/intrinsic-value/ACGL.html | en/intrinsic-value/KNSL.html | Kinsale Capital Group, Inc. (KNSL): intrinsic value estimate |
 | en/intrinsic-value/ACGL.html | en/intrinsic-value/WEC.html | Wec Energy Group, Inc. (WEC): intrinsic value estimate |
-| en/intrinsic-value/ACGL.html | en/intrinsic-value/VCTR.html | Victory Capital Holdings, Inc. (VCTR): intrinsic value estimate |
+| en/intrinsic-value/ACI.html | en/intrinsic-value/WMB.html | Williams Companies, Inc. (WMB): intrinsic value estimate |
+| en/intrinsic-value/ACI.html | en/intrinsic-value/TRV.html | Travelers Companies, Inc. (TRV): intrinsic value estimate |
 | en/intrinsic-value/ACM.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
 | en/intrinsic-value/ACM.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |
 | en/intrinsic-value/ACN.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
 | en/intrinsic-value/ACN.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |
 | en/intrinsic-value/ADBE.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
 | en/intrinsic-value/ADBE.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |
-| en/intrinsic-value/ADI.html | en/intrinsic-value/AMD.html | Advanced Micro Devices Inc (AMD): intrinsic value estimate |
 | en/intrinsic-value/ADI.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
+| en/intrinsic-value/ADI.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |
 | en/intrinsic-value/ADM.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
 | en/intrinsic-value/ADM.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |
 | en/intrinsic-value/ADP.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
@@ -56,8 +58,8 @@
 | en/intrinsic-value/AFL.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |
 | en/intrinsic-value/AGCO.html | en/intrinsic-value/ZBRA.html | Zebra Technologies Corp (ZBRA): intrinsic value estimate |
 | en/intrinsic-value/AGCO.html | en/intrinsic-value/XOM.html | Exxonmobil Holdings Corp (XOM): intrinsic value estimate |
-| en/intrinsic-value/AGI.html | en/intrinsic-value/KGC.html | Kinross Gold Corp (KGC): intrinsic value estimate |
 | en/intrinsic-value/AGI.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
+| en/intrinsic-value/AGI.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |
 | en/intrinsic-value/AGX.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
 | en/intrinsic-value/AGX.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |
 | en/intrinsic-value/AIG.html | en/intrinsic-value/WEC.html | Wec Energy Group, Inc. (WEC): intrinsic value estimate |
@@ -100,6 +102,8 @@
 | en/intrinsic-value/ANF.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |
 | en/intrinsic-value/AON.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
 | en/intrinsic-value/AON.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |
+| en/intrinsic-value/AOS.html | en/intrinsic-value/ZBRA.html | Zebra Technologies Corp (ZBRA): intrinsic value estimate |
+| en/intrinsic-value/AOS.html | en/intrinsic-value/XOM.html | Exxonmobil Holdings Corp (XOM): intrinsic value estimate |
 | en/intrinsic-value/APA.html | en/intrinsic-value/ZBRA.html | Zebra Technologies Corp (ZBRA): intrinsic value estimate |
 | en/intrinsic-value/APA.html | en/intrinsic-value/XOM.html | Exxonmobil Holdings Corp (XOM): intrinsic value estimate |
 | en/intrinsic-value/APH.html | en/intrinsic-value/ZBRA.html | Zebra Technologies Corp (ZBRA): intrinsic value estimate |
@@ -108,6 +112,8 @@
 | en/intrinsic-value/APO.html | en/intrinsic-value/SPGI.html | S&P Global Inc. (SPGI): intrinsic value estimate |
 | en/intrinsic-value/APP.html | en/intrinsic-value/ZBRA.html | Zebra Technologies Corp (ZBRA): intrinsic value estimate |
 | en/intrinsic-value/APP.html | en/intrinsic-value/XOM.html | Exxonmobil Holdings Corp (XOM): intrinsic value estimate |
+| en/intrinsic-value/APPF.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
+| en/intrinsic-value/APPF.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |
 | en/intrinsic-value/APTV.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
 | en/intrinsic-value/APTV.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |
 | en/intrinsic-value/ARMK.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
@@ -150,9 +156,3 @@
 | en/intrinsic-value/BCPC.html | en/intrinsic-value/XOM.html | Exxonmobil Holdings Corp (XOM): intrinsic value estimate |
 | en/intrinsic-value/BEN.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
 | en/intrinsic-value/BEN.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |
-| en/intrinsic-value/BFAM.html | en/intrinsic-value/SWKS.html | Skyworks Solutions, Inc. (SWKS): intrinsic value estimate |
-| en/intrinsic-value/BFAM.html | en/intrinsic-value/MTSI.html | Macom Technology Solutions Holdings, Inc. (MTSI): intrinsic value estimate |
-| en/intrinsic-value/BHP.html | en/intrinsic-value/WEC.html | Wec Energy Group, Inc. (WEC): intrinsic value estimate |
-| en/intrinsic-value/BHP.html | en/intrinsic-value/UNM.html | Unum Group (UNM): intrinsic value estimate |
-| en/intrinsic-value/BIIB.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
-| en/intrinsic-value/BIIB.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |

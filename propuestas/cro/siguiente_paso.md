@@ -1,6 +1,6 @@
 # Bloque «siguiente paso»
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-15
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Solo enlaces internos de esta marca. Los fragmentos completos están en data/motores80/siguiente_paso.json.
 

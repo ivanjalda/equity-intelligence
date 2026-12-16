@@ -1,6 +1,6 @@
 # Anclas de enlaces internos
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-15
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Cambiar con el revisor o a mano; no se aplica solo.
 

@@ -1,55 +1,55 @@
 # YouTube
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-15
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-16
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Eaton Corp Plc (ETN): intrinsic value estimate
-ETN intrinsic value estimate: $245.17 per share against a last close of $320.37, from 2 valuation methods and official SEC accounts. Information, not advice.
+## Vail Resorts Inc (MTN): intrinsic value estimate
+MTN intrinsic value estimate: $100.52 per share against a last close of $130.42, from 2 valuation methods and official SEC accounts. Information, not advice.
 
 Capítulos:
 00:00 Financial health and key ratios
 02:00 How to read this
-04:00 Follow ETN for free
+04:00 Follow MTN for free
 
-Más: https://equityintrinsic.com/en/intrinsic-value/ETN.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://equityintrinsic.com/en/intrinsic-value/MTN.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Edwards Lifesciences Corp (EW): intrinsic value estimate
-EW intrinsic value estimate: $29.27 per share against a last close of $105.83, from 2 valuation methods and official SEC accounts. Information, not advice.
-
-Capítulos:
-00:00 Financial health and key ratios
-02:00 How to read this
-04:00 Follow EW for free
-
-Más: https://equityintrinsic.com/en/intrinsic-value/EW.html?utm_source=youtube&utm_medium=social&utm_campaign=video
-
-## Diamondback Energy, Inc. (FANG): intrinsic value estimate
-FANG intrinsic value estimate: $165.28 per share against a last close of $170.04, from 2 valuation methods and official SEC accounts. Information, not advice.
+## Rb Global Inc. (RBA): intrinsic value estimate
+RBA intrinsic value estimate: $43.51 per share against a last close of $92.75, from 2 valuation methods and official SEC accounts. Information, not advice.
 
 Capítulos:
 00:00 Financial health and key ratios
 02:00 How to read this
-04:00 Follow FANG for free
+04:00 Follow RBA for free
 
-Más: https://equityintrinsic.com/en/intrinsic-value/FANG.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://equityintrinsic.com/en/intrinsic-value/RBA.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Fti Consulting, Inc (FCN): intrinsic value estimate
-FCN intrinsic value estimate: $143.72 per share against a last close of $214.24, from 2 valuation methods and official SEC accounts. Information, not advice.
-
-Capítulos:
-00:00 Financial health and key ratios
-02:00 How to read this
-04:00 Follow FCN for free
-
-Más: https://equityintrinsic.com/en/intrinsic-value/FCN.html?utm_source=youtube&utm_medium=social&utm_campaign=video
-
-## Five Below, Inc (FIVE): intrinsic value estimate
-FIVE intrinsic value estimate: $138.94 per share against a last close of $192.58, from 2 valuation methods and official SEC accounts. Information, not advice.
+## Somnigroup International Inc. (SGI): intrinsic value estim
+SGI intrinsic value estimate: $27.14 per share against a last close of $59.44, from 2 valuation methods and official SEC accounts. Information, not advice.
 
 Capítulos:
 00:00 Financial health and key ratios
 02:00 How to read this
-04:00 Follow FIVE for free
+04:00 Follow SGI for free
 
-Más: https://equityintrinsic.com/en/intrinsic-value/FIVE.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://equityintrinsic.com/en/intrinsic-value/SGI.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+
+## Spx Technologies, Inc. (SPXC): intrinsic value estimate
+SPXC intrinsic value estimate: $40.57 per share against a last close of $146.38, from 2 valuation methods and official SEC accounts. Information, not advice.
+
+Capítulos:
+00:00 Financial health and key ratios
+02:00 How to read this
+04:00 Follow SPXC for free
+
+Más: https://equityintrinsic.com/en/intrinsic-value/SPXC.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+
+## Scorpio Tankers Inc. (STNG): intrinsic value estimate
+STNG intrinsic value estimate: $97.68 per share against a last close of $77.21, from 2 valuation methods and official SEC accounts. Information, not advice.
+
+Capítulos:
+00:00 Financial health and key ratios
+02:00 How to read this
+04:00 Follow STNG for free
+
+Más: https://equityintrinsic.com/en/intrinsic-value/STNG.html?utm_source=youtube&utm_medium=social&utm_campaign=video

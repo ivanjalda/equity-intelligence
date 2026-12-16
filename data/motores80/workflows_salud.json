@@ -2,7 +2,7 @@
  "fallando": {
   "Mesa de las Leyendas (Legends Table)": [
    3,
-   3
+   2
   ]
  },
  "resumen": {
@@ -10,12 +10,16 @@
    3,
    0
   ],
+  "C16 SEO diario (IndexNow + mapa del sitio)": [
+   1,
+   0
+  ],
   "Compras de directivos (formulario 4)": [
    1,
    0
   ],
   "Director (informa a YARVIS)": [
-   4,
+   3,
    0
   ],
   "Grandes fondos (13F)": [
@@ -23,7 +27,7 @@
    0
   ],
   "Mantenimiento automático": [
-   4,
+   3,
    0
   ],
   "Mejora diaria automática": [
@@ -32,10 +36,10 @@
   ],
   "Mesa de las Leyendas (Legends Table)": [
    3,
-   3
+   2
   ],
   "Motor Equity Intelligence": [
-   1,
+   2,
    0
   ],
   "Motores del kit (suscriptores y viralidad)": [
@@ -47,7 +51,7 @@
    0
   ],
   "Motores80 (Equity Intrinsic) · 80 motores diarios con autoaprendizaje": [
-   3,
+   2,
    0
   ],
   "Noticias de mercado": [
@@ -55,11 +59,11 @@
    0
   ],
   "Publicación en redes con veto de 2 horas": [
-   5,
+   4,
    0
   ],
   "Páginas de búsqueda por empresa": [
-   2,
+   4,
    0
   ],
   "Resumen diario por correo": [
@@ -67,8 +71,8 @@
    0
   ],
   "Revisión automática de datos y cálculos": [
-   2,
-   0
+   1,
+   1
   ],
   "Tesorería de prueba (dinero ficticio)": [
    3,
@@ -79,11 +83,11 @@
    0
   ],
   "Vigilante de enlaces": [
-   4,
+   3,
    0
   ],
   "pages build and deployment": [
-   51,
+   53,
    0
   ]
  }
