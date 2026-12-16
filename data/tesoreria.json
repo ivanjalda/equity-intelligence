@@ -8,68 +8,68 @@
   "mantener": true,
   "fuente": "data/signals.json"
  },
- "fecha": "2026-12-15",
+ "fecha": "2026-12-16",
  "posiciones": 85,
- "valor_cartera_usd": 9825.19,
- "beneficio_total_usd": -174.81,
- "beneficio_total_pct": -1.75,
- "beneficio_medio_por_posicion_pct": -2.06,
- "aciertos_pct": 30.6,
+ "valor_cartera_usd": 9647.45,
+ "beneficio_total_usd": -352.55,
+ "beneficio_total_pct": -3.53,
+ "beneficio_medio_por_posicion_pct": -4.15,
+ "aciertos_pct": 24.7,
  "ganan_al_sp500_pct": 69.4,
- "mismo_dinero_en_sp500_usd": -558.6,
- "perdida_maxima_pct": -2.45,
+ "mismo_dinero_en_sp500_usd": -747.06,
+ "perdida_maxima_pct": -4.22,
  "mejores": [
   {
    "ticker": "BRBR",
    "desde": "2026-11-14",
-   "ret_pct": 57.85
+   "ret_pct": 68.93
   },
   {
    "ticker": "UNG",
    "desde": "2026-11-02",
-   "ret_pct": 23.91
+   "ret_pct": 19.39
   },
   {
    "ticker": "ALSN",
    "desde": "2026-10-29",
-   "ret_pct": 17.69
+   "ret_pct": 10.33
   },
   {
-   "ticker": "COLM",
-   "desde": "2026-10-28",
-   "ret_pct": 14.24
+   "ticker": "DIS",
+   "desde": "2026-11-06",
+   "ret_pct": 8.95
   },
   {
-   "ticker": "G",
-   "desde": "2026-10-28",
-   "ret_pct": 12.12
+   "ticker": "LRN",
+   "desde": "2026-11-05",
+   "ret_pct": 8.55
   }
  ],
  "peores": [
   {
    "ticker": "ODD",
    "desde": "2026-10-28",
-   "ret_pct": -44.52
+   "ret_pct": -48.78
   },
   {
    "ticker": "PLAB",
    "desde": "2026-11-05",
-   "ret_pct": -29.99
-  },
-  {
-   "ticker": "SFM",
-   "desde": "2026-10-28",
-   "ret_pct": -23.96
+   "ret_pct": -31.78
   },
   {
    "ticker": "OTEX",
    "desde": "2026-10-28",
-   "ret_pct": -23.1
+   "ret_pct": -25.49
   },
   {
-   "ticker": "NICE",
-   "desde": "2026-11-05",
-   "ret_pct": -20.17
+   "ticker": "SFM",
+   "desde": "2026-10-28",
+   "ret_pct": -25.27
+  },
+  {
+   "ticker": "LEA",
+   "desde": "2026-10-28",
+   "ret_pct": -20.4
   }
  ],
  "historial": [
@@ -125,6 +125,12 @@
    "fecha": "2026-12-15",
    "valor_usd": 9825.19,
    "aciertos_pct": 30.6,
+   "posiciones": 85
+  },
+  {
+   "fecha": "2026-12-16",
+   "valor_usd": 9647.45,
+   "aciertos_pct": 24.7,
    "posiciones": 85
   }
  ],
@@ -258,8 +264,16 @@
    "valor_usd": 10030.63
   },
   {
+   "fecha": "2026-12-14",
+   "valor_usd": 10023.92
+  },
+  {
    "fecha": "2026-12-15",
-   "valor_usd": 9825.19
+   "valor_usd": 10021.57
+  },
+  {
+   "fecha": "2026-12-16",
+   "valor_usd": 9647.45
   }
  ]
 }
