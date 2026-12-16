@@ -269,13 +269,27 @@ def indice(en, filas):
           "<p>Elige una empresa para ver su estimación, los métodos que la forman y su salud financiera. Se actualiza con cada cálculo diario y semanal.</p>\n")
     o += ('<p><a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">See today\'s undervalued stocks</a></p>\n' if en else
           '<p><a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Ver las acciones infravaloradas de hoy</a></p>\n')
+    o += ('<div class="planbox"><h2>Follow your companies for free</h2><p>Free account: verdict and estimated value of every company, markets, news and up to 5 favorites.</p><p><a class="cta" href="/en/?cuenta=crear">Create a free account</a></p><p class="sm">Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a></p></div>\n' if en else
+          '<div class="planbox"><h2>Sigue tus empresas gratis</h2><p>Cuenta gratis: veredicto y valor estimado de cada empresa, mercados, noticias y hasta 5 favoritas.</p><p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a></p><p class="sm">Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a></p></div>\n')
     o += '<table class="tb"><tr><th>' + ("Company" if en else "Empresa") + "</th><th>" + ("Last close" if en else "Último cierre") + "</th><th>" + ("Model label" if en else "Etiqueta del modelo") + "</th></tr>\n"
     for t, nom, c in filas:
         pre = f"/en/intrinsic-value/{t}.html" if en else f"/valor-intrinseco/{t}.html"
         pr = f"${n(c['p'], True)}" if en else f"{n(c['p'], False)} $"
         o += f'<tr><td><a href="{pre}">{html.escape(nom)} ({t})</a></td><td>{pr}</td><td>{html.escape(VER.get(c["verdict"], ("-", "-"))[1 if en else 0])}</td></tr>\n'
     o += "</table>\n"
-    o += f'<p><a class="cta" href="{"/en/" if en else "/"}">{"Open the full analysis" if en else "Abrir el análisis completo"}</a></p>\n'
+    if en:
+        o += ("<h2>What is the intrinsic value of a stock?</h2>\n<p>Intrinsic value is an estimate of what a business is worth from its own numbers, not from its daily price. "
+              "We combine several methods because each has blind spots, and each company page shows the spread so you can see how much they disagree. Our data comes from official SEC filings and market prices; it can be wrong or out of date.</p>\n"
+              "<h2>What is the margin of safety?</h2>\n<p>The margin of safety is the gap between the estimated intrinsic value and the current price, as a percentage of the estimate. "
+              "The larger it is, the more room there is for the estimate to be wrong. Our model labels a company \u201cOpportunity according to the model\u201d when it closes at least 25% below its estimate, its financial health is not rated weak and its data reliability is not low: "
+              '<a href="/en/intrinsic-value/undervalued-stocks.html">see today\'s list</a>. This is general information, not personalized financial advice, and it does not promise any return.</p>\n')
+    else:
+        o += ("<h2>¿Qué es el valor intrínseco de una acción?</h2>\n<p>El valor intrínseco es una estimación de lo que vale un negocio según sus propias cuentas, no según su precio de cada día. "
+              "Combinamos varios métodos porque cada uno tiene puntos ciegos, y en la ficha de cada empresa mostramos la diferencia entre ellos para que veas cuánto discrepan. Los datos vienen de las cuentas oficiales de la SEC y de precios de mercado; pueden contener errores o estar desactualizados.</p>\n"
+              "<h2>¿Qué es el margen de seguridad?</h2>\n<p>El margen de seguridad es la distancia entre el valor intrínseco estimado y el precio actual, en porcentaje de la estimación. "
+              "Cuanto mayor es, más margen hay para que la estimación se equivoque. Nuestro modelo marca una empresa como «Oportunidad según el modelo» cuando cierra al menos un 25 % por debajo de su estimación, su salud financiera no está calificada como débil y la fiabilidad de sus datos no es baja: "
+              '<a href="/valor-intrinseco/acciones-infravaloradas.html">ver la lista de hoy</a>. Es información general, no asesoramiento financiero personalizado, y no promete ninguna rentabilidad.</p>\n')
+    o += f'<p><a class="cta" href="{"/en/?cuenta=crear" if en else "/?cuenta=crear"}">{"Create a free account" if en else "Crear cuenta gratis"}</a> <a class="cta cta2" href="{"/en/" if en else "/"}">{"Open the full analysis" if en else "Abrir el análisis completo"}</a></p>\n'
     o += pie(en)
     # Datos para Google: página de colección con la lista de empresas y migas de pan
     ld = {"@context": "https://schema.org", "@graph": [
