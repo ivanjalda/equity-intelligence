@@ -336,22 +336,35 @@ def gh(ruta, timeout=20):
 _IA_N = [0]
 
 
+# Modelos de Gemini en orden (Google retira modelos para cuentas nuevas: 404). GEMINI_MODELS (separados por comas) los cambia.
+MODELOS_GEMINI = ["gemini-3.5-flash-lite", "gemini-3.6-flash", "gemini-3.1-flash-lite", "gemini-flash-lite-latest", "gemini-flash-latest"]
+
+
+def modelos_gemini():
+    pref = [(os.environ.get("GEMINI_MODEL") or "").strip()] + [m.strip() for m in (os.environ.get("GEMINI_MODELS") or "").split(",")]
+    return list(dict.fromkeys([m for m in pref if m] + MODELOS_GEMINI))
+
+
 def ia(prompt, sistema="", max_llamadas=8):
     """Cadena gratuita con degradación: Gemini (3 llaves) -> Groq -> OpenRouter. Devuelve texto o None."""
     if _IA_N[0] >= max_llamadas: return None
     _IA_N[0] += 1
     sis = sistema or f"Eres redactor de {CFG['marca']}. Escribe con precisión, sin inventar datos ni cifras, sin promesas de resultados."
-    for k in ("GEMINI_API_KEY", "GEMINI_API_KEY_2", "GEMINI_API_KEY_3"):
-        key = os.environ.get(k)
-        if not key: continue
-        try:
-            body = json.dumps({"contents": [{"parts": [{"text": sis + "\n\n" + prompt}]}]}).encode()
-            r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent?key={key}", data=body,
-                                       headers={"Content-Type": "application/json"})
-            j = json.loads(urllib.request.urlopen(r, timeout=25, context=_CTX).read())
-            return j["candidates"][0]["content"]["parts"][0]["text"].strip()
-        except Exception:
-            continue
+    claves = [os.environ.get(k) for k in ("GEMINI_API_KEY", "GEMINI_API_KEY_2", "GEMINI_API_KEY_3") if os.environ.get(k)]
+    for modelo in modelos_gemini():
+        for key in claves:
+            try:
+                body = json.dumps({"contents": [{"parts": [{"text": sis + "\n\n" + prompt}]}]}).encode()
+                r = urllib.request.Request(f"https://generativelanguage.googleapis.com/v1beta/models/{modelo}:generateContent?key={key}", data=body,
+                                           headers={"Content-Type": "application/json"})
+                j = json.loads(urllib.request.urlopen(r, timeout=25, context=_CTX).read())
+                return j["candidates"][0]["content"]["parts"][0]["text"].strip()
+            except urllib.error.HTTPError as ex:
+                if ex.code in (400, 404):
+                    break  # modelo retirado o no disponible para esta cuenta: el siguiente modelo
+                continue
+            except Exception:
+                continue
     for url, key, modelo in (("https://api.groq.com/openai/v1/chat/completions", os.environ.get("GROQ_API_KEY"), "openai/gpt-oss-120b"),
                              ("https://openrouter.ai/api/v1/chat/completions", os.environ.get("OPENROUTER_API_KEY"), "meta-llama/llama-3.3-70b-instruct:free")):
         if not key: continue
