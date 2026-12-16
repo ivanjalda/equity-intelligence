@@ -3,38 +3,38 @@
  "mas_lentos": [
   {
    "motor": "q34_enlaces_externos",
-   "ms": 13895
+   "ms": 14542
   },
   {
    "motor": "q23_secretos_escaneo",
-   "ms": 6546
+   "ms": 6681
   },
   {
    "motor": "q13_ancho_completo",
-   "ms": 5553
+   "ms": 5691
   },
   {
    "motor": "q21_correo_marca",
-   "ms": 5478
+   "ms": 5600
   },
   {
    "motor": "v33_imagenes_discover",
-   "ms": 4882
+   "ms": 5006
   },
   {
    "motor": "q25_cron_deriva",
-   "ms": 3603
+   "ms": 3646
   },
   {
    "motor": "q31_json_validez",
-   "ms": 3361
+   "ms": 3460
   },
   {
    "motor": "q24_workflows_salud",
-   "ms": 2996
+   "ms": 3028
   }
  ],
  "presupuesto_min": 20,
- "segundos_motores_media": 66.1,
- "segundos_ultima": 22.0
+ "segundos_motores_media": 67.6,
+ "segundos_ultima": 20.8
 }

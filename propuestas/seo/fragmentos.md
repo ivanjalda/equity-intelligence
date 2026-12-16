@@ -28,5 +28,7 @@
 | en/how-it-works.html | Are prices live? | 20 |
 | en/how-it-works.html | How do I know whether the method works? | 23 |
 | en/how-it-works.html | Who is behind it? | 15 |
+| en/intrinsic-value/undervalued-stocks.html | How often is it updated? | 20 |
 | en/learn.html | How to read a stock's screen | 0 |
 | en/learn.html | How we work out what it is worth | 12 |
+| valor-intrinseco/acciones-infravaloradas.html | ¿Cada cuánto se actualiza? | 20 |

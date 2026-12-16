@@ -4,12 +4,12 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-**Agilent Technologies, Inc. (A): intrinsic value estimate**
+**Aprender a leer el análisis**
 
-Equity Intrinsic publica agilent technologies, inc. (a): intrinsic value estimate (2026-12-16). A intrinsic value estimate: $118.22 per share against a last close of $175.58, from 2 valuation methods and official SEC accounts. Information, not advice.
+Equity Intrinsic publica aprender a leer el análisis (2026-12-16). Guía sencilla para entender cada pantalla de Equity Intrinsic: valor intrínseco, margen de seguridad, veredictos, bonos, materias primas, grandes fondos y glosario.
 
-Más: https://equityintrinsic.com/en/intrinsic-value/A.html
+Más: https://equityintrinsic.com/aprender.html
 Contacto de prensa: contacto@equityintrinsic.com
 
 ### Mensaje a un periodista
-Hola, soy de Equity Intrinsic. Creemos que a tu audiencia le sirve «Agilent Technologies, Inc. (A): intrinsic value estimate». Lo tienes aquí: https://equityintrinsic.com/en/intrinsic-value/A.html. Si quieres datos o una entrevista, escríbenos.
+Hola, soy de Equity Intrinsic. Creemos que a tu audiencia le sirve «Aprender a leer el análisis». Lo tienes aquí: https://equityintrinsic.com/aprender.html. Si quieres datos o una entrevista, escríbenos.

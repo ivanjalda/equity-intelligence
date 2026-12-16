@@ -4,12 +4,9 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Colocar el bloque de alta tras el segundo h2 y al final.
 
-5 guías con contenido sin forma de suscribirse.
+2 guías con contenido sin forma de suscribirse.
 
-- (raíz): 3 páginas
-- en: 2 páginas
-  - ejemplo: aprender.html
+- (raíz): 1 páginas
+- en: 1 páginas
   - ejemplo: aviso-legal.html
-  - ejemplo: como-funciona.html
-  - ejemplo: en/how-it-works.html
   - ejemplo: en/legal-notice.html

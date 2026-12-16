@@ -4,12 +4,13 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Article (14)
+## Article (19)
 - aprender.html
 - aviso-legal.html
 - como-funciona.html
 - en/how-it-works.html
 - en/intrinsic-value/index.html
+- en/intrinsic-value/undervalued-stocks.html
 - en/learn.html
 - en/legal-notice.html
 - en/legends-table/index.html
@@ -18,6 +19,10 @@
 - mesa-de-las-leyendas/index.html
 - mesa-de-las-leyendas/metodos.html
 - privacidad.html
+- valor-intrinseco/AMZN.html
+- valor-intrinseco/DOW.html
+- valor-intrinseco/PG.html
+- valor-intrinseco/acciones-infravaloradas.html
 - valor-intrinseco/index.html
 
 ## HowTo (4)

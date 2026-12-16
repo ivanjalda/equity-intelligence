@@ -43,27 +43,12 @@
   {
    "cobertura": 0.33,
    "idioma": "es",
-   "q": "acciones infravaloradas para principiantes"
-  },
-  {
-   "cobertura": 0.33,
-   "idioma": "es",
    "q": "análisis fundamental para principiantes para principiantes"
   },
   {
    "cobertura": 0.33,
    "idioma": "en",
-   "q": "undervalued stocks for beginners"
-  },
-  {
-   "cobertura": 0.33,
-   "idioma": "en",
    "q": "fundamental analysis for beginners for beginners"
-  },
-  {
-   "cobertura": 0.5,
-   "idioma": "es",
-   "q": "valor intrínseco de una acción para principiantes"
   },
   {
    "cobertura": 0.5,
@@ -74,11 +59,6 @@
    "cobertura": 0.5,
    "idioma": "es",
    "q": "calculadora de valor intrínseco para principiantes"
-  },
-  {
-   "cobertura": 0.5,
-   "idioma": "en",
-   "q": "intrinsic value of a stock for beginners"
   },
   {
    "cobertura": 0.5,
@@ -99,6 +79,16 @@
    "cobertura": 0.6,
    "idioma": "es",
    "q": "cómo calcular el valor intrínseco para principiantes"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
+   "q": "acciones infravaloradas para principiantes"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "en",
+   "q": "undervalued stocks for beginners"
   },
   {
    "cobertura": 0.0,
@@ -151,21 +141,6 @@
    "q": "fundamental analysis for beginners step by step"
   },
   {
-   "cobertura": 0.33,
-   "idioma": "es",
-   "q": "acciones infravaloradas paso a paso"
-  },
-  {
-   "cobertura": 0.33,
-   "idioma": "en",
-   "q": "undervalued stocks step by step"
-  },
-  {
-   "cobertura": 0.5,
-   "idioma": "es",
-   "q": "valor intrínseco de una acción paso a paso"
-  },
-  {
    "cobertura": 0.5,
    "idioma": "es",
    "q": "margen de seguridad en inversión paso a paso"
@@ -174,11 +149,6 @@
    "cobertura": 0.5,
    "idioma": "es",
    "q": "calculadora de valor intrínseco paso a paso"
-  },
-  {
-   "cobertura": 0.5,
-   "idioma": "en",
-   "q": "intrinsic value of a stock step by step"
   },
   {
    "cobertura": 0.5,
@@ -199,6 +169,16 @@
    "cobertura": 0.6,
    "idioma": "es",
    "q": "cómo calcular el valor intrínseco paso a paso"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
+   "q": "acciones infravaloradas paso a paso"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "en",
+   "q": "undervalued stocks step by step"
   },
   {
    "cobertura": 0.0,
@@ -251,21 +231,6 @@
    "q": "fundamental analysis for beginners example"
   },
   {
-   "cobertura": 0.33,
-   "idioma": "es",
-   "q": "acciones infravaloradas ejemplo"
-  },
-  {
-   "cobertura": 0.33,
-   "idioma": "en",
-   "q": "undervalued stocks example"
-  },
-  {
-   "cobertura": 0.5,
-   "idioma": "es",
-   "q": "valor intrínseco de una acción ejemplo"
-  },
-  {
    "cobertura": 0.5,
    "idioma": "es",
    "q": "margen de seguridad en inversión ejemplo"
@@ -274,11 +239,6 @@
    "cobertura": 0.5,
    "idioma": "es",
    "q": "calculadora de valor intrínseco ejemplo"
-  },
-  {
-   "cobertura": 0.5,
-   "idioma": "en",
-   "q": "intrinsic value of a stock example"
   },
   {
    "cobertura": 0.5,
@@ -299,6 +259,16 @@
    "cobertura": 0.6,
    "idioma": "es",
    "q": "cómo calcular el valor intrínseco ejemplo"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
+   "q": "acciones infravaloradas ejemplo"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "en",
+   "q": "undervalued stocks example"
   },
   {
    "cobertura": 0.0,
@@ -351,29 +321,9 @@
    "q": "fundamental analysis for beginners calculator"
   },
   {
-   "cobertura": 0.33,
-   "idioma": "es",
-   "q": "acciones infravaloradas calculadora"
-  },
-  {
-   "cobertura": 0.33,
-   "idioma": "en",
-   "q": "undervalued stocks calculator"
-  },
-  {
-   "cobertura": 0.5,
-   "idioma": "es",
-   "q": "valor intrínseco de una acción calculadora"
-  },
-  {
    "cobertura": 0.5,
    "idioma": "es",
    "q": "margen de seguridad en inversión calculadora"
-  },
-  {
-   "cobertura": 0.5,
-   "idioma": "en",
-   "q": "intrinsic value of a stock calculator"
   },
   {
    "cobertura": 0.5,
@@ -393,7 +343,17 @@
   {
    "cobertura": 0.67,
    "idioma": "es",
+   "q": "acciones infravaloradas calculadora"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "es",
    "q": "calculadora de valor intrínseco calculadora"
+  },
+  {
+   "cobertura": 0.67,
+   "idioma": "en",
+   "q": "undervalued stocks calculator"
   },
   {
    "cobertura": 0.67,
@@ -451,21 +411,6 @@
    "q": "fundamental analysis for beginners common mistakes"
   },
   {
-   "cobertura": 0.25,
-   "idioma": "es",
-   "q": "acciones infravaloradas errores comunes"
-  },
-  {
-   "cobertura": 0.25,
-   "idioma": "en",
-   "q": "undervalued stocks common mistakes"
-  },
-  {
-   "cobertura": 0.4,
-   "idioma": "es",
-   "q": "valor intrínseco de una acción errores comunes"
-  },
-  {
    "cobertura": 0.4,
    "idioma": "es",
    "q": "margen de seguridad en inversión errores comunes"
@@ -474,11 +419,6 @@
    "cobertura": 0.4,
    "idioma": "es",
    "q": "calculadora de valor intrínseco errores comunes"
-  },
-  {
-   "cobertura": 0.4,
-   "idioma": "en",
-   "q": "intrinsic value of a stock common mistakes"
   },
   {
    "cobertura": 0.4,
@@ -499,6 +439,26 @@
    "cobertura": 0.5,
    "idioma": "es",
    "q": "cómo calcular el valor intrínseco errores comunes"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "acciones infravaloradas errores comunes"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "undervalued stocks common mistakes"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "valor intrínseco de una acción errores comunes"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "en",
+   "q": "intrinsic value of a stock common mistakes"
   },
   {
    "cobertura": 0.0,
@@ -551,21 +511,6 @@
    "q": "fundamental analysis for beginners complete guide"
   },
   {
-   "cobertura": 0.25,
-   "idioma": "es",
-   "q": "acciones infravaloradas guía completa"
-  },
-  {
-   "cobertura": 0.25,
-   "idioma": "en",
-   "q": "undervalued stocks complete guide"
-  },
-  {
-   "cobertura": 0.4,
-   "idioma": "es",
-   "q": "valor intrínseco de una acción guía completa"
-  },
-  {
    "cobertura": 0.4,
    "idioma": "es",
    "q": "margen de seguridad en inversión guía completa"
@@ -574,11 +519,6 @@
    "cobertura": 0.4,
    "idioma": "es",
    "q": "calculadora de valor intrínseco guía completa"
-  },
-  {
-   "cobertura": 0.4,
-   "idioma": "en",
-   "q": "intrinsic value of a stock complete guide"
   },
   {
    "cobertura": 0.4,
@@ -601,6 +541,26 @@
    "q": "cómo calcular el valor intrínseco guía completa"
   },
   {
+   "cobertura": 0.5,
+   "idioma": "es",
+   "q": "acciones infravaloradas guía completa"
+  },
+  {
+   "cobertura": 0.5,
+   "idioma": "en",
+   "q": "undervalued stocks complete guide"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "valor intrínseco de una acción guía completa"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "en",
+   "q": "intrinsic value of a stock complete guide"
+  },
+  {
    "cobertura": 0.33,
    "idioma": "es",
    "q": "valoración por flujos de caja descontados fuentes de datos"
@@ -614,11 +574,6 @@
    "cobertura": 0.33,
    "idioma": "en",
    "q": "13F hedge fund holdings data sources"
-  },
-  {
-   "cobertura": 0.4,
-   "idioma": "es",
-   "q": "valor intrínseco de una acción fuentes de datos"
   },
   {
    "cobertura": 0.4,
@@ -679,6 +634,11 @@
    "cobertura": 0.5,
    "idioma": "en",
    "q": "undervalued stocks data sources"
+  },
+  {
+   "cobertura": 0.6,
+   "idioma": "es",
+   "q": "valor intrínseco de una acción fuentes de datos"
   },
   {
    "cobertura": 0.6,

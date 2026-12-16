@@ -4,16 +4,16 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## intrinsic (584 páginas)
+## value (585 páginas)
 Eje sugerido: en/intrinsic-value/index.html
 
-## value (584 páginas)
+## intrinsic (585 páginas)
 Eje sugerido: en/intrinsic-value/index.html
 
-## intrínseco (584 páginas)
+## valor (585 páginas)
 Eje sugerido: valor-intrinseco/index.html
 
-## valor (584 páginas)
+## intrínseco (585 páginas)
 Eje sugerido: valor-intrinseco/index.html
 
 ## estimate (583 páginas)
@@ -38,7 +38,7 @@ Eje sugerido: en/intrinsic-value/DELL.html
 Eje sugerido: en/intrinsic-value/AMP.html
 
 ## energy (28 páginas)
-Eje sugerido: en/intrinsic-value/D.html
+Eje sugerido: en/intrinsic-value/NEE.html
 
 ## Páginas huérfanas (0)
 

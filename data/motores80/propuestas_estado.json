@@ -13,8 +13,8 @@
   },
   {
    "borrador": "acciones-infravaloradas.html",
-   "cobertura": 0.5,
-   "estado": "pendiente"
+   "cobertura": 1.0,
+   "estado": "cubierta por otra página"
   },
   {
    "borrador": "an-lisis-fundamental-para-principiantes.html",
@@ -83,8 +83,8 @@
   },
   {
    "borrador": "intrinsic-value-of-a-stock.html",
-   "cobertura": 0.67,
-   "estado": "pendiente"
+   "cobertura": 1.0,
+   "estado": "cubierta por otra página"
   },
   {
    "borrador": "margen-de-seguridad-en-inversi-n.html",
@@ -98,8 +98,8 @@
   },
   {
    "borrador": "undervalued-stocks.html",
-   "cobertura": 0.5,
-   "estado": "pendiente"
+   "cobertura": 1.0,
+   "estado": "cubierta por otra página"
   },
   {
    "borrador": "valor-intr-nseco-de-una-acci-n.html",

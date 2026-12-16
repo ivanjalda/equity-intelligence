@@ -4,9 +4,6 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- valor intrínseco de una acción: ¿cuánto cuesta?
-- valor intrínseco de una acción: ¿cuál es la mejor opción?
-- valor intrínseco de una acción: errores comunes
 - valor intrínseco de una acción: guía paso a paso
 - cómo calcular el valor intrínseco: errores comunes
 - cómo calcular el valor intrínseco: guía paso a paso
@@ -14,7 +11,6 @@
 - margen de seguridad en inversión: ¿cuál es la mejor opción?
 - margen de seguridad en inversión: errores comunes
 - margen de seguridad en inversión: guía paso a paso
-- acciones infravaloradas: ¿cuánto cuesta?
 - acciones infravaloradas: ¿cuál es la mejor opción?
 - acciones infravaloradas: errores comunes
 - acciones infravaloradas: guía paso a paso
@@ -42,8 +38,6 @@
 - calculadora de valor intrínseco: ¿cuál es la mejor opción?
 - calculadora de valor intrínseco: errores comunes
 - calculadora de valor intrínseco: guía paso a paso
-- intrinsic value of a stock: how much does it cost?
-- intrinsic value of a stock: what is the best option?
 - intrinsic value of a stock: common mistakes
 - intrinsic value of a stock: step-by-step guide
 - how to calculate intrinsic value: how much does it cost?
@@ -54,7 +48,6 @@
 - margin of safety investing: what is the best option?
 - margin of safety investing: common mistakes
 - margin of safety investing: step-by-step guide
-- undervalued stocks: how much does it cost?
 - undervalued stocks: what is the best option?
 - undervalued stocks: common mistakes
 - undervalued stocks: step-by-step guide

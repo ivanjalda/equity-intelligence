@@ -4,6 +4,4 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Textos de acción con beneficio real; sin urgencia falsa ni promesas.
 
-| Página | Texto actual | Propuesta |
-|---|---|---|
-| en/learn.html | ES | Analyze intrinsic value for free |
+Todos los botones expresan una acción clara.

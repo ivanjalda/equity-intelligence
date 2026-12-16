@@ -4,6 +4,6 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- aprender: 1174 páginas
+- aprender: 1176 páginas
 - comparar: 6 páginas
 - comprar: 6 páginas

@@ -2,28 +2,40 @@
  "cubiertas": [
   {
    "idioma": "es",
+   "k": "valor intrínseco de una acción",
+   "mejor": 1.0,
+   "pagina": "valor-intrinseco/index.html"
+  },
+  {
+   "idioma": "es",
    "k": "cómo calcular el valor intrínseco",
    "mejor": 0.75,
-   "pagina": "valor-intrinseco/ZTS.html"
+   "pagina": "valor-intrinseco/acciones-infravaloradas.html"
+  },
+  {
+   "idioma": "es",
+   "k": "acciones infravaloradas",
+   "mejor": 1.0,
+   "pagina": "valor-intrinseco/acciones-infravaloradas.html"
+  },
+  {
+   "idioma": "en",
+   "k": "intrinsic value of a stock",
+   "mejor": 1.0,
+   "pagina": "en/intrinsic-value/index.html"
+  },
+  {
+   "idioma": "en",
+   "k": "undervalued stocks",
+   "mejor": 1.0,
+   "pagina": "en/intrinsic-value/undervalued-stocks.html"
   }
  ],
  "gaps": [
   {
    "idioma": "es",
-   "k": "valor intrínseco de una acción",
-   "mejor": 0.6666666666666666,
-   "pagina": "valor-intrinseco/index.html"
-  },
-  {
-   "idioma": "es",
    "k": "margen de seguridad en inversión",
    "mejor": 0.6666666666666666,
-   "pagina": "valor-intrinseco/ZTS.html"
-  },
-  {
-   "idioma": "es",
-   "k": "acciones infravaloradas",
-   "mejor": 0.5,
    "pagina": "valor-intrinseco/index.html"
   },
   {
@@ -64,27 +76,15 @@
   },
   {
    "idioma": "en",
-   "k": "intrinsic value of a stock",
-   "mejor": 0.6666666666666666,
-   "pagina": "en/legends-table/index.html"
-  },
-  {
-   "idioma": "en",
    "k": "how to calculate intrinsic value",
    "mejor": 0.6666666666666666,
-   "pagina": "en/intrinsic-value/index.html"
+   "pagina": "en/intrinsic-value/undervalued-stocks.html"
   },
   {
    "idioma": "en",
    "k": "margin of safety investing",
    "mejor": 0.6666666666666666,
-   "pagina": "en/intrinsic-value/ZTS.html"
-  },
-  {
-   "idioma": "en",
-   "k": "undervalued stocks",
-   "mejor": 0.5,
-   "pagina": "en/learn.html"
+   "pagina": "en/intrinsic-value/index.html"
   },
   {
    "idioma": "en",
@@ -120,7 +120,7 @@
    "idioma": "en",
    "k": "intrinsic value calculator",
    "mejor": 0.6666666666666666,
-   "pagina": "en/intrinsic-value/index.html"
+   "pagina": "en/intrinsic-value/undervalued-stocks.html"
   }
  ]
 }

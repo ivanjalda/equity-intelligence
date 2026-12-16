@@ -46,15 +46,15 @@ Sin sustituto en la lista de ideas: pedir a la IA o al director.
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 
-## Reemplazar `n04_friccion_pagina_pago` (nota 40.0)
-Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
-Sin sustituto en la lista de ideas: pedir a la IA o al director.
-
 ## Reemplazar `n05_bloque_siguiente_paso` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 
 ## Reemplazar `n16_schema_organizacion` (nota 40.0)
+Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
+Sin sustituto en la lista de ideas: pedir a la IA o al director.
+
+## Reemplazar `n17_twitter_cards` (nota 40.0)
 Motivo: casi nunca aporta hallazgos ni acciones, su resultado no cambia.
 Sin sustituto en la lista de ideas: pedir a la IA o al director.
 

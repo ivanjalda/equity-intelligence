@@ -4,4 +4,4 @@
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Cuanto más baja la nota, más visitantes se pierden.
 
-- 100/100 · aprender.html: sin problemas
+Sin páginas de conversión detectadas.

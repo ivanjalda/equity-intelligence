@@ -77,13 +77,6 @@
   {
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
-   "motor": "n04_friccion_pagina_pago",
-   "nota": 40.0,
-   "tipo": "reemplazo"
-  },
-  {
-   "idea": null,
-   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
    "motor": "n05_bloque_siguiente_paso",
    "nota": 40.0,
    "tipo": "reemplazo"
@@ -92,6 +85,13 @@
    "idea": null,
    "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
    "motor": "n16_schema_organizacion",
+   "nota": 40.0,
+   "tipo": "reemplazo"
+  },
+  {
+   "idea": null,
+   "motivo": "casi nunca aporta hallazgos ni acciones, su resultado no cambia",
+   "motor": "n17_twitter_cards",
    "nota": 40.0,
    "tipo": "reemplazo"
   }

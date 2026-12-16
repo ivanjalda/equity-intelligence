@@ -9,17 +9,17 @@
 | aprender.html | valor-intrinseco/index.html | Valor intrínseco de acciones de EE. UU. |
 | aprender.html | valor-intrinseco/ZTS.html | Valor intrínseco de Zoetis Inc. (ZTS): estimación |
 | aviso-legal.html | valor-intrinseco/index.html | Valor intrínseco de acciones de EE. UU. |
-| aviso-legal.html | valor-intrinseco/ZTS.html | Valor intrínseco de Zoetis Inc. (ZTS): estimación |
+| aviso-legal.html | valor-intrinseco/acciones-infravaloradas.html | Acciones infravaloradas de EE. UU. según su valor intrínseco |
 | como-funciona.html | mesa-de-las-leyendas/metodos.html | Cómo se puntúa cada método |
 | como-funciona.html | valor-intrinseco/index.html | Valor intrínseco de acciones de EE. UU. |
 | cookies.html | valor-intrinseco/index.html | Valor intrínseco de acciones de EE. UU. |
-| cookies.html | valor-intrinseco/ZTS.html | Valor intrínseco de Zoetis Inc. (ZTS): estimación |
+| cookies.html | valor-intrinseco/acciones-infravaloradas.html | Acciones infravaloradas de EE. UU. según su valor intrínseco |
 | en/cookies.html | en/legends-table/methods.html | How each method is scored |
 | en/cookies.html | en/legends-table/index.html | The Legends Table |
 | en/how-it-works.html | en/intrinsic-value/ITW.html | Illinois Tool Works Inc (ITW): intrinsic value estimate |
 | en/how-it-works.html | en/intrinsic-value/BBWI.html | Bath & Body Works, Inc. (BBWI): intrinsic value estimate |
+| en/index.html | en/intrinsic-value/undervalued-stocks.html | Undervalued U.S. stocks by intrinsic value |
 | en/index.html | en/intrinsic-value/BFAM.html | Bright Horizons Family Solutions Inc. (BFAM): intrinsic value estimate |
-| en/index.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
 | en/intrinsic-value/A.html | en/intrinsic-value/ZBRA.html | Zebra Technologies Corp (ZBRA): intrinsic value estimate |
 | en/intrinsic-value/A.html | en/intrinsic-value/WTS.html | Watts Water Technologies Inc (WTS): intrinsic value estimate |
 | en/intrinsic-value/AAON.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
