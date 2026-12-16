@@ -208,7 +208,10 @@ def pagina(t, c, en):
             o += '<table class="tb"><tr><th>Método</th><th>Estimación por acción</th></tr>'
         nm = {k: (a, b) for k, a, b in MET}
         for k, x in c["ms"]:
-            o += f"<tr><td>{nm[k][1 if en else 0]}</td><td>{n(x, en)} $</td></tr>" if not en else f"<tr><td>{nm[k][1]}</td><td>${n(x, True)}</td></tr>"
+            et = nm[k][1 if en else 0]
+            if k == "dcf":
+                et = f'<a href="{RUTA_DCF_EN if en else RUTA_DCF_ES}">{et}</a>'
+            o += f"<tr><td>{et}</td><td>{n(x, en)} $</td></tr>" if not en else f"<tr><td>{et}</td><td>${n(x, True)}</td></tr>"
         o += "</table>\n"
         esc = v.get("esc")
         if esc and len(esc) == 3:
@@ -242,7 +245,7 @@ def pagina(t, c, en):
 <p>Free account: verdict and estimated value of every company, markets, news and up to 5 favorites.</p>
 <p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/?t={qt}">See the full analysis of {html.escape(t)}</a></p>
 <p class="sm">Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a> · <a href="/en/how-it-works.html">How it works</a></p></div>
-<p><a href="/en/intrinsic-value/">All companies</a> · <a href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a> · <a href="{ruta_es}">Ver en español</a></p>
+<p><a href="/en/intrinsic-value/">All companies</a> · <a href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a> · <a href="/en/intrinsic-value/discounted-cash-flow.html">How DCF works</a> · <a href="{ruta_es}">Ver en español</a></p>
 '''
     else:
         o += f'''<h2>Cómo leer esto</h2>
@@ -251,7 +254,7 @@ def pagina(t, c, en):
 <p>Cuenta gratis: veredicto y valor estimado de cada empresa, mercados, noticias y hasta 5 favoritas.</p>
 <p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/?t={qt}">Ver el análisis completo de {html.escape(t)}</a></p>
 <p class="sm">Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a> · <a href="/como-funciona.html">Cómo funciona</a></p></div>
-<p><a href="/valor-intrinseco/">Todas las empresas</a> · <a href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a> · <a href="{ruta_en}">View in English</a></p>
+<p><a href="/valor-intrinseco/">Todas las empresas</a> · <a href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a> · <a href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona el DCF</a> · <a href="{ruta_en}">View in English</a></p>
 '''
     o += pie(en)
     return o
@@ -267,8 +270,8 @@ def indice(en, filas):
     o += f"<h1>{'Intrinsic value of U.S. stocks' if en else 'Valor intrínseco de acciones de EE. UU.'}</h1>\n"
     o += ("<p>Pick a company to see its estimate, the methods behind it and its financial health. Updated with each daily and weekly data run.</p>\n" if en else
           "<p>Elige una empresa para ver su estimación, los métodos que la forman y su salud financiera. Se actualiza con cada cálculo diario y semanal.</p>\n")
-    o += ('<p><a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">See today\'s undervalued stocks</a></p>\n' if en else
-          '<p><a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Ver las acciones infravaloradas de hoy</a></p>\n')
+    o += ('<p><a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">See today\'s undervalued stocks</a> <a class="cta cta2" href="/en/intrinsic-value/discounted-cash-flow.html">How a DCF valuation works</a></p>\n' if en else
+          '<p><a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Ver las acciones infravaloradas de hoy</a> <a class="cta cta2" href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona la valoración DCF</a></p>\n')
     o += ('<div class="planbox"><h2>Follow your companies for free</h2><p>Free account: verdict and estimated value of every company, markets, news and up to 5 favorites.</p><p><a class="cta" href="/en/?cuenta=crear">Create a free account</a></p><p class="sm">Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a></p></div>\n' if en else
           '<div class="planbox"><h2>Sigue tus empresas gratis</h2><p>Cuenta gratis: veredicto y valor estimado de cada empresa, mercados, noticias y hasta 5 favoritas.</p><p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a></p><p class="sm">Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a></p></div>\n')
     o += '<table class="tb"><tr><th>' + ("Company" if en else "Empresa") + "</th><th>" + ("Last close" if en else "Último cierre") + "</th><th>" + ("Model label" if en else "Etiqueta del modelo") + "</th></tr>\n"
@@ -377,6 +380,130 @@ def infravaloradas(en, filas):
     return o
 
 
+
+RUTA_DCF_ES, RUTA_DCF_EN = "/valor-intrinseco/flujo-de-caja-descontado.html", "/en/intrinsic-value/discounted-cash-flow.html"
+
+
+def _dcf_pasos(f0, g, r, term=0.025):
+    """Mismo cálculo que dcf() de scripts/engine.py, año a año, para enseñarlo en la página."""
+    filas, f, v = [], f0, 0.0
+    for y in range(1, 11):
+        gy = g if y <= 5 else g / 2
+        f *= 1 + gy
+        pv = f / (1 + r) ** y
+        v += pv
+        filas.append((y, gy, f, pv))
+    tv = f * (1 + term) / (r - term)
+    tv_pv = tv / (1 + r) ** 10
+    return filas, v, tv, tv_pv, v + tv_pv
+
+
+def dcf_pagina(en, filas):
+    """Página «Valoración por flujos de caja descontados / Discounted cash flow valuation»: explica el método DCF tal como
+    lo usa el modelo (parámetros reales de scripts/engine.py), con un ejemplo año a año de una empresa real con los datos de
+    hoy y la tabla de las principales empresas. Información, no asesoramiento."""
+    canon = RUTA_DCF_EN if en else RUTA_DCF_ES
+    con = [(t, nom, c) for t, nom, c in filas if isinstance(c["v"].get("dcf"), (int, float)) and c["v"]["dcf"] > 0
+           and all(isinstance(c["v"].get(k), (int, float)) for k in ("fcfps", "g", "r"))]
+    ej = next((x for x in con if x[0] == "AAPL"), con[0] if con else None)
+    fechas = sorted({M.get(t, {}).get("d", "") for t, _, _ in filas if M.get(t, {}).get("d")})
+    fecha = fechas[-1] if fechas else HOY
+    N = len(con)
+    pct = (lambda x: f"{x * 100:.1f}%") if en else (lambda x: f"{x * 100:.1f} %".replace(".", ","))
+    usd = (lambda x: f"${n(x, True)}") if en else (lambda x: f"{n(x, False)} $")
+    if en:
+        titulo = "Discounted cash flow (DCF) valuation: how it works, with a real example | Equity Intrinsic"
+        desc = f"How a discounted cash flow valuation estimates what a stock is worth: free cash flow, growth, discount rate and terminal value, with a year-by-year example and DCF estimates for {N} U.S. companies (close of {fecha}). Information, not advice."
+        h1 = "Discounted cash flow (DCF) valuation, step by step"
+    else:
+        titulo = "Valoración por flujos de caja descontados (DCF): cómo funciona, con un ejemplo real | Equity Intrinsic"
+        desc = f"Cómo estima un descuento de flujos de caja (DCF) lo que vale una acción: flujo de caja libre, crecimiento, tasa de descuento y valor terminal, con un ejemplo año a año y la estimación DCF de {N} empresas de EE. UU. (cierre del {fecha}). Información, no asesoramiento."
+        h1 = "Valoración por flujos de caja descontados (DCF), paso a paso"
+    o = cabecera(en, titulo, desc, canon, RUTA_DCF_ES, RUTA_DCF_EN)
+    o += f"<h1>{html.escape(h1)}</h1>\n"
+    if en:
+        o += "<p>A discounted cash flow (DCF) valuation estimates what a company is worth today by adding up the cash it is expected to generate in the future, with each future dollar <b>discounted</b> (worth less) the further away it is. It is one of the methods behind every intrinsic value estimate on Equity Intrinsic, and below you can see exactly how we calculate it, with real numbers.</p>\n"
+        o += '<div class="planbox"><h2>See the DCF of any U.S. company, free</h2><p>Free account: verdict and estimated value of every company, markets, news and up to 5 favorites.</p><p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/intrinsic-value/">All companies</a></p><p class="sm">Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a></p></div>\n'
+        o += "<h2>The 4 ingredients of our DCF</h2>\n<ol>\n"
+        o += "<li><b>Free cash flow per share.</b> Operating cash flow minus capital expenditure (capex), from the company's official SEC filings. We use the average of the last 3 years (7 for cyclical companies) to avoid relying on one unusual year, divided by the number of shares.</li>\n"
+        o += "<li><b>Growth.</b> The company's own earnings-per-share growth over the last years, capped between 0% and 12% a year (3% for cyclical companies). It applies in full for years 1 to 5 and at half the rate for years 6 to 10.</li>\n"
+        o += "<li><b>Discount rate.</b> What an investor asks for taking the risk: the official 10-year U.S. Treasury yield plus the stock's beta (how much it moves compared with the market over the last 5 years) times a 5.5% equity risk premium, kept between 7.5% and 13% (10% when there is not enough price history to measure the beta).</li>\n"
+        o += "<li><b>Terminal value.</b> After year 10 we assume the cash flow keeps growing forever at 2.5% a year, close to long-run inflation, and discount that value back to today.</li>\n</ol>\n"
+        o += "<p>The DCF result is then averaged with the other methods available for each company (Graham formula, historical multiples and others), because each method has blind spots.</p>\n"
+    else:
+        o += "<p>Una valoración por flujos de caja descontados (DCF, por sus siglas en inglés) estima lo que vale hoy una empresa sumando el dinero que se espera que genere en el futuro, y cada dólar futuro se <b>descuenta</b> (vale menos) cuanto más lejos está. Es uno de los métodos de cada estimación de valor intrínseco de Equity Intrinsic, y aquí puedes ver exactamente cómo lo calculamos, con cifras reales.</p>\n"
+        o += '<div class="planbox"><h2>Mira el DCF de cualquier empresa de EE. UU., gratis</h2><p>Cuenta gratis: veredicto y valor estimado de cada empresa, mercados, noticias y hasta 5 favoritas.</p><p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/valor-intrinseco/">Todas las empresas</a></p><p class="sm">Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a></p></div>\n'
+        o += "<h2>Los 4 ingredientes de nuestro DCF</h2>\n<ol>\n"
+        o += "<li><b>Flujo de caja libre por acción.</b> Flujo de caja de las operaciones menos la inversión en activos (capex), de las cuentas oficiales de la empresa en la SEC. Usamos la media de los 3 últimos años (7 en empresas cíclicas) para no depender de un año raro, dividida entre el número de acciones.</li>\n"
+        o += "<li><b>Crecimiento.</b> El crecimiento del beneficio por acción de la propia empresa en los últimos años, limitado entre el 0 % y el 12 % anual (3 % en empresas cíclicas). Se aplica entero los años 1 a 5 y a la mitad los años 6 a 10.</li>\n"
+        o += "<li><b>Tasa de descuento.</b> Lo que exige un inversor por asumir el riesgo: la rentabilidad oficial del bono del Tesoro de EE. UU. a 10 años más la beta de la acción (cuánto se mueve frente al mercado en los últimos 5 años) por una prima de riesgo del 5,5 %, entre el 7,5 % y el 13 % (un 10 % si no hay historial de precios suficiente para medir la beta).</li>\n"
+        o += "<li><b>Valor terminal.</b> A partir del año 10 suponemos que el flujo de caja sigue creciendo para siempre al 2,5 % anual, cerca de la inflación a largo plazo, y ese valor también se descuenta a hoy.</li>\n</ol>\n"
+        o += "<p>Después, el resultado del DCF se promedia con los demás métodos disponibles para cada empresa (fórmula de Graham, múltiplos históricos y otros), porque cada método tiene puntos ciegos.</p>\n"
+    if ej:
+        t, nom, c = ej
+        v = c["v"]
+        pasos, suma, tv, tv_pv, tot = _dcf_pasos(v["fcfps"], v["g"], v["r"])
+        pre = f"/en/intrinsic-value/{t}.html" if en else f"/valor-intrinseco/{t}.html"
+        if en:
+            o += f'<h2>Real example: {html.escape(nom)} ({t})</h2>\n<p>With today\'s data: free cash flow per share <b>{usd(v["fcfps"])}</b>, growth <b>{pct(v["g"])}</b> a year, discount rate <b>{pct(v["r"])}</b>' + (f' (beta {v["beta"]:.2f})' if isinstance(v.get("beta"), (int, float)) else "") + '.</p>\n'
+            o += '<table class="tb"><tr><th>Year</th><th>Growth</th><th>Free cash flow per share</th><th>Value today</th></tr>\n'
+            for y, gy, f, pv in pasos:
+                o += f"<tr><td>{y}</td><td>{pct(gy)}</td><td>{usd(f)}</td><td>{usd(pv)}</td></tr>\n"
+            o += "</table>\n"
+            o += f'<p>Years 1-10 add up to <b>{usd(suma)}</b> in today\'s money. The terminal value (year 10 onwards, growing 2.5%) is {usd(tv)}, worth <b>{usd(tv_pv)}</b> today. DCF estimate: <b>{usd(tot)}</b> per share, against a last close of <b>{usd(c["p"])}</b>. Small differences of a few cents with the company page come from rounding.</p>\n'
+            o += f'<p>The DCF is only one of the methods: see the <a href="{pre}">full intrinsic value estimate of {html.escape(nom)}</a>, with its other methods, scenarios and margin of safety.</p>\n'
+        else:
+            o += f'<h2>Ejemplo real: {html.escape(nom)} ({t})</h2>\n<p>Con los datos de hoy: flujo de caja libre por acción <b>{usd(v["fcfps"])}</b>, crecimiento <b>{pct(v["g"])}</b> anual, tasa de descuento <b>{pct(v["r"])}</b>' + (f' (beta {str(round(v["beta"], 2)).replace(".", ",")})' if isinstance(v.get("beta"), (int, float)) else "") + '.</p>\n'
+            o += '<table class="tb"><tr><th>Año</th><th>Crecimiento</th><th>Flujo de caja libre por acción</th><th>Valor hoy</th></tr>\n'
+            for y, gy, f, pv in pasos:
+                o += f"<tr><td>{y}</td><td>{pct(gy)}</td><td>{usd(f)}</td><td>{usd(pv)}</td></tr>\n"
+            o += "</table>\n"
+            o += f'<p>Los años 1 a 10 suman <b>{usd(suma)}</b> en dinero de hoy. El valor terminal (del año 10 en adelante, creciendo un 2,5 %) es de {usd(tv)}, que hoy valen <b>{usd(tv_pv)}</b>. Estimación DCF: <b>{usd(tot)}</b> por acción, frente a un último cierre de <b>{usd(c["p"])}</b>. Las diferencias de unos céntimos con la ficha de la empresa son de redondeo.</p>\n'
+            o += f'<p>El DCF es solo uno de los métodos: mira la <a href="{pre}">estimación completa del valor intrínseco de {html.escape(nom)}</a>, con sus otros métodos, escenarios y margen de seguridad.</p>\n'
+    top = con[:25]
+    if top:
+        if en:
+            o += f'<h2>DCF estimate of the main U.S. companies</h2>\n<p>Last close: <b>{fecha}</b>. The DCF alone is not our final estimate; open each company to see all its methods.</p>\n'
+            o += '<table class="tb"><tr><th>Company</th><th>Last close</th><th>DCF per share</th><th>Discount rate</th></tr>\n'
+        else:
+            o += f'<h2>Estimación DCF de las principales empresas de EE. UU.</h2>\n<p>Último cierre: <b>{fecha}</b>. El DCF por sí solo no es nuestra estimación final; abre cada empresa para ver todos sus métodos.</p>\n'
+            o += '<table class="tb"><tr><th>Empresa</th><th>Último cierre</th><th>DCF por acción</th><th>Tasa de descuento</th></tr>\n'
+        for t, nom, c in top:
+            pre = f"/en/intrinsic-value/{t}.html" if en else f"/valor-intrinseco/{t}.html"
+            o += f'<tr><td><a href="{pre}">{html.escape(nom)} ({t})</a></td><td>{usd(c["p"])}</td><td>{usd(c["v"]["dcf"])}</td><td>{pct(c["v"]["r"])}</td></tr>\n'
+        o += "</table>\n"
+    if en:
+        faq = [("What is a discounted cash flow (DCF) valuation?", "A way to estimate what a business is worth today by projecting the free cash flow it will generate and discounting each future year back to today with a rate that reflects risk."),
+               ("Why discount future cash?", "A dollar received in ten years is worth less than a dollar today: it could have been invested in the meantime, and it is less certain. The discount rate measures both."),
+               ("What are the weak points of a DCF?", "It is very sensitive to growth and the discount rate: a small change moves the result a lot. It does not work for companies with negative free cash flow, which is why we average it with other methods and show pessimistic and optimistic scenarios."),
+               ("Is a stock below its DCF a buy?", "No. It is general information from a simplified model with public data that can be wrong or out of date. A low price can reflect real problems the model does not see. Investing involves the risk of losing money.")]
+        o += "<h2>Frequently asked questions</h2>\n"
+    else:
+        faq = [("¿Qué es una valoración por flujos de caja descontados (DCF)?", "Una forma de estimar lo que vale hoy un negocio proyectando el flujo de caja libre que generará y descontando cada año futuro a hoy con una tasa que refleja el riesgo."),
+               ("¿Por qué se descuenta el dinero futuro?", "Un dólar que llega dentro de diez años vale menos que un dólar hoy: se podría haber invertido mientras tanto y es menos seguro. La tasa de descuento mide las dos cosas."),
+               ("¿Qué puntos débiles tiene el DCF?", "Es muy sensible al crecimiento y a la tasa de descuento: un cambio pequeño mueve mucho el resultado. No sirve para empresas con flujo de caja libre negativo; por eso lo promediamos con otros métodos y mostramos escenarios pesimista y optimista."),
+               ("¿Una acción por debajo de su DCF es una compra?", "No. Es información general de un modelo simplificado con datos públicos que pueden ser erróneos o estar desfasados. Un precio bajo puede reflejar problemas reales que el modelo no ve. Invertir conlleva riesgo de perder dinero.")]
+        o += "<h2>Preguntas frecuentes</h2>\n"
+    for q, a in faq:
+        o += f"<h3>{html.escape(q)}</h3>\n<p>{html.escape(a)}</p>\n"
+    if en:
+        o += f'<p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a></p>\n<p><a href="/en/intrinsic-value/">All companies</a> · <a href="/en/learn.html">Learn</a> · <a href="{RUTA_DCF_ES}">Ver en español</a></p>\n'
+    else:
+        o += f'<p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a></p>\n<p><a href="/valor-intrinseco/">Todas las empresas</a> · <a href="/aprender.html">Aprender</a> · <a href="{RUTA_DCF_EN}">View in English</a></p>\n'
+    o += pie(en)
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Article", "headline": h1, "url": SITIO + canon, "description": desc, "inLanguage": "en" if en else "es", "dateModified": HOY,
+         "author": {"@type": "Organization", "name": "Equity Intrinsic"},
+         "publisher": {"@type": "Organization", "name": "Equity Intrinsic", "url": SITIO + "/", "parentOrganization": {"@type": "Organization", "name": "Community16 LLC"}}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Equity Intrinsic", "item": SITIO + ("/en/" if en else "/")},
+            {"@type": "ListItem", "position": 2, "name": "Intrinsic value" if en else "Valor intrínseco", "item": SITIO + ("/en/intrinsic-value/" if en else "/valor-intrinseco/")},
+            {"@type": "ListItem", "position": 3, "name": h1, "item": SITIO + canon}]},
+        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]}
+    o = o.replace("</head>", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n</head>", 1)
+    return o
+
+
 filas = []
 vistos = set()
 for t in lista:
@@ -409,7 +536,9 @@ for t, nom, c in filas:
 (raiz / "en/intrinsic-value/index.html").write_text(indice(True, filas), encoding="utf-8")
 (raiz / "valor-intrinseco/acciones-infravaloradas.html").write_text(infravaloradas(False, filas), encoding="utf-8")
 (raiz / "en/intrinsic-value/undervalued-stocks.html").write_text(infravaloradas(True, filas), encoding="utf-8")
-urls = ["/valor-intrinseco/", "/en/intrinsic-value/", "/valor-intrinseco/acciones-infravaloradas.html", "/en/intrinsic-value/undervalued-stocks.html"] + urls
+(raiz / RUTA_DCF_ES.lstrip("/")).write_text(dcf_pagina(False, filas), encoding="utf-8")
+(raiz / RUTA_DCF_EN.lstrip("/")).write_text(dcf_pagina(True, filas), encoding="utf-8")
+urls = ["/valor-intrinseco/", "/en/intrinsic-value/", "/valor-intrinseco/acciones-infravaloradas.html", "/en/intrinsic-value/undervalued-stocks.html", RUTA_DCF_ES, RUTA_DCF_EN] + urls
 
 # mapa del sitio: se quitan las líneas generadas antes y se ponen las de hoy
 sm = raiz / "sitemap.xml"
