@@ -245,7 +245,7 @@ def pagina(t, c, en):
 <p>Free account: verdict and estimated value of every company, markets, news and up to 5 favorites.</p>
 <p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/?t={qt}">See the full analysis of {html.escape(t)}</a></p>
 <p class="sm">Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a> · <a href="/en/how-it-works.html">How it works</a></p></div>
-<p><a href="/en/intrinsic-value/">All companies</a> · <a href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a> · <a href="/en/intrinsic-value/discounted-cash-flow.html">How DCF works</a> · <a href="/en/intrinsic-value/margin-of-safety.html">Margin of safety</a> · <a href="{ruta_es}">Ver en español</a></p>
+<p><a href="/en/intrinsic-value/">All companies</a> · <a href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a> · <a href="/en/intrinsic-value/discounted-cash-flow.html">How DCF works</a> · <a href="/en/intrinsic-value/margin-of-safety.html">Margin of safety</a> · <a href="/en/intrinsic-value/13f-big-funds.html">Big funds (13F)</a> · <a href="{ruta_es}">Ver en español</a></p>
 '''
     else:
         o += f'''<h2>Cómo leer esto</h2>
@@ -254,7 +254,7 @@ def pagina(t, c, en):
 <p>Cuenta gratis: veredicto y valor estimado de cada empresa, mercados, noticias y hasta 5 favoritas.</p>
 <p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/?t={qt}">Ver el análisis completo de {html.escape(t)}</a></p>
 <p class="sm">Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a> · <a href="/como-funciona.html">Cómo funciona</a></p></div>
-<p><a href="/valor-intrinseco/">Todas las empresas</a> · <a href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a> · <a href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona el DCF</a> · <a href="/valor-intrinseco/margen-de-seguridad.html">Margen de seguridad</a> · <a href="{ruta_en}">View in English</a></p>
+<p><a href="/valor-intrinseco/">Todas las empresas</a> · <a href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a> · <a href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona el DCF</a> · <a href="/valor-intrinseco/margen-de-seguridad.html">Margen de seguridad</a> · <a href="/valor-intrinseco/grandes-fondos-13f.html">Grandes fondos (13F)</a> · <a href="{ruta_en}">View in English</a></p>
 '''
     o += pie(en)
     return o
@@ -270,8 +270,8 @@ def indice(en, filas):
     o += f"<h1>{'Intrinsic value of U.S. stocks' if en else 'Valor intrínseco de acciones de EE. UU.'}</h1>\n"
     o += ("<p>Pick a company to see its estimate, the methods behind it and its financial health. Updated with each daily and weekly data run.</p>\n" if en else
           "<p>Elige una empresa para ver su estimación, los métodos que la forman y su salud financiera. Se actualiza con cada cálculo diario y semanal.</p>\n")
-    o += ('<p><a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">See today\'s undervalued stocks</a> <a class="cta cta2" href="/en/intrinsic-value/discounted-cash-flow.html">How a DCF valuation works</a> <a class="cta cta2" href="/en/intrinsic-value/margin-of-safety.html">What is the margin of safety?</a></p>\n' if en else
-          '<p><a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Ver las acciones infravaloradas de hoy</a> <a class="cta cta2" href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona la valoración DCF</a> <a class="cta cta2" href="/valor-intrinseco/margen-de-seguridad.html">¿Qué es el margen de seguridad?</a></p>\n')
+    o += ('<p><a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">See today\'s undervalued stocks</a> <a class="cta cta2" href="/en/intrinsic-value/discounted-cash-flow.html">How a DCF valuation works</a> <a class="cta cta2" href="/en/intrinsic-value/margin-of-safety.html">What is the margin of safety?</a> <a class="cta cta2" href="/en/intrinsic-value/13f-big-funds.html">What the big funds bought (13F)</a></p>\n' if en else
+          '<p><a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Ver las acciones infravaloradas de hoy</a> <a class="cta cta2" href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona la valoración DCF</a> <a class="cta cta2" href="/valor-intrinseco/margen-de-seguridad.html">¿Qué es el margen de seguridad?</a> <a class="cta cta2" href="/valor-intrinseco/grandes-fondos-13f.html">Qué compran los grandes fondos (13F)</a></p>\n')
     o += ('<div class="planbox"><h2>Follow your companies for free</h2><p>Free account: verdict and estimated value of every company, markets, news and up to 5 favorites.</p><p><a class="cta" href="/en/?cuenta=crear">Create a free account</a></p><p class="sm">Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a></p></div>\n' if en else
           '<div class="planbox"><h2>Sigue tus empresas gratis</h2><p>Cuenta gratis: veredicto y valor estimado de cada empresa, mercados, noticias y hasta 5 favoritas.</p><p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a></p><p class="sm">Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a></p></div>\n')
     o += '<table class="tb"><tr><th>' + ("Company" if en else "Empresa") + "</th><th>" + ("Last close" if en else "Último cierre") + "</th><th>" + ("Model label" if en else "Etiqueta del modelo") + "</th></tr>\n"
@@ -609,6 +609,118 @@ def margen_pagina(en, filas):
     return o
 
 
+RUTA_13F_ES, RUTA_13F_EN = "/valor-intrinseco/grandes-fondos-13f.html", "/en/intrinsic-value/13f-big-funds.html"
+
+
+def fondos_pagina(en):
+    """Página «Grandes fondos 13F / 13F filings of the big funds»: qué es el formulario 13F de la SEC, qué acciones
+    repiten los grandes gestores, qué compraron y vendieron en el último trimestre (data/13f.json, motor funds.py) y,
+    al lado, el margen de seguridad de nuestro modelo cuando la empresa tiene ficha (PARES). Información, no asesoramiento."""
+    p13 = raiz / "data/13f.json"
+    if not p13.exists():
+        return None
+    F = json.loads(p13.read_text(encoding="utf-8"))
+    mans = F.get("managers") or []
+    if not mans or not F.get("top"):
+        return None
+    canon = RUTA_13F_EN if en else RUTA_13F_ES
+    N = F.get("total") or sum(1 for m in mans if not m.get("stale"))
+    q = F.get("quarter", "")
+    trim = q.replace("-T", " Q") if en else q.replace("-T", " T")
+    if "Q" in trim and en:
+        a, b = trim.split(" Q")
+        trim = f"Q{b} {a}"
+    elif " T" in trim:
+        a, b = trim.split(" T")
+        trim = f"{b}.º trimestre de {a}"
+    per = max((m.get("period", "") for m in mans if not m.get("stale")), default="")
+    pc = (lambda x: f"{x:.1f}%") if en else (lambda x: f"{n(x, False, 1)} %")
+    VE = 1 if en else 0
+
+    def celda_modelo(t):
+        if t and t in PARES:
+            nom, c = PARES[t]
+            pre = f"/en/intrinsic-value/{t}.html" if en else f"/valor-intrinseco/{t}.html"
+            if c.get("mg") is None:
+                return f'<a href="{pre}">{"See page" if en else "Ver ficha"}</a>'
+            return f'<a href="{pre}">{pc(c["mg"])} · {html.escape(VER.get(c["verdict"], ("-", "-"))[VE])}</a>'
+        return "—"
+
+    def tabla(lista_, col):
+        s = '<div style="overflow-x:auto"><table class="tb"><tr><th>' + ("Company" if en else "Empresa") + f"</th><th>{col}</th><th>" + \
+            ("Margin of safety per our model" if en else "Margen de seguridad según nuestro modelo") + "</th></tr>\n"
+        for x in lista_[:12]:
+            t = x.get("ticker")
+            s += f'<tr><td>{html.escape(x.get("name", ""))}{" (" + t + ")" if t else ""}</td><td>{x.get("funds", 0)}</td><td>{celda_modelo(t)}</td></tr>\n'
+        return s + "</table></div>\n"
+
+    if en:
+        titulo = f"13F filings: what the big funds own and bought | Equity Intrinsic"
+        desc = f"What SEC Form 13F is and what {N} famous funds (Buffett, Dalio, Tepper…) own, bought and sold in {trim}, with our model's margin of safety."
+        h1 = f"13F filings: what the big funds own, bought and sold ({trim})"
+    else:
+        titulo = f"Grandes fondos 13F: qué tienen, compran y venden | Equity Intrinsic"
+        desc = f"Qué es el formulario 13F y qué tienen, compraron y vendieron {N} grandes fondos (Buffett, Dalio, Tepper…) en el {trim}, con el margen de seguridad del modelo."
+        h1 = f"Grandes fondos 13F: qué tienen, qué compran y qué venden ({trim})"
+    o = cabecera(en, titulo, desc, canon, RUTA_13F_ES, RUTA_13F_EN)
+    o += f"<h1>{html.escape(h1)}</h1>\n"
+    if en:
+        o += f"<p>Every quarter, investment managers with more than $100 million in U.S. stocks must tell the SEC what they own, on <b>Form 13F</b>, within 45 days after the quarter ends. That is how we know what Warren Buffett, Ray Dalio or Stanley Druckenmiller hold. Below: the stocks that {N} big funds repeat the most, what they bought and sold in their latest filing (period ending {per}), and, next to each one, the margin of safety our model estimates today.</p>\n"
+        o += '<div class="planbox"><h2>Check any of these companies, free</h2><p>Free account: verdict and estimated value of every U.S. company, markets, news and up to 5 favorites.</p><p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/legends-table/">Open the Legends Table</a></p><p class="sm">Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a></p></div>\n'
+        o += f"<h2>The stocks the big funds repeat the most</h2>\n<p>How many of the {N} funds have each company among their 15 largest positions:</p>\n" + tabla(F["top"], "Funds")
+        o += f"<h2>What they bought the most in {trim}</h2>\n<p>Number of funds that opened a new position or increased it by 20% or more:</p>\n" + tabla(F.get("buys") or [], "Funds buying")
+        o += f"<h2>What they sold the most in {trim}</h2>\n<p>Number of funds that cut a position by 20% or more or sold it completely:</p>\n" + tabla(F.get("sells") or [], "Funds selling")
+        o += "<h2>The funds we follow</h2>\n"
+        o += '<div style="overflow-x:auto"><table class="tb"><tr><th>Manager</th><th>Fund</th><th>Period</th><th>Positions</th><th>Largest position</th></tr>\n'
+    else:
+        o += f"<p>Cada trimestre, los gestores con más de 100 millones de dólares en acciones de EE. UU. tienen que contar a la SEC qué tienen, con el <b>formulario 13F</b>, como mucho 45 días después del cierre del trimestre. Así se sabe qué tienen Warren Buffett, Ray Dalio o Stanley Druckenmiller. Aquí tienes las acciones que más repiten {N} grandes fondos, qué compraron y vendieron en su último informe (periodo cerrado el {per}) y, al lado de cada una, el margen de seguridad que estima hoy nuestro modelo.</p>\n"
+        o += '<div class="planbox"><h2>Consulta gratis cualquiera de estas empresas</h2><p>Cuenta gratis: veredicto y valor estimado de cada empresa de EE. UU., mercados, noticias y hasta 5 favoritas.</p><p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/mesa-de-las-leyendas/">Abrir la Mesa de las Leyendas</a></p><p class="sm">Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a></p></div>\n'
+        o += f"<h2>Las acciones que más repiten los grandes fondos</h2>\n<p>En cuántos de los {N} fondos está cada empresa entre sus 15 mayores posiciones:</p>\n" + tabla(F["top"], "Fondos")
+        o += f"<h2>Lo que más compraron en el {trim}</h2>\n<p>Número de fondos que abrieron una posición nueva o la subieron un 20 % o más:</p>\n" + tabla(F.get("buys") or [], "Fondos que compran")
+        o += f"<h2>Lo que más vendieron en el {trim}</h2>\n<p>Número de fondos que bajaron una posición un 20 % o más o la vendieron entera:</p>\n" + tabla(F.get("sells") or [], "Fondos que venden")
+        o += "<h2>Los fondos que seguimos</h2>\n"
+        o += '<div style="overflow-x:auto"><table class="tb"><tr><th>Gestor</th><th>Fondo</th><th>Periodo</th><th>Posiciones</th><th>Mayor posición</th></tr>\n'
+    for m in mans:
+        pos = m.get("positions") or []
+        mayor = pos[0] if pos else None
+        my = (f'{html.escape(mayor.get("name", ""))}{" (" + mayor["ticker"] + ")" if mayor.get("ticker") else ""} · {pc(mayor.get("pct", 0))}') if mayor else "—"
+        nota = (" (older filing)" if en else " (informe antiguo)") if m.get("stale") else ""
+        o += f'<tr><td>{html.escape(m.get("who", ""))}</td><td>{html.escape(m.get("name", ""))}</td><td>{m.get("period", "")}{nota}</td><td>{m.get("count", 0)}</td><td>{my}</td></tr>\n'
+    o += "</table></div>\n"
+    if en:
+        o += "<h2>What a 13F does not tell you</h2>\n<ul>\n<li>It arrives late: up to 45 days after the quarter ends, so the fund may have already sold.</li>\n<li>It only shows long positions in U.S.-listed stocks and some other securities: no short positions, no cash, no bonds and no foreign shares.</li>\n<li>It does not say why they bought or at what price.</li>\n</ul>\n<p>That is why copying a fund blindly is risky. A better use: take its ideas as a starting point and check if the price still leaves a margin of safety. <a href=\"/en/intrinsic-value/margin-of-safety.html\">How the margin of safety is calculated</a>.</p>\n"
+        faq = [("What is a 13F filing?", "A quarterly report that investment managers with more than $100 million in qualifying U.S. securities must file with the SEC, listing their long positions at the end of the quarter."),
+               ("When are 13F filings published?", "Within 45 days after the end of each calendar quarter: around mid-February, mid-May, mid-August and mid-November."),
+               ("Can I copy what Warren Buffett buys?", "You can see what Berkshire Hathaway reported, but with a delay of up to 45 days and without knowing the price or the reason. It is general information, not a recommendation; investing involves the risk of losing money."),
+               ("Where does this data come from?", "From the official 13F filings on the SEC's EDGAR system, read automatically by our model and updated when new filings appear.")]
+        o += "<h2>Frequently asked questions</h2>\n"
+    else:
+        o += "<h2>Lo que un 13F no te cuenta</h2>\n<ul>\n<li>Llega tarde: hasta 45 días después de cerrar el trimestre, así que el fondo puede haber vendido ya.</li>\n<li>Solo enseña posiciones largas en acciones que cotizan en EE. UU. y algunos otros valores: no hay posiciones cortas, ni efectivo, ni bonos, ni acciones extranjeras.</li>\n<li>No dice por qué compraron ni a qué precio.</li>\n</ul>\n<p>Por eso copiar a un fondo a ciegas es arriesgado. Un uso mejor: tomar sus ideas como punto de partida y comprobar si el precio todavía deja margen de seguridad. <a href=\"/valor-intrinseco/margen-de-seguridad.html\">Cómo se calcula el margen de seguridad</a>.</p>\n"
+        faq = [("¿Qué es el formulario 13F?", "Un informe trimestral que deben presentar a la SEC los gestores con más de 100 millones de dólares en valores de EE. UU. que cuentan para el 13F, con sus posiciones largas al cierre del trimestre."),
+               ("¿Cuándo se publican los 13F?", "Como mucho 45 días después de cada trimestre natural: hacia mediados de febrero, mayo, agosto y noviembre."),
+               ("¿Puedo copiar lo que compra Warren Buffett?", "Puedes ver lo que declaró Berkshire Hathaway, pero con hasta 45 días de retraso y sin saber el precio ni el motivo. Es información general, no una recomendación; invertir conlleva riesgo de perder dinero."),
+               ("¿De dónde salen estos datos?", "De los informes 13F oficiales del sistema EDGAR de la SEC, que nuestro modelo lee de forma automática y actualiza cuando aparecen informes nuevos.")]
+        o += "<h2>Preguntas frecuentes</h2>\n"
+    for qq, a in faq:
+        o += f"<h3>{html.escape(qq)}</h3>\n<p>{html.escape(a)}</p>\n"
+    if en:
+        o += f'<p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a></p>\n<p><a href="/en/legends-table/">Legends Table</a> · <a href="/en/intrinsic-value/">All companies</a> · <a href="/en/learn.html">Learn</a> · <a href="{RUTA_13F_ES}">Ver en español</a></p>\n'
+    else:
+        o += f'<p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a></p>\n<p><a href="/mesa-de-las-leyendas/">Mesa de las Leyendas</a> · <a href="/valor-intrinseco/">Todas las empresas</a> · <a href="/aprender.html">Aprender</a> · <a href="{RUTA_13F_EN}">View in English</a></p>\n'
+    o += pie(en)
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Article", "headline": h1, "url": SITIO + canon, "description": desc, "inLanguage": "en" if en else "es", "dateModified": HOY,
+         "author": {"@type": "Organization", "name": "Equity Intrinsic"},
+         "publisher": {"@type": "Organization", "name": "Equity Intrinsic", "url": SITIO + "/", "parentOrganization": {"@type": "Organization", "name": "Community16 LLC"}}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Equity Intrinsic", "item": SITIO + ("/en/" if en else "/")},
+            {"@type": "ListItem", "position": 2, "name": "Intrinsic value" if en else "Valor intrínseco", "item": SITIO + ("/en/intrinsic-value/" if en else "/valor-intrinseco/")},
+            {"@type": "ListItem", "position": 3, "name": h1, "item": SITIO + canon}]},
+        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": qq, "acceptedAnswer": {"@type": "Answer", "text": a}} for qq, a in faq]}]}
+    o = o.replace("</head>", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n</head>", 1)
+    return o
+
+
 filas = []
 vistos = set()
 for t in lista:
@@ -645,7 +757,13 @@ for t, nom, c in filas:
 (raiz / RUTA_DCF_EN.lstrip("/")).write_text(dcf_pagina(True, filas), encoding="utf-8")
 (raiz / RUTA_MS_ES.lstrip("/")).write_text(margen_pagina(False, filas), encoding="utf-8")
 (raiz / RUTA_MS_EN.lstrip("/")).write_text(margen_pagina(True, filas), encoding="utf-8")
-urls = ["/valor-intrinseco/", "/en/intrinsic-value/", "/valor-intrinseco/acciones-infravaloradas.html", "/en/intrinsic-value/undervalued-stocks.html", RUTA_DCF_ES, RUTA_DCF_EN, RUTA_MS_ES, RUTA_MS_EN] + urls
+F13 = []
+for _en, _ruta in ((False, RUTA_13F_ES), (True, RUTA_13F_EN)):
+    _o = fondos_pagina(_en)
+    if _o:
+        (raiz / _ruta.lstrip("/")).write_text(_o, encoding="utf-8")
+        F13.append(_ruta)
+urls = ["/valor-intrinseco/", "/en/intrinsic-value/", "/valor-intrinseco/acciones-infravaloradas.html", "/en/intrinsic-value/undervalued-stocks.html", RUTA_DCF_ES, RUTA_DCF_EN, RUTA_MS_ES, RUTA_MS_EN] + F13 + urls
 
 # mapa del sitio: se quitan las líneas generadas antes y se ponen las de hoy
 sm = raiz / "sitemap.xml"
