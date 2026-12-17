@@ -361,7 +361,7 @@ def index_page(lg, data, recs):
 <p class="lede">{e(T['lede'])}</p>
 {legal}
 <div class="stepgrid"><div><b>{e(T['step1'])}</b>{e(T['step1t'])}</div><div><b>{e(T['step2'])}</b>{e(T['step2t'])}</div><div><b>{e(T['step3'])}</b>{e(T['step3t'])}</div><div><b>{e(T['step4'])}</b>{e(T['step4t'])}</div></div>
-<a class="btn2" href="{PATH[lg]['methods']}">{e(T['how'])} →</a>
+<a class="btn2" href="{PATH[lg]['methods']}">{e(T['how'])} →</a> <a class="btn2" href="{'/en/intrinsic-value/13f-big-funds.html' if en else '/valor-intrinseco/grandes-fondos-13f.html'}">{'What the big funds bought (13F)' if en else 'Qué compran los grandes fondos (13F)'} →</a>
 </div>
 <aside class="feat"><div class="k">{e(T['feat_k'])}</div><div class="tk">{e(f['t'])}</div><div class="nm" style="color:var(--m)">{e(f['name'])} · {L.fnum(f['price'], '$', 2, lg)} ({'close' if en else 'cierre'} {e(f['price_date'])})</div>
 <div class="strip">{fstrip}</div>{bar(ft)}<div class="tl">{e(tally_text(ft, lg))}</div><div class="cs">{e(f['consensus'][lg])}</div>
