@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "landings": [
   {
    "borrador": "13f-hedge-fund-holdings.html",
@@ -38,8 +38,8 @@
   },
   {
    "borrador": "discounted-cash-flow-valuation.html",
-   "cobertura": 0.0,
-   "estado": "pendiente"
+   "cobertura": 1.0,
+   "estado": "cubierta por otra página"
   },
   {
    "borrador": "fundamental-analysis-for-beginners.html",
@@ -63,13 +63,13 @@
   },
   {
    "borrador": "grandes-fondos-13f.html",
-   "cobertura": 0.33,
-   "estado": "pendiente"
+   "cobertura": 1.0,
+   "estado": "cubierta por otra página"
   },
   {
    "borrador": "how-to-calculate-intrinsic-value.html",
-   "cobertura": 0.67,
-   "estado": "pendiente"
+   "cobertura": 1.0,
+   "estado": "cubierta por otra página"
   },
   {
    "borrador": "insider-buying-signals.html",
@@ -93,8 +93,8 @@
   },
   {
    "borrador": "margin-of-safety-investing.html",
-   "cobertura": 0.67,
-   "estado": "pendiente"
+   "cobertura": 1.0,
+   "estado": "cubierta por otra página"
   },
   {
    "borrador": "undervalued-stocks.html",
@@ -108,8 +108,8 @@
   },
   {
    "borrador": "valoraci-n-por-flujos-de-caja-descontados.html",
-   "cobertura": 0.0,
-   "estado": "pendiente"
+   "cobertura": 0.75,
+   "estado": "cubierta por otra página"
   },
   {
    "borrador": "warren-buffett-portfolio.html",

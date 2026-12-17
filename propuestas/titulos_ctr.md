@@ -1,6 +1,6 @@
 # Títulos propuestos
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-16
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Revisar y aplicar a mano o con el revisor.
 
@@ -36,6 +36,7 @@
 | en/intrinsic-value/ALLE.html | largo (85) | Allegion Plc (ALLE) intrinsic value: estimate and margin | Equity |
 | en/intrinsic-value/ALLY.html | largo (92) | Ally Financial Inc. (ALLY) intrinsic value: estimate and | Equity |
 | en/intrinsic-value/ALSN.html | largo (106) | Allison Transmission Holdings Inc (ALSN) intrinsic value: | Equit |
+| en/intrinsic-value/ALV.html | largo (83) | Autoliv Inc (ALV) intrinsic value: estimate and margin of | Equit |
 | en/intrinsic-value/AMAT.html | largo (98) | Applied Materials Inc /De (AMAT) intrinsic value: | Equity Intrin |
 | en/intrinsic-value/AMCR.html | largo (82) | Amcor Plc (AMCR) intrinsic value: estimate and margin of | Equity |
 | en/intrinsic-value/AMD.html | largo (98) | Advanced Micro Devices Inc (AMD) intrinsic value: | Equity Intrin |
@@ -56,6 +57,7 @@
 | en/intrinsic-value/APPF.html | largo (85) | Appfolio Inc (APPF) intrinsic value: estimate and margin | Equity |
 | en/intrinsic-value/APTV.html | largo (82) | Aptiv Plc (APTV) intrinsic value: estimate and margin of | Equity |
 | en/intrinsic-value/ARMK.html | largo (80) | Aramark (ARMK) intrinsic value: estimate and margin of | Equity I |
+| en/intrinsic-value/ARW.html | largo (95) | Arrow Electronics, Inc. (ARW) intrinsic value: estimate | Equity  |
 | en/intrinsic-value/ASO.html | largo (103) | Academy Sports & Outdoors, Inc. (ASO) intrinsic value: | Equity I |
 | en/intrinsic-value/ASX.html | largo (104) | Ase Technology Holding Co., Ltd. (ASX) intrinsic value: | Equity  |
 | en/intrinsic-value/ATEN.html | largo (91) | A10 Networks, Inc. (ATEN) intrinsic value: estimate and | Equity  |
@@ -124,5 +126,3 @@
 | en/intrinsic-value/CMG.html | largo (98) | Chipotle Mexican Grill Inc (CMG) intrinsic value: | Equity Intrin |
 | en/intrinsic-value/CMI.html | largo (83) | Cummins Inc (CMI) intrinsic value: estimate and margin of | Equit |
 | en/intrinsic-value/CMS.html | largo (87) | Cms Energy Corp (CMS) intrinsic value: estimate and | Equity Intr |
-| en/intrinsic-value/CNH.html | largo (91) | Cnh Industrial N.V. (CNH) intrinsic value: estimate and | Equity  |
-| en/intrinsic-value/CNM.html | largo (89) | Core & Main, Inc. (CNM) intrinsic value: estimate and | Equity In |

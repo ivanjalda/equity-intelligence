@@ -1,6 +1,6 @@
 # Guardia de PDF de pago
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-16
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Un PDF de pago publicado en un repositorio público lo puede descargar cualquiera.
 

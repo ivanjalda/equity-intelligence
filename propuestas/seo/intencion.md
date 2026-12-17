@@ -1,9 +1,9 @@
 # Cobertura por intención
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-16
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-- aprender: 1176 páginas
+- aprender: 1198 páginas
 - comparar: 6 páginas
 - comprar: 6 páginas

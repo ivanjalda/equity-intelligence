@@ -1,6 +1,6 @@
 # Preguntas sin respuesta directa
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-16
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -28,7 +28,15 @@
 | en/how-it-works.html | Are prices live? | 20 |
 | en/how-it-works.html | How do I know whether the method works? | 23 |
 | en/how-it-works.html | Who is behind it? | 15 |
+| en/intrinsic-value/13f-big-funds.html | What they bought the most in Q3 2026 | 15 |
+| en/intrinsic-value/13f-big-funds.html | What they sold the most in Q3 2026 | 15 |
+| en/intrinsic-value/13f-big-funds.html | What a 13F does not tell you | 0 |
+| en/intrinsic-value/13f-big-funds.html | When are 13F filings published? | 16 |
+| en/intrinsic-value/13f-big-funds.html | Where does this data come from? | 21 |
+| en/intrinsic-value/margin-of-safety.html | How do you calculate the margin of safety? | 23 |
 | en/intrinsic-value/undervalued-stocks.html | How often is it updated? | 20 |
 | en/learn.html | How to read a stock's screen | 0 |
 | en/learn.html | How we work out what it is worth | 12 |
 | valor-intrinseco/acciones-infravaloradas.html | ¿Cada cuánto se actualiza? | 20 |
+| valor-intrinseco/grandes-fondos-13f.html | ¿Cuándo se publican los 13F? | 17 |
+| valor-intrinseco/grandes-fondos-13f.html | ¿De dónde salen estos datos? | 24 |

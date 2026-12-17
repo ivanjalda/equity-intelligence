@@ -1,6 +1,6 @@
 # Páginas sin llamada a la acción
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-16
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Conversión = #planes, premium, cuentas, ?planes=1, cuenta=crear
 

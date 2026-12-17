@@ -1,10 +1,10 @@
 # Datos estructurados que faltan
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-16
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Article (19)
+## Article (57)
 - aprender.html
 - aviso-legal.html
 - como-funciona.html
@@ -19,11 +19,32 @@
 - mesa-de-las-leyendas/index.html
 - mesa-de-las-leyendas/metodos.html
 - privacidad.html
+- valor-intrinseco/ADBE.html
 - valor-intrinseco/AMZN.html
+- valor-intrinseco/ASO.html
+- valor-intrinseco/BR.html
+- valor-intrinseco/BWA.html
+- valor-intrinseco/CAT.html
+- valor-intrinseco/CDNS.html
+- valor-intrinseco/CDW.html
+- valor-intrinseco/CHD.html
+- valor-intrinseco/CHKP.html
+- valor-intrinseco/COST.html
+- valor-intrinseco/CRL.html
+- valor-intrinseco/CRM.html
+- valor-intrinseco/CVS.html
+- valor-intrinseco/DKS.html
 - valor-intrinseco/DOW.html
-- valor-intrinseco/PG.html
-- valor-intrinseco/acciones-infravaloradas.html
-- valor-intrinseco/index.html
+- valor-intrinseco/EMN.html
+- valor-intrinseco/GM.html
+- valor-intrinseco/GOOGL.html
+- valor-intrinseco/GPN.html
+- valor-intrinseco/GTX.html
+- valor-intrinseco/JD.html
+- valor-intrinseco/JNJ.html
+- valor-intrinseco/KO.html
+- valor-intrinseco/LLY.html
+- valor-intrinseco/LNT.html
 
 ## HowTo (4)
 - aviso-legal.html

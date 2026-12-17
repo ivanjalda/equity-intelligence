@@ -1,10 +1,11 @@
 # Imágenes og pequeñas
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-16
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-17
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
 - en/index.html: 620x650
+- en/intrinsic-value/13f-big-funds.html: 620x650
 - en/intrinsic-value/A.html: 620x650
 - en/intrinsic-value/AAON.html: 620x650
 - en/intrinsic-value/AAPL.html: 620x650
@@ -34,6 +35,7 @@
 - en/intrinsic-value/ALLE.html: 620x650
 - en/intrinsic-value/ALLY.html: 620x650
 - en/intrinsic-value/ALSN.html: 620x650
+- en/intrinsic-value/ALV.html: 620x650
 - en/intrinsic-value/AMAT.html: 620x650
 - en/intrinsic-value/AMCR.html: 620x650
 - en/intrinsic-value/AMD.html: 620x650
@@ -54,6 +56,7 @@
 - en/intrinsic-value/APPF.html: 620x650
 - en/intrinsic-value/APTV.html: 620x650
 - en/intrinsic-value/ARMK.html: 620x650
+- en/intrinsic-value/ARW.html: 620x650
 - en/intrinsic-value/ASO.html: 620x650
 - en/intrinsic-value/ASX.html: 620x650
 - en/intrinsic-value/ATEN.html: 620x650
@@ -122,6 +125,7 @@
 - en/intrinsic-value/CMG.html: 620x650
 - en/intrinsic-value/CMI.html: 620x650
 - en/intrinsic-value/CMS.html: 620x650
+- en/intrinsic-value/CNA.html: 620x650
 - en/intrinsic-value/CNH.html: 620x650
 - en/intrinsic-value/CNM.html: 620x650
 - en/intrinsic-value/COF.html: 620x650
@@ -138,6 +142,7 @@
 - en/intrinsic-value/CRM.html: 620x650
 - en/intrinsic-value/CROX.html: 620x650
 - en/intrinsic-value/CRS.html: 620x650
+- en/intrinsic-value/CRTO.html: 620x650
 - en/intrinsic-value/CRUS.html: 620x650
 - en/intrinsic-value/CSCO.html: 620x650
 - en/intrinsic-value/CSL.html: 620x650
@@ -150,6 +155,7 @@
 - en/intrinsic-value/CW.html: 620x650
 - en/intrinsic-value/D.html: 620x650
 - en/intrinsic-value/DAL.html: 620x650
+- en/intrinsic-value/DAR.html: 620x650
 - en/intrinsic-value/DCI.html: 620x650
 - en/intrinsic-value/DE.html: 620x650
 - en/intrinsic-value/DECK.html: 620x650
@@ -198,9 +204,3 @@
 - en/intrinsic-value/FAST.html: 620x650
 - en/intrinsic-value/FBIN.html: 620x650
 - en/intrinsic-value/FCFS.html: 620x650
-- en/intrinsic-value/FCN.html: 620x650
-- en/intrinsic-value/FCX.html: 620x650
-- en/intrinsic-value/FDS.html: 620x650
-- en/intrinsic-value/FDXF.html: 620x650
-- en/intrinsic-value/FFIV.html: 620x650
-- en/intrinsic-value/FHB.html: 620x650

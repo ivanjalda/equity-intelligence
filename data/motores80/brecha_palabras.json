@@ -14,9 +14,27 @@
   },
   {
    "idioma": "es",
+   "k": "margen de seguridad en inversión",
+   "mejor": 1.0,
+   "pagina": "valor-intrinseco/margen-de-seguridad.html"
+  },
+  {
+   "idioma": "es",
    "k": "acciones infravaloradas",
    "mejor": 1.0,
    "pagina": "valor-intrinseco/acciones-infravaloradas.html"
+  },
+  {
+   "idioma": "es",
+   "k": "valoración por flujos de caja descontados",
+   "mejor": 1.0,
+   "pagina": "valor-intrinseco/flujo-de-caja-descontado.html"
+  },
+  {
+   "idioma": "es",
+   "k": "grandes fondos 13F",
+   "mejor": 1.0,
+   "pagina": "valor-intrinseco/grandes-fondos-13f.html"
   },
   {
    "idioma": "en",
@@ -26,41 +44,41 @@
   },
   {
    "idioma": "en",
+   "k": "how to calculate intrinsic value",
+   "mejor": 1.0,
+   "pagina": "en/intrinsic-value/margin-of-safety.html"
+  },
+  {
+   "idioma": "en",
+   "k": "margin of safety investing",
+   "mejor": 1.0,
+   "pagina": "en/intrinsic-value/margin-of-safety.html"
+  },
+  {
+   "idioma": "en",
    "k": "undervalued stocks",
    "mejor": 1.0,
    "pagina": "en/intrinsic-value/undervalued-stocks.html"
+  },
+  {
+   "idioma": "en",
+   "k": "discounted cash flow valuation",
+   "mejor": 1.0,
+   "pagina": "en/intrinsic-value/discounted-cash-flow.html"
   }
  ],
  "gaps": [
   {
    "idioma": "es",
-   "k": "margen de seguridad en inversión",
-   "mejor": 0.6666666666666666,
-   "pagina": "valor-intrinseco/index.html"
-  },
-  {
-   "idioma": "es",
-   "k": "valoración por flujos de caja descontados",
-   "mejor": 0.0,
-   "pagina": "valor-intrinseco/index.html"
-  },
-  {
-   "idioma": "es",
-   "k": "grandes fondos 13F",
-   "mejor": 0.3333333333333333,
-   "pagina": "mesa-de-las-leyendas/index.html"
-  },
-  {
-   "idioma": "es",
    "k": "compras de directivos insiders",
    "mejor": 0.0,
-   "pagina": "valor-intrinseco/index.html"
+   "pagina": "valor-intrinseco/margen-de-seguridad.html"
   },
   {
    "idioma": "es",
    "k": "cartera de Warren Buffett",
    "mejor": 0.0,
-   "pagina": "valor-intrinseco/index.html"
+   "pagina": "valor-intrinseco/margen-de-seguridad.html"
   },
   {
    "idioma": "es",
@@ -76,39 +94,21 @@
   },
   {
    "idioma": "en",
-   "k": "how to calculate intrinsic value",
-   "mejor": 0.6666666666666666,
-   "pagina": "en/intrinsic-value/undervalued-stocks.html"
-  },
-  {
-   "idioma": "en",
-   "k": "margin of safety investing",
-   "mejor": 0.6666666666666666,
-   "pagina": "en/intrinsic-value/index.html"
-  },
-  {
-   "idioma": "en",
-   "k": "discounted cash flow valuation",
-   "mejor": 0.0,
-   "pagina": "valor-intrinseco/index.html"
-  },
-  {
-   "idioma": "en",
    "k": "13F hedge fund holdings",
    "mejor": 0.25,
-   "pagina": "valor-intrinseco/ZBH.html"
+   "pagina": "valor-intrinseco/grandes-fondos-13f.html"
   },
   {
    "idioma": "en",
    "k": "insider buying signals",
    "mejor": 0.0,
-   "pagina": "valor-intrinseco/index.html"
+   "pagina": "valor-intrinseco/margen-de-seguridad.html"
   },
   {
    "idioma": "en",
    "k": "Warren Buffett portfolio",
    "mejor": 0.0,
-   "pagina": "valor-intrinseco/index.html"
+   "pagina": "valor-intrinseco/margen-de-seguridad.html"
   },
   {
    "idioma": "en",

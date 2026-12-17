@@ -1,18 +1,18 @@
 {
- "fecha": "2026-12-16",
+ "fecha": "2026-12-17",
  "mejores": [
-  "v02_landings_borrador",
-  "v13_lead_magnets",
-  "n26_presupuesto_tiempo",
   "n24_seguimiento_propuestas",
-  "q24_workflows_salud"
+  "v02_landings_borrador",
+  "q24_workflows_salud",
+  "n26_presupuesto_tiempo",
+  "v13_lead_magnets"
  ],
  "minimo_ejecuciones": 5,
  "notas": {
   "i01_enlaces_ancla_variados": {
    "aporte": 1.0,
    "area": "seo",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -21,7 +21,7 @@
   "i04_migas_pan": {
    "aporte": 0.0,
    "area": "seo",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -30,16 +30,16 @@
   "i05_busquedas_cola_larga": {
    "aporte": 1.0,
    "area": "seo",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 79.2,
-   "novedad": 0.17,
+   "nota": 82.1,
+   "novedad": 0.29,
    "venta": true
   },
   "i06_resumen_tabla_contenido": {
    "aporte": 1.0,
    "area": "seo",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -48,7 +48,7 @@
   "i07_carruseles_cuadro": {
    "aporte": 1.0,
    "area": "social",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -57,7 +57,7 @@
   "i08_hilos_x": {
    "aporte": 1.0,
    "area": "social",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -66,7 +66,7 @@
   "i09_mejor_hora_publicar": {
    "aporte": 0.0,
    "area": "social",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -75,25 +75,25 @@
   "i10_reciclar_contenido": {
    "aporte": 0.0,
    "area": "social",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 60.8,
-   "novedad": 0.83,
+   "nota": 61.4,
+   "novedad": 0.86,
    "venta": true
   },
   "i11_asuntos_ab": {
-   "aporte": 0.43,
+   "aporte": 0.38,
    "area": "email",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 67.5,
-   "novedad": 0.5,
+   "nota": 63.8,
+   "novedad": 0.43,
    "venta": true
   },
   "i12_segmentos_intereses": {
    "aporte": 1.0,
    "area": "email",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -102,7 +102,7 @@
   "i13_secuencia_premium": {
    "aporte": 1.0,
    "area": "email",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -111,7 +111,7 @@
   "i14_pruebas_titulares": {
    "aporte": 0.0,
    "area": "cro",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -120,7 +120,7 @@
   "i15_formularios_cortos": {
    "aporte": 0.0,
    "area": "cro",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -129,25 +129,25 @@
   "i16_preguntas_objeciones": {
    "aporte": 0.0,
    "area": "cro",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
    "venta": true
   },
   "i17_garantia_visible": {
-   "aporte": 0.86,
+   "aporte": 0.75,
    "area": "cro",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 74.2,
-   "novedad": 0.17,
+   "nota": 69.8,
+   "novedad": 0.14,
    "venta": true
   },
   "i28_preguntas_comentarios": {
    "aporte": 0.0,
    "area": "contenido",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -156,7 +156,7 @@
   "i29_resumen_en_una_linea": {
    "aporte": 1.0,
    "area": "contenido",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -165,16 +165,16 @@
   "i30_imagenes_webp": {
    "aporte": 1.0,
    "area": "rendimiento",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 79.2,
-   "novedad": 0.17,
+   "nota": 78.6,
+   "novedad": 0.14,
    "venta": false
   },
   "i31_carga_perezosa": {
    "aporte": 0.0,
    "area": "rendimiento",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -183,7 +183,7 @@
   "i33_pruebas_formularios": {
    "aporte": 0.0,
    "area": "fiabilidad",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -192,7 +192,7 @@
   "i34_cookies_consentimiento": {
    "aporte": 0.0,
    "area": "legal",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -201,7 +201,7 @@
   "i35_contraste_colores": {
    "aporte": 0.0,
    "area": "diseno",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -210,7 +210,7 @@
   "i36_calidad_borradores": {
    "aporte": 1.0,
    "area": "ia",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -226,36 +226,36 @@
    "venta": false
   },
   "n01_cta_texto_generico": {
-   "aporte": 0.86,
+   "aporte": 0.75,
    "area": "cro",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 74.2,
-   "novedad": 0.17,
+   "nota": 69.8,
+   "novedad": 0.14,
    "venta": true
   },
   "n02_cta_mitad_pagina": {
-   "aporte": 0.86,
+   "aporte": 0.75,
    "area": "cro",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 74.2,
-   "novedad": 0.17,
+   "nota": 69.8,
+   "novedad": 0.14,
    "venta": true
   },
   "n04_friccion_pagina_pago": {
    "aporte": 0.0,
    "area": "cro",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 44.2,
-   "novedad": 0.17,
+   "nota": 43.6,
+   "novedad": 0.14,
    "venta": true
   },
   "n05_bloque_siguiente_paso": {
    "aporte": 0.0,
    "area": "cro",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -264,16 +264,16 @@
   "n08_captura_email_cobertura": {
    "aporte": 1.0,
    "area": "email",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 79.2,
-   "novedad": 0.17,
+   "nota": 78.6,
+   "novedad": 0.14,
    "venta": true
   },
   "n12_pinterest_imagenes_verticales": {
    "aporte": 1.0,
    "area": "social",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -282,16 +282,16 @@
   "n13_calendario_editorial_30d": {
    "aporte": 1.0,
    "area": "social",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 83.3,
-   "novedad": 0.33,
+   "nota": 82.1,
+   "novedad": 0.29,
    "venta": true
   },
   "n14_feed_contenido": {
    "aporte": 1.0,
    "area": "seo",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -300,7 +300,7 @@
   "n16_schema_organizacion": {
    "aporte": 0.0,
    "area": "seo",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -309,7 +309,7 @@
   "n17_twitter_cards": {
    "aporte": 0.0,
    "area": "seo",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -318,7 +318,7 @@
   "n18_afiliados_rel": {
    "aporte": 0.0,
    "area": "legal",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -327,7 +327,7 @@
   "n19_afiliados_aviso": {
    "aporte": 0.0,
    "area": "legal",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -336,7 +336,7 @@
   "n20_coherencia_oferta": {
    "aporte": 0.0,
    "area": "cro",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -345,7 +345,7 @@
   "n21_precio_claro": {
    "aporte": 1.0,
    "area": "cro",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -354,7 +354,7 @@
   "n22_localizacion_ee_uu": {
    "aporte": 1.0,
    "area": "contenido",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -363,10 +363,10 @@
   "n23_conversion_en_vivo": {
    "aporte": 0.0,
    "area": "fiabilidad",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 44.2,
-   "novedad": 0.17,
+   "nota": 43.6,
+   "novedad": 0.14,
    "venta": true
   },
   "n24_seguimiento_propuestas": {
@@ -374,8 +374,8 @@
    "area": "mejora",
    "ejecuciones": 7,
    "fiabilidad": 1.0,
-   "nota": 95.8,
-   "novedad": 0.83,
+   "nota": 100.0,
+   "novedad": 1.0,
    "venta": false
   },
   "n25_antiguedad_propuestas": {
@@ -399,7 +399,7 @@
   "n27_riesgo_resenas_inventadas": {
    "aporte": 0.0,
    "area": "seo",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -408,7 +408,7 @@
   "n28_promesas_rentabilidad": {
    "aporte": 0.0,
    "area": "legal",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -417,16 +417,16 @@
   "n29_aviso_por_pagina": {
    "aporte": 0.0,
    "area": "legal",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 52.5,
-   "novedad": 0.5,
+   "nota": 54.3,
+   "novedad": 0.57,
    "venta": false
   },
   "n30_fecha_visible": {
    "aporte": 0.0,
    "area": "contenido",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -435,7 +435,7 @@
   "n31_fuentes_citadas": {
    "aporte": 1.0,
    "area": "contenido",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -444,7 +444,7 @@
   "n38_alt_calidad": {
    "aporte": 0.0,
    "area": "accesibilidad",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -453,7 +453,7 @@
   "n39_meta_desc_duplicadas": {
    "aporte": 0.0,
    "area": "seo",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -462,7 +462,7 @@
   "n42_img_dimensiones": {
    "aporte": 0.0,
    "area": "rendimiento",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -471,7 +471,7 @@
   "n43_noopener": {
    "aporte": 0.0,
    "area": "seguridad",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -480,7 +480,7 @@
   "n45_pdf_de_pago_guardia": {
    "aporte": 0.0,
    "area": "seguridad",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -489,16 +489,16 @@
   "n46_profundidad_rastreo": {
    "aporte": 1.0,
    "area": "seo",
-   "ejecuciones": 7,
+   "ejecuciones": 8,
    "fiabilidad": 1.0,
-   "nota": 87.5,
-   "novedad": 0.5,
+   "nota": 89.3,
+   "novedad": 0.57,
    "venta": false
   },
   "q01_enlaces_internos_rotos": {
    "aporte": 0.0,
    "area": "tecnica",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -507,7 +507,7 @@
   "q02_imagenes_alt": {
    "aporte": 0.0,
    "area": "accesibilidad",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -516,16 +516,16 @@
   "q03_meta_descripcion": {
    "aporte": 1.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
-   "nota": 89.3,
-   "novedad": 0.57,
+   "nota": 90.6,
+   "novedad": 0.62,
    "venta": false
   },
   "q04_titulos_duplicados": {
    "aporte": 0.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -534,7 +534,7 @@
   "q05_estructura_h1": {
    "aporte": 1.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -543,7 +543,7 @@
   "q06_canonical_hreflang": {
    "aporte": 0.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -552,25 +552,25 @@
   "q07_jsonld_validez": {
    "aporte": 0.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
-   "nota": 54.3,
-   "novedad": 0.57,
+   "nota": 55.6,
+   "novedad": 0.62,
    "venta": false
   },
   "q08_sitemap_cobertura": {
    "aporte": 1.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
-   "nota": 89.3,
-   "novedad": 0.57,
+   "nota": 90.6,
+   "novedad": 0.62,
    "venta": false
   },
   "q09_robots_noindex": {
    "aporte": 0.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -579,7 +579,7 @@
   "q10_peso_paginas": {
    "aporte": 1.0,
    "area": "rendimiento",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -588,7 +588,7 @@
   "q11_imagenes_pesadas": {
    "aporte": 0.0,
    "area": "rendimiento",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -597,16 +597,16 @@
   "q12_bloqueo_render": {
    "aporte": 1.0,
    "area": "rendimiento",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
-   "nota": 89.3,
-   "novedad": 0.57,
+   "nota": 90.6,
+   "novedad": 0.62,
    "venta": false
   },
   "q13_ancho_completo": {
    "aporte": 0.0,
    "area": "diseno",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -615,7 +615,7 @@
   "q14_accesibilidad": {
    "aporte": 0.0,
    "area": "accesibilidad",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -624,7 +624,7 @@
   "q15_legibilidad": {
    "aporte": 1.0,
    "area": "contenido",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -633,7 +633,7 @@
   "q16_contenido_fresco": {
    "aporte": 0.0,
    "area": "contenido",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -642,7 +642,7 @@
   "q17_contenido_delgado": {
    "aporte": 1.0,
    "area": "contenido",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -651,7 +651,7 @@
   "q18_contenido_duplicado": {
    "aporte": 0.0,
    "area": "contenido",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -660,7 +660,7 @@
   "q19_canibalizacion": {
    "aporte": 0.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -669,7 +669,7 @@
   "q20_paridad_bilingue": {
    "aporte": 0.0,
    "area": "contenido",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -678,7 +678,7 @@
   "q21_correo_marca": {
    "aporte": 0.0,
    "area": "legal",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -687,7 +687,7 @@
   "q22_legal_avisos": {
    "aporte": 0.0,
    "area": "legal",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -696,43 +696,43 @@
   "q23_secretos_escaneo": {
    "aporte": 0.0,
    "area": "seguridad",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
    "venta": false
   },
   "q24_workflows_salud": {
-   "aporte": 0.88,
+   "aporte": 0.89,
    "area": "fiabilidad",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
-   "nota": 95.6,
+   "nota": 96.1,
    "novedad": 1.0,
    "venta": false
   },
   "q25_cron_deriva": {
-   "aporte": 0.75,
+   "aporte": 0.78,
    "area": "fiabilidad",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
-   "nota": 84.1,
-   "novedad": 0.71,
+   "nota": 86.0,
+   "novedad": 0.75,
    "venta": false
   },
   "q26_minutos_actions": {
-   "aporte": 0.25,
+   "aporte": 0.33,
    "area": "coste",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
-   "nota": 73.8,
+   "nota": 76.7,
    "novedad": 1.0,
    "venta": false
   },
   "q27_tamano_repo": {
    "aporte": 0.0,
    "area": "coste",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 65.0,
    "novedad": 1.0,
@@ -741,7 +741,7 @@
   "q28_terceros": {
    "aporte": 1.0,
    "area": "seguridad",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -750,7 +750,7 @@
   "q29_contenido_mixto": {
    "aporte": 0.0,
    "area": "seguridad",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -759,7 +759,7 @@
   "q30_sitio_vivo": {
    "aporte": 0.0,
    "area": "fiabilidad",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 65.0,
    "novedad": 1.0,
@@ -768,7 +768,7 @@
   "q31_json_validez": {
    "aporte": 0.0,
    "area": "fiabilidad",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 65.0,
    "novedad": 1.0,
@@ -777,25 +777,25 @@
   "q32_pwa_manifest": {
    "aporte": 1.0,
    "area": "tecnica",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
    "venta": false
   },
   "q33_widgets_presentes": {
-   "aporte": 0.12,
+   "aporte": 0.11,
    "area": "comunidad",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
-   "nota": 47.9,
-   "novedad": 0.14,
+   "nota": 47.0,
+   "novedad": 0.12,
    "venta": false
   },
   "q34_enlaces_externos": {
    "aporte": 0.0,
    "area": "fiabilidad",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -804,7 +804,7 @@
   "q36_cadena_ia": {
    "aporte": 1.0,
    "area": "ia",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -813,16 +813,16 @@
   "q37_ortografia_basica": {
    "aporte": 1.0,
    "area": "contenido",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
-   "nota": 89.3,
-   "novedad": 0.57,
+   "nota": 90.6,
+   "novedad": 0.62,
    "venta": false
   },
   "q38_actividad_git": {
    "aporte": 0.0,
    "area": "fiabilidad",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 65.0,
    "novedad": 1.0,
@@ -831,7 +831,7 @@
   "q39_integridad_indexnow": {
    "aporte": 0.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -840,16 +840,16 @@
   "v01_brecha_palabras": {
    "aporte": 1.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
-   "nota": 78.6,
-   "novedad": 0.14,
+   "nota": 81.2,
+   "novedad": 0.25,
    "venta": true
   },
   "v02_landings_borrador": {
    "aporte": 1.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 100.0,
    "novedad": 1.0,
@@ -858,7 +858,7 @@
   "v03_faq_schema": {
    "aporte": 0.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -867,16 +867,16 @@
   "v04_titulos_ctr": {
    "aporte": 1.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
-   "nota": 89.3,
-   "novedad": 0.57,
+   "nota": 90.6,
+   "novedad": 0.62,
    "venta": true
   },
   "v05_enlaces_sugeridos": {
    "aporte": 1.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -885,7 +885,7 @@
   "v06_pinterest_pines": {
    "aporte": 1.0,
    "area": "social",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -894,7 +894,7 @@
   "v07_tiktok_guiones": {
    "aporte": 1.0,
    "area": "social",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -903,7 +903,7 @@
   "v08_instagram_calendario": {
    "aporte": 1.0,
    "area": "social",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -912,7 +912,7 @@
   "v09_youtube_titulos": {
    "aporte": 1.0,
    "area": "social",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -921,7 +921,7 @@
   "v10_email_bienvenida": {
    "aporte": 1.0,
    "area": "email",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -930,7 +930,7 @@
   "v11_email_reactivacion": {
    "aporte": 1.0,
    "area": "email",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -939,7 +939,7 @@
   "v12_newsletter_semana": {
    "aporte": 1.0,
    "area": "email",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -948,25 +948,25 @@
   "v13_lead_magnets": {
    "aporte": 1.0,
    "area": "email",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
-   "nota": 96.4,
-   "novedad": 0.86,
+   "nota": 93.8,
+   "novedad": 0.75,
    "venta": true
   },
   "v14_cta_auditoria": {
    "aporte": 1.0,
    "area": "cro",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
-   "nota": 89.3,
-   "novedad": 0.57,
+   "nota": 87.5,
+   "novedad": 0.5,
    "venta": true
   },
   "v15_embudo_mapa": {
    "aporte": 0.0,
    "area": "cro",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -975,16 +975,16 @@
   "v16_cro_movil": {
    "aporte": 1.0,
    "area": "cro",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
-   "nota": 89.3,
-   "novedad": 0.57,
+   "nota": 90.6,
+   "novedad": 0.62,
    "venta": true
   },
   "v17_afiliados_alianzas": {
    "aporte": 1.0,
    "area": "alianzas",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -993,7 +993,7 @@
   "v18_foros_respuestas": {
    "aporte": 0.0,
    "area": "comunidad",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -1002,7 +1002,7 @@
   "v19_marketplace_borradores": {
    "aporte": 1.0,
    "area": "marketplace",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -1011,7 +1011,7 @@
   "v20_backlinks_directorios": {
    "aporte": 1.0,
    "area": "alianzas",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -1020,7 +1020,7 @@
   "v21_notas_prensa": {
    "aporte": 1.0,
    "area": "alianzas",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -1029,7 +1029,7 @@
   "v22_precios_propuesta": {
    "aporte": 1.0,
    "area": "precios",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -1038,7 +1038,7 @@
   "v23_prueba_social": {
    "aporte": 0.0,
    "area": "cro",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -1047,7 +1047,7 @@
   "v24_utm_enlaces": {
    "aporte": 1.0,
    "area": "social",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -1056,7 +1056,7 @@
   "v25_clusters_contenido": {
    "aporte": 0.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -1065,7 +1065,7 @@
   "v26_calendario_estacional": {
    "aporte": 1.0,
    "area": "social",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -1074,7 +1074,7 @@
   "v27_comparativas": {
    "aporte": 1.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -1083,16 +1083,16 @@
   "v28_preguntas_gente": {
    "aporte": 1.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
-   "nota": 78.6,
-   "novedad": 0.14,
+   "nota": 81.2,
+   "novedad": 0.25,
    "venta": true
   },
   "v29_b2b_alianzas": {
    "aporte": 1.0,
    "area": "alianzas",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -1101,7 +1101,7 @@
   "v30_referidos": {
    "aporte": 1.0,
    "area": "email",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 75.0,
    "novedad": 0.0,
@@ -1110,7 +1110,7 @@
   "v31_metricas_ventas": {
    "aporte": 0.0,
    "area": "cro",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
    "nota": 40.0,
    "novedad": 0.0,
@@ -1119,46 +1119,46 @@
   "v32_og_social": {
    "aporte": 0.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
-   "nota": 54.3,
-   "novedad": 0.57,
+   "nota": 55.6,
+   "novedad": 0.62,
    "venta": true
   },
   "v33_imagenes_discover": {
    "aporte": 1.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
-   "nota": 89.3,
-   "novedad": 0.57,
+   "nota": 90.6,
+   "novedad": 0.62,
    "venta": true
   },
   "v34_schema_oportunidades": {
    "aporte": 1.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
-   "nota": 78.6,
-   "novedad": 0.14,
+   "nota": 81.2,
+   "novedad": 0.25,
    "venta": true
   },
   "v35_fragmento_destacado": {
    "aporte": 1.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
-   "nota": 78.6,
-   "novedad": 0.14,
+   "nota": 81.2,
+   "novedad": 0.25,
    "venta": true
   },
   "v36_intencion_cobertura": {
    "aporte": 0.0,
    "area": "seo",
-   "ejecuciones": 8,
+   "ejecuciones": 9,
    "fiabilidad": 1.0,
-   "nota": 54.3,
-   "novedad": 0.57,
+   "nota": 55.6,
+   "novedad": 0.62,
    "venta": true
   }
  },
