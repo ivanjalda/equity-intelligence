@@ -3,7 +3,7 @@
  "repo": "equity-intelligence",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-17T12:55:29+00:00",
+ "actualizado": "2026-12-17T19:42:51+00:00",
  "dominio": "equityintrinsic.com",
  "web": {
   "responde": true,
@@ -105,89 +105,89 @@
   ]
  },
  "ejecuciones": {
+  "paginas.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T17:21:13Z",
+   "fallos_recientes": 0
+  },
+  "engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T17:20:58Z",
+   "fallos_recientes": 0
+  },
+  "motores80.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T17:19:03Z",
+   "fallos_recientes": 0
+  },
+  "auditoria.yml": {
+   "resultado": "failure",
+   "fecha": "2026-12-17T17:17:07Z",
+   "fallos_recientes": 2
+  },
+  "c16-seo-diario.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T16:54:39Z",
+   "fallos_recientes": 0
+  },
+  "social-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T16:32:11Z",
+   "fallos_recientes": 0
+  },
+  "enlaces.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T15:53:30Z",
+   "fallos_recientes": 0
+  },
+  "insiders.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T15:25:27Z",
+   "fallos_recientes": 0
+  },
+  "correo.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T15:17:40Z",
+   "fallos_recientes": 0
+  },
+  "mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T14:34:42Z",
+   "fallos_recientes": 0
+  },
+  "legends.yml": {
+   "resultado": "failure",
+   "fecha": "2026-12-17T14:20:15Z",
+   "fallos_recientes": 2
+  },
+  "motores-diarios.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T13:48:05Z",
+   "fallos_recientes": 0
+  },
+  "noticias.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T13:11:40Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T12:56:50Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T12:55:35Z",
+   "fallos_recientes": 0
+  },
   "asistente.yml": {
    "resultado": "success",
    "fecha": "2026-12-17T11:52:51Z",
    "fallos_recientes": 0
   },
-  "social-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T09:46:13Z",
-   "fallos_recientes": 0
-  },
-  "paginas.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T07:48:56Z",
-   "fallos_recientes": 0
-  },
-  "engine.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T07:48:33Z",
-   "fallos_recientes": 0
-  },
-  "noticias.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T05:56:16Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T05:46:26Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T05:45:25Z",
-   "fallos_recientes": 0
-  },
   "tesoreria.yml": {
    "resultado": "success",
    "fecha": "2026-12-17T02:50:40Z",
-   "fallos_recientes": 0
-  },
-  "motores80.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T20:24:44Z",
-   "fallos_recientes": 0
-  },
-  "auditoria.yml": {
-   "resultado": "failure",
-   "fecha": "2026-12-16T20:23:20Z",
-   "fallos_recientes": 2
-  },
-  "c16-seo-diario.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T20:02:03Z",
-   "fallos_recientes": 0
-  },
-  "enlaces.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T19:31:24Z",
-   "fallos_recientes": 0
-  },
-  "insiders.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T19:08:55Z",
-   "fallos_recientes": 0
-  },
-  "correo.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T19:04:50Z",
-   "fallos_recientes": 0
-  },
-  "mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T18:18:40Z",
-   "fallos_recientes": 0
-  },
-  "legends.yml": {
-   "resultado": "failure",
-   "fecha": "2026-12-16T21:01:37Z",
-   "fallos_recientes": 1
-  },
-  "motores-diarios.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-16T17:36:53Z",
    "fallos_recientes": 0
   }
  },
