@@ -245,7 +245,7 @@ def pagina(t, c, en):
 <p>Free account: verdict and estimated value of every company, markets, news and up to 5 favorites.</p>
 <p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/?t={qt}">See the full analysis of {html.escape(t)}</a></p>
 <p class="sm">Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a> · <a href="/en/how-it-works.html">How it works</a></p></div>
-<p><a href="/en/intrinsic-value/">All companies</a> · <a href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a> · <a href="/en/intrinsic-value/discounted-cash-flow.html">How DCF works</a> · <a href="{ruta_es}">Ver en español</a></p>
+<p><a href="/en/intrinsic-value/">All companies</a> · <a href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a> · <a href="/en/intrinsic-value/discounted-cash-flow.html">How DCF works</a> · <a href="/en/intrinsic-value/margin-of-safety.html">Margin of safety</a> · <a href="{ruta_es}">Ver en español</a></p>
 '''
     else:
         o += f'''<h2>Cómo leer esto</h2>
@@ -254,7 +254,7 @@ def pagina(t, c, en):
 <p>Cuenta gratis: veredicto y valor estimado de cada empresa, mercados, noticias y hasta 5 favoritas.</p>
 <p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/?t={qt}">Ver el análisis completo de {html.escape(t)}</a></p>
 <p class="sm">Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a> · <a href="/como-funciona.html">Cómo funciona</a></p></div>
-<p><a href="/valor-intrinseco/">Todas las empresas</a> · <a href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a> · <a href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona el DCF</a> · <a href="{ruta_en}">View in English</a></p>
+<p><a href="/valor-intrinseco/">Todas las empresas</a> · <a href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a> · <a href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona el DCF</a> · <a href="/valor-intrinseco/margen-de-seguridad.html">Margen de seguridad</a> · <a href="{ruta_en}">View in English</a></p>
 '''
     o += pie(en)
     return o
@@ -270,8 +270,8 @@ def indice(en, filas):
     o += f"<h1>{'Intrinsic value of U.S. stocks' if en else 'Valor intrínseco de acciones de EE. UU.'}</h1>\n"
     o += ("<p>Pick a company to see its estimate, the methods behind it and its financial health. Updated with each daily and weekly data run.</p>\n" if en else
           "<p>Elige una empresa para ver su estimación, los métodos que la forman y su salud financiera. Se actualiza con cada cálculo diario y semanal.</p>\n")
-    o += ('<p><a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">See today\'s undervalued stocks</a> <a class="cta cta2" href="/en/intrinsic-value/discounted-cash-flow.html">How a DCF valuation works</a></p>\n' if en else
-          '<p><a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Ver las acciones infravaloradas de hoy</a> <a class="cta cta2" href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona la valoración DCF</a></p>\n')
+    o += ('<p><a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">See today\'s undervalued stocks</a> <a class="cta cta2" href="/en/intrinsic-value/discounted-cash-flow.html">How a DCF valuation works</a> <a class="cta cta2" href="/en/intrinsic-value/margin-of-safety.html">What is the margin of safety?</a></p>\n' if en else
+          '<p><a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Ver las acciones infravaloradas de hoy</a> <a class="cta cta2" href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona la valoración DCF</a> <a class="cta cta2" href="/valor-intrinseco/margen-de-seguridad.html">¿Qué es el margen de seguridad?</a></p>\n')
     o += ('<div class="planbox"><h2>Follow your companies for free</h2><p>Free account: verdict and estimated value of every company, markets, news and up to 5 favorites.</p><p><a class="cta" href="/en/?cuenta=crear">Create a free account</a></p><p class="sm">Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a></p></div>\n' if en else
           '<div class="planbox"><h2>Sigue tus empresas gratis</h2><p>Cuenta gratis: veredicto y valor estimado de cada empresa, mercados, noticias y hasta 5 favoritas.</p><p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a></p><p class="sm">Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a></p></div>\n')
     o += '<table class="tb"><tr><th>' + ("Company" if en else "Empresa") + "</th><th>" + ("Last close" if en else "Último cierre") + "</th><th>" + ("Model label" if en else "Etiqueta del modelo") + "</th></tr>\n"
@@ -351,13 +351,13 @@ def infravaloradas(en, filas):
                ("How is this list chosen?", "We average several valuation methods (discounted cash flow, peer multiples and others when the data allows) from official SEC filings. A company enters when its last close is at least 25% below that average, its financial health is not rated weak and its data reliability is not low."),
                ("How often is it updated?", "Every trading day, after the market close data run. The date of the last close is shown at the top."),
                ("Is this a recommendation to buy?", "No. It is general information from a simplified model. A low price can reflect real problems the model does not see, and estimates can be wrong or out of date. Investing involves the risk of losing money.")]
-        o += "<h2>How to read this list</h2>\n<p>A big margin of safety is a reason to look closer, not a reason to buy: a cheap price can reflect real problems (a value trap). Open each company to see the methods behind its estimate, how much they disagree, its scenarios and its next scheduled review.</p>\n<h2>Frequently asked questions</h2>\n"
+        o += "<h2>How to read this list</h2>\n<p>A big margin of safety is a reason to look closer, not a reason to buy: a cheap price can reflect real problems (a value trap). Open each company to see the methods behind its estimate, how much they disagree, its scenarios and its next scheduled review. <a href=\"/en/intrinsic-value/margin-of-safety.html\">How the margin of safety is calculated</a>.</p>\n<h2>Frequently asked questions</h2>\n"
     else:
         faq = [("¿Qué es una acción infravalorada?", "Una acción cuyo precio de mercado está por debajo de una estimación de lo que vale el negocio por sus propias cifras (su valor intrínseco). La distancia entre ambos es el margen de seguridad."),
                ("¿Cómo se elige esta lista?", "Hacemos la media de varios métodos de valoración (flujo de caja descontado, múltiplos de empresas parecidas y otros cuando los datos lo permiten) con las cuentas oficiales de la SEC. Una empresa entra cuando su último cierre está al menos un 25 % por debajo de esa media, su salud financiera no está calificada como frágil y la fiabilidad de sus datos no es baja."),
                ("¿Cada cuánto se actualiza?", "Cada día de mercado, después del cálculo con los precios de cierre. Arriba se indica la fecha del último cierre."),
                ("¿Es una recomendación de compra?", "No. Es información general de un modelo simplificado. Un precio bajo puede reflejar problemas reales que el modelo no ve, y las estimaciones pueden ser erróneas o estar desfasadas. Invertir conlleva riesgo de perder dinero.")]
-        o += "<h2>Cómo leer esta lista</h2>\n<p>Un margen de seguridad grande es un motivo para mirar más de cerca, no para comprar: un precio barato puede reflejar problemas reales (una trampa de valor). Abre cada empresa para ver los métodos de su estimación, cuánto discrepan, sus escenarios y su próxima revisión.</p>\n<h2>Preguntas frecuentes</h2>\n"
+        o += "<h2>Cómo leer esta lista</h2>\n<p>Un margen de seguridad grande es un motivo para mirar más de cerca, no para comprar: un precio barato puede reflejar problemas reales (una trampa de valor). Abre cada empresa para ver los métodos de su estimación, cuánto discrepan, sus escenarios y su próxima revisión. <a href=\"/valor-intrinseco/margen-de-seguridad.html\">Cómo se calcula el margen de seguridad</a>.</p>\n<h2>Preguntas frecuentes</h2>\n"
     for q, a in faq:
         o += f"<h3>{html.escape(q)}</h3>\n<p>{html.escape(a)}</p>\n"
     if en:
@@ -504,6 +504,111 @@ def dcf_pagina(en, filas):
     return o
 
 
+RUTA_MS_ES, RUTA_MS_EN = "/valor-intrinseco/margen-de-seguridad.html", "/en/intrinsic-value/margin-of-safety.html"
+
+
+def margen_pagina(en, filas):
+    """Página «Margen de seguridad en inversión / Margin of safety»: qué es, la fórmula y la regla real del modelo
+    (25 %, salud no frágil, fiabilidad no baja: calc()), un ejemplo de hoy con una empresa real, cuántas empresas hay
+    en cada tramo de margen y las de mayor margen. Información, no asesoramiento."""
+    canon = RUTA_MS_EN if en else RUTA_MS_ES
+    con = [(t, nom, c) for t, nom, c in filas if c["iv"] and c["mg"] is not None]
+    comp = sorted([x for x in con if x[2]["verdict"] == "COMPRAR"], key=lambda x: -x[2]["mg"])
+    N, T = len(comp), len(filas)
+    t25 = sum(1 for x in con if x[2]["mg"] >= 25)
+    t0 = sum(1 for x in con if 0 <= x[2]["mg"] < 25)
+    tneg = sum(1 for x in con if x[2]["mg"] < 0)
+    ej = next((x for x in con if x[0] in lista and x[2]["verdict"] == "COMPRAR" and len(x[2]["ms"]) >= 2), None) or \
+         next((x for x in con if x[0] == "AAPL"), con[0] if con else None)
+    fechas = sorted({M.get(t, {}).get("d", "") for t, _, _ in filas if M.get(t, {}).get("d")})
+    fecha = fechas[-1] if fechas else HOY
+    usd = (lambda x: f"${n(x, True)}") if en else (lambda x: f"{n(x, False)} $")
+    pc = (lambda x: f"{x:.0f}%") if en else (lambda x: f"{x:.0f} %")
+    if en:
+        titulo = "Margin of safety in investing: what it is, how to calculate it and stocks that have it today | Equity Intrinsic"
+        desc = f"What the margin of safety is, the formula, a real example and the {N} U.S. stocks that close at least 25% below their estimated intrinsic value today (close of {fecha}). Information, not advice."
+        h1 = "Margin of safety in investing: what it is and how to calculate it"
+    else:
+        titulo = "Margen de seguridad en inversión: qué es, cómo se calcula y qué acciones lo tienen hoy | Equity Intrinsic"
+        desc = f"Qué es el margen de seguridad, la fórmula, un ejemplo real y las {N} acciones de EE. UU. que hoy cierran al menos un 25 % por debajo de su valor intrínseco estimado (cierre del {fecha}). Información, no asesoramiento."
+        h1 = "Margen de seguridad en inversión: qué es y cómo se calcula"
+    o = cabecera(en, titulo, desc, canon, RUTA_MS_ES, RUTA_MS_EN)
+    o += f"<h1>{html.escape(h1)}</h1>\n"
+    if en:
+        o += "<p>The <b>margin of safety</b> is the gap between what a business is estimated to be worth (its intrinsic value) and the price you pay for it. The idea comes from Benjamin Graham, Warren Buffett's teacher: since any estimate can be wrong, buy only when the price leaves enough room for that error. Below you can see the formula, the exact rule our model uses and which U.S. stocks have a margin of safety today.</p>\n"
+        o += '<div class="planbox"><h2>See the margin of safety of any U.S. company, free</h2><p>Free account: verdict and estimated value of every company, markets, news and up to 5 favorites.</p><p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a></p><p class="sm">Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a></p></div>\n'
+        o += "<h2>The formula</h2>\n<p><b>Margin of safety = (intrinsic value − price) ÷ intrinsic value × 100</b></p>\n"
+        o += "<p>If a company is estimated to be worth $100 a share and trades at $70, its margin of safety is 30%. If it trades at $110, there is no margin: the price is above the estimate. The <b>entry price</b> is the price that gives a 25% margin, that is, intrinsic value × 0.75.</p>\n"
+        o += "<h2>The rule our model uses</h2>\n<ul>\n<li>Intrinsic value is the average of the valuation methods available for each company (discounted cash flow, Graham formula, peer multiples and others when the data allows), from official SEC filings.</li>\n"
+        o += "<li>A company is labeled <b>“Opportunity per the model”</b> when it closes at least <b>25%</b> below that average and its financial health is not rated weak. If its data reliability is low, it is labeled “Cheap, but data to review” instead.</li>\n"
+        o += "<li>Between 0% and 25% it is <b>“Better to wait”</b>; below 0% (price above the estimate) it is <b>“Expensive right now”</b>.</li>\n</ul>\n"
+    else:
+        o += "<p>El <b>margen de seguridad</b> es la distancia entre lo que se estima que vale un negocio (su valor intrínseco) y el precio que pagas por él. La idea es de Benjamin Graham, el maestro de Warren Buffett: como cualquier estimación puede fallar, compra solo cuando el precio deja sitio suficiente para ese error. Aquí tienes la fórmula, la regla exacta que usa nuestro modelo y qué acciones de EE. UU. tienen hoy margen de seguridad.</p>\n"
+        o += '<div class="planbox"><h2>Mira el margen de seguridad de cualquier empresa de EE. UU., gratis</h2><p>Cuenta gratis: veredicto y valor estimado de cada empresa, mercados, noticias y hasta 5 favoritas.</p><p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a></p><p class="sm">Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a></p></div>\n'
+        o += "<h2>La fórmula</h2>\n<p><b>Margen de seguridad = (valor intrínseco − precio) ÷ valor intrínseco × 100</b></p>\n"
+        o += "<p>Si se estima que una empresa vale 100 $ por acción y cotiza a 70 $, su margen de seguridad es del 30 %. Si cotiza a 110 $, no hay margen: el precio está por encima de la estimación. El <b>precio de entrada</b> es el que da un margen del 25 %, es decir, valor intrínseco × 0,75.</p>\n"
+        o += "<h2>La regla que usa nuestro modelo</h2>\n<ul>\n<li>El valor intrínseco es la media de los métodos de valoración disponibles para cada empresa (flujo de caja descontado, fórmula de Graham, múltiplos de empresas parecidas y otros cuando los datos lo permiten), con las cuentas oficiales de la SEC.</li>\n"
+        o += "<li>Una empresa se marca como <b>«Oportunidad según el modelo»</b> cuando cierra al menos un <b>25 %</b> por debajo de esa media y su salud financiera no está calificada como frágil. Si la fiabilidad de sus datos es baja, se marca en cambio «Barata, pero con datos por revisar».</li>\n"
+        o += "<li>Entre el 0 % y el 25 % es <b>«Mejor esperar»</b>; por debajo de 0 % (precio por encima de la estimación) es <b>«Cara ahora»</b>.</li>\n</ul>\n"
+    if ej:
+        t, nom, c = ej
+        pre = f"/en/intrinsic-value/{t}.html" if en else f"/valor-intrinseco/{t}.html"
+        nm = {k: (e if en else s) for k, s, e in MET}
+        o += (f"<h2>Real example: {html.escape(nom)} ({t})</h2>\n" if en else f"<h2>Ejemplo real: {html.escape(nom)} ({t})</h2>\n")
+        o += '<table class="tb"><tr><th>' + ("Method" if en else "Método") + "</th><th>" + ("Value per share" if en else "Valor por acción") + "</th></tr>\n"
+        for k, x in c["ms"]:
+            o += f"<tr><td>{html.escape(nm.get(k, k))}</td><td>{usd(x)}</td></tr>\n"
+        o += "</table>\n"
+        if en:
+            o += f'<p>Average (intrinsic value): <b>{usd(c["iv"])}</b>. Last close: <b>{usd(c["p"])}</b>. Margin of safety: ({usd(c["iv"])} − {usd(c["p"])}) ÷ {usd(c["iv"])} = <b>{pc(c["mg"])}</b>. Entry price (25% margin): <b>{usd(c["iv"] * 0.75)}</b>. Model label: <b>{html.escape(VER.get(c["verdict"], ("-", "-"))[1])}</b>. <a href="{pre}">See the full page of {html.escape(nom)}</a>.</p>\n'
+        else:
+            o += f'<p>Media (valor intrínseco): <b>{usd(c["iv"])}</b>. Último cierre: <b>{usd(c["p"])}</b>. Margen de seguridad: ({usd(c["iv"])} − {usd(c["p"])}) ÷ {usd(c["iv"])} = <b>{pc(c["mg"])}</b>. Precio de entrada (margen del 25 %): <b>{usd(c["iv"] * 0.75)}</b>. Etiqueta del modelo: <b>{html.escape(VER.get(c["verdict"], ("-", "-"))[0])}</b>. <a href="{pre}">Ver la ficha completa de {html.escape(nom)}</a>.</p>\n'
+    if en:
+        o += f"<h2>Margin of safety of U.S. stocks today</h2>\n<p>Of the {len(con)} companies with an estimate (close of {fecha}): <b>{t25}</b> have a margin of 25% or more, <b>{t0}</b> between 0% and 25%, and <b>{tneg}</b> trade above their estimate. <b>{N}</b> of them meet the full rule and are labeled “Opportunity per the model”. These are the ones with the largest margin:</p>\n"
+        o += '<table class="tb"><tr><th>Company</th><th>Last close</th><th>Intrinsic value</th><th>Margin of safety</th><th>Entry price</th></tr>\n'
+    else:
+        o += f"<h2>Margen de seguridad de las acciones de EE. UU. hoy</h2>\n<p>De las {len(con)} empresas con estimación (cierre del {fecha}): <b>{t25}</b> tienen un margen del 25 % o más, <b>{t0}</b> entre el 0 % y el 25 %, y <b>{tneg}</b> cotizan por encima de su estimación. <b>{N}</b> cumplen la regla completa y llevan la etiqueta «Oportunidad según el modelo». Estas son las de mayor margen:</p>\n"
+        o += '<table class="tb"><tr><th>Empresa</th><th>Último cierre</th><th>Valor intrínseco</th><th>Margen de seguridad</th><th>Precio de entrada</th></tr>\n'
+    for t, nom, c in comp[:15]:
+        pre = f"/en/intrinsic-value/{t}.html" if en else f"/valor-intrinseco/{t}.html"
+        o += f'<tr><td><a href="{pre}">{html.escape(nom)} ({t})</a></td><td>{usd(c["p"])}</td><td>{usd(c["iv"])}</td><td>{pc(c["mg"])}</td><td>{usd(c["iv"] * 0.75)}</td></tr>\n'
+    o += "</table>\n"
+    if en:
+        o += f'<p><a href="/en/intrinsic-value/undervalued-stocks.html">See all {N} with their financial health</a></p>\n'
+        o += "<h2>When a big margin is a warning</h2>\n<p>A large margin of safety is a cushion, but it can also be an alarm. If the price has fallen sharply and the margin jumps, the market may know something that past accounts do not show yet (a business problem, a new competitor, a technology change). Intrinsic value is calculated with yesterday's data; the price includes tomorrow's expectations. That is why we also look at financial health and data reliability, and why a cheap stock can be a value trap.</p>\n"
+        faq = [("What is the margin of safety?", "The difference between the estimated intrinsic value of a stock and its price, as a percentage of the estimate. It is the room left for the estimate to be wrong."),
+               ("How do you calculate the margin of safety?", "(Intrinsic value − price) ÷ intrinsic value × 100. With a value of $100 and a price of $70, the margin is 30%."),
+               ("What margin of safety is enough?", "There is no universal number. Our model asks for at least 25%, together with financial health that is not weak and reliable data. Some investors ask for more on riskier businesses."),
+               ("Is a stock with a big margin of safety a buy?", "No. It is general information from a simplified model with public data that can be wrong or out of date. A low price can reflect real problems the model does not see. Investing involves the risk of losing money.")]
+        o += "<h2>Frequently asked questions</h2>\n"
+    else:
+        o += f'<p><a href="/valor-intrinseco/acciones-infravaloradas.html">Ver las {N} con su salud financiera</a></p>\n'
+        o += "<h2>Cuándo un margen grande es una alarma</h2>\n<p>Un margen de seguridad grande es un colchón, pero también puede ser una señal de alarma. Si el precio ha caído mucho de golpe y el margen se dispara, a veces el mercado sabe algo que las cuentas pasadas aún no reflejan (un problema de negocio, un competidor nuevo, un cambio tecnológico). El valor intrínseco se calcula con datos de ayer; el precio incorpora las expectativas de mañana. Por eso miramos también la salud financiera y la fiabilidad de los datos, y por eso una acción barata puede ser una trampa de valor.</p>\n"
+        faq = [("¿Qué es el margen de seguridad?", "La diferencia entre el valor intrínseco estimado de una acción y su precio, en porcentaje de la estimación. Es el espacio que queda para que la estimación se equivoque."),
+               ("¿Cómo se calcula el margen de seguridad?", "(Valor intrínseco − precio) ÷ valor intrínseco × 100. Con un valor de 100 $ y un precio de 70 $, el margen es del 30 %."),
+               ("¿Qué margen de seguridad es suficiente?", "No hay un número universal. Nuestro modelo pide al menos un 25 %, junto con una salud financiera que no sea frágil y datos fiables. Algunos inversores piden más en negocios más arriesgados."),
+               ("¿Una acción con mucho margen de seguridad es una compra?", "No. Es información general de un modelo simplificado con datos públicos que pueden ser erróneos o estar desfasados. Un precio bajo puede reflejar problemas reales que el modelo no ve. Invertir conlleva riesgo de perder dinero.")]
+        o += "<h2>Preguntas frecuentes</h2>\n"
+    for q, a in faq:
+        o += f"<h3>{html.escape(q)}</h3>\n<p>{html.escape(a)}</p>\n"
+    if en:
+        o += f'<p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/intrinsic-value/discounted-cash-flow.html">How a DCF valuation works</a></p>\n<p><a href="/en/intrinsic-value/">All {T} companies</a> · <a href="/en/learn.html">Learn</a> · <a href="{RUTA_MS_ES}">Ver en español</a></p>\n'
+    else:
+        o += f'<p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona la valoración DCF</a></p>\n<p><a href="/valor-intrinseco/">Las {T} empresas</a> · <a href="/aprender.html">Aprender</a> · <a href="{RUTA_MS_EN}">View in English</a></p>\n'
+    o += pie(en)
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Article", "headline": h1, "url": SITIO + canon, "description": desc, "inLanguage": "en" if en else "es", "dateModified": HOY,
+         "author": {"@type": "Organization", "name": "Equity Intrinsic"},
+         "publisher": {"@type": "Organization", "name": "Equity Intrinsic", "url": SITIO + "/", "parentOrganization": {"@type": "Organization", "name": "Community16 LLC"}}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Equity Intrinsic", "item": SITIO + ("/en/" if en else "/")},
+            {"@type": "ListItem", "position": 2, "name": "Intrinsic value" if en else "Valor intrínseco", "item": SITIO + ("/en/intrinsic-value/" if en else "/valor-intrinseco/")},
+            {"@type": "ListItem", "position": 3, "name": h1, "item": SITIO + canon}]},
+        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]}]}
+    o = o.replace("</head>", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n</head>", 1)
+    return o
+
+
 filas = []
 vistos = set()
 for t in lista:
@@ -538,7 +643,9 @@ for t, nom, c in filas:
 (raiz / "en/intrinsic-value/undervalued-stocks.html").write_text(infravaloradas(True, filas), encoding="utf-8")
 (raiz / RUTA_DCF_ES.lstrip("/")).write_text(dcf_pagina(False, filas), encoding="utf-8")
 (raiz / RUTA_DCF_EN.lstrip("/")).write_text(dcf_pagina(True, filas), encoding="utf-8")
-urls = ["/valor-intrinseco/", "/en/intrinsic-value/", "/valor-intrinseco/acciones-infravaloradas.html", "/en/intrinsic-value/undervalued-stocks.html", RUTA_DCF_ES, RUTA_DCF_EN] + urls
+(raiz / RUTA_MS_ES.lstrip("/")).write_text(margen_pagina(False, filas), encoding="utf-8")
+(raiz / RUTA_MS_EN.lstrip("/")).write_text(margen_pagina(True, filas), encoding="utf-8")
+urls = ["/valor-intrinseco/", "/en/intrinsic-value/", "/valor-intrinseco/acciones-infravaloradas.html", "/en/intrinsic-value/undervalued-stocks.html", RUTA_DCF_ES, RUTA_DCF_EN, RUTA_MS_ES, RUTA_MS_EN] + urls
 
 # mapa del sitio: se quitan las líneas generadas antes y se ponen las de hoy
 sm = raiz / "sitemap.xml"
