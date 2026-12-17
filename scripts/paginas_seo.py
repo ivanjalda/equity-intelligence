@@ -245,7 +245,7 @@ def pagina(t, c, en):
 <p>Free account: verdict and estimated value of every company, markets, news and up to 5 favorites.</p>
 <p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/?t={qt}">See the full analysis of {html.escape(t)}</a></p>
 <p class="sm">Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a> · <a href="/en/how-it-works.html">How it works</a></p></div>
-<p><a href="/en/intrinsic-value/">All companies</a> · <a href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a> · <a href="/en/intrinsic-value/discounted-cash-flow.html">How DCF works</a> · <a href="/en/intrinsic-value/margin-of-safety.html">Margin of safety</a> · <a href="/en/intrinsic-value/13f-big-funds.html">Big funds (13F)</a> · <a href="{ruta_es}">Ver en español</a></p>
+<p><a href="/en/intrinsic-value/">All companies</a> · <a href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a> · <a href="/en/intrinsic-value/discounted-cash-flow.html">How DCF works</a> · <a href="/en/intrinsic-value/margin-of-safety.html">Margin of safety</a> · <a href="/en/intrinsic-value/13f-big-funds.html">Big funds (13F)</a> · <a href="/en/intrinsic-value/insider-buying.html">Insider buying</a> · <a href="{ruta_es}">Ver en español</a></p>
 '''
     else:
         o += f'''<h2>Cómo leer esto</h2>
@@ -254,7 +254,7 @@ def pagina(t, c, en):
 <p>Cuenta gratis: veredicto y valor estimado de cada empresa, mercados, noticias y hasta 5 favoritas.</p>
 <p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/?t={qt}">Ver el análisis completo de {html.escape(t)}</a></p>
 <p class="sm">Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a> · <a href="/como-funciona.html">Cómo funciona</a></p></div>
-<p><a href="/valor-intrinseco/">Todas las empresas</a> · <a href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a> · <a href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona el DCF</a> · <a href="/valor-intrinseco/margen-de-seguridad.html">Margen de seguridad</a> · <a href="/valor-intrinseco/grandes-fondos-13f.html">Grandes fondos (13F)</a> · <a href="{ruta_en}">View in English</a></p>
+<p><a href="/valor-intrinseco/">Todas las empresas</a> · <a href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a> · <a href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona el DCF</a> · <a href="/valor-intrinseco/margen-de-seguridad.html">Margen de seguridad</a> · <a href="/valor-intrinseco/grandes-fondos-13f.html">Grandes fondos (13F)</a> · <a href="/valor-intrinseco/compras-de-directivos.html">Compras de directivos</a> · <a href="{ruta_en}">View in English</a></p>
 '''
     o += pie(en)
     return o
@@ -270,8 +270,8 @@ def indice(en, filas):
     o += f"<h1>{'Intrinsic value of U.S. stocks' if en else 'Valor intrínseco de acciones de EE. UU.'}</h1>\n"
     o += ("<p>Pick a company to see its estimate, the methods behind it and its financial health. Updated with each daily and weekly data run.</p>\n" if en else
           "<p>Elige una empresa para ver su estimación, los métodos que la forman y su salud financiera. Se actualiza con cada cálculo diario y semanal.</p>\n")
-    o += ('<p><a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">See today\'s undervalued stocks</a> <a class="cta cta2" href="/en/intrinsic-value/discounted-cash-flow.html">How a DCF valuation works</a> <a class="cta cta2" href="/en/intrinsic-value/margin-of-safety.html">What is the margin of safety?</a> <a class="cta cta2" href="/en/intrinsic-value/13f-big-funds.html">What the big funds bought (13F)</a></p>\n' if en else
-          '<p><a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Ver las acciones infravaloradas de hoy</a> <a class="cta cta2" href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona la valoración DCF</a> <a class="cta cta2" href="/valor-intrinseco/margen-de-seguridad.html">¿Qué es el margen de seguridad?</a> <a class="cta cta2" href="/valor-intrinseco/grandes-fondos-13f.html">Qué compran los grandes fondos (13F)</a></p>\n')
+    o += ('<p><a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">See today\'s undervalued stocks</a> <a class="cta cta2" href="/en/intrinsic-value/discounted-cash-flow.html">How a DCF valuation works</a> <a class="cta cta2" href="/en/intrinsic-value/margin-of-safety.html">What is the margin of safety?</a> <a class="cta cta2" href="/en/intrinsic-value/13f-big-funds.html">What the big funds bought (13F)</a> <a class="cta cta2" href="/en/intrinsic-value/insider-buying.html">What executives are buying</a></p>\n' if en else
+          '<p><a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Ver las acciones infravaloradas de hoy</a> <a class="cta cta2" href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona la valoración DCF</a> <a class="cta cta2" href="/valor-intrinseco/margen-de-seguridad.html">¿Qué es el margen de seguridad?</a> <a class="cta cta2" href="/valor-intrinseco/grandes-fondos-13f.html">Qué compran los grandes fondos (13F)</a> <a class="cta cta2" href="/valor-intrinseco/compras-de-directivos.html">Qué compran los directivos</a></p>\n')
     o += ('<div class="planbox"><h2>Follow your companies for free</h2><p>Free account: verdict and estimated value of every company, markets, news and up to 5 favorites.</p><p><a class="cta" href="/en/?cuenta=crear">Create a free account</a></p><p class="sm">Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a></p></div>\n' if en else
           '<div class="planbox"><h2>Sigue tus empresas gratis</h2><p>Cuenta gratis: veredicto y valor estimado de cada empresa, mercados, noticias y hasta 5 favoritas.</p><p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a></p><p class="sm">Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a></p></div>\n')
     o += '<table class="tb"><tr><th>' + ("Company" if en else "Empresa") + "</th><th>" + ("Last close" if en else "Último cierre") + "</th><th>" + ("Model label" if en else "Etiqueta del modelo") + "</th></tr>\n"
@@ -721,6 +721,137 @@ def fondos_pagina(en):
     return o
 
 
+RUTA_INS_ES, RUTA_INS_EN = "/valor-intrinseco/compras-de-directivos.html", "/en/intrinsic-value/insider-buying.html"
+ROL_EN = {"Consejero": "Director", "Accionista >10 %": "10% owner"}
+
+
+def insiders_pagina(en):
+    """Página «Compras de directivos (insiders) / Insider buying»: qué es el formulario 4 de la SEC y las compras en
+    mercado abierto (código P) de los últimos 45 días en las empresas que analiza el modelo (data/insiders.json, motor
+    insiders.py). Solo empresas con ficha y con un precio que cuadra con su cotización (entre la mitad y el doble del
+    último cierre de data/market-data.json), para no enseñar operaciones mal leídas. Información, no asesoramiento."""
+    pi = raiz / "data/insiders.json"
+    if not pi.exists():
+        return None
+    I = json.loads(pi.read_text(encoding="utf-8"))
+    todos = I.get("items") or []
+    if not todos:
+        return None
+    canon = RUTA_INS_EN if en else RUTA_INS_ES
+    VE = 1 if en else 0
+    desde, hasta = min(x["d"] for x in todos), max(x["d"] for x in todos)
+    compras_tot = sum(1 for x in todos if x.get("k") == "P")
+    ventas = [x for x in todos if x.get("k") == "S"]
+    plan_v = sum(1 for x in ventas if x.get("p"))
+    pc = (lambda x: f"{x:.1f}%") if en else (lambda x: f"{n(x, False, 1)} %")
+    usd = lambda x: ("$" + n(x, True, 0)) if en else (n(x, False, 0) + " $")
+
+    def valida(x):
+        c = (M.get(x.get("t")) or {}).get("c")
+        return x.get("k") == "P" and x.get("t") in PARES and c and x.get("px") and 0.5 <= x["px"] / c <= 2
+
+    # se juntan las líneas de una misma persona, empresa y día (un formulario 4 puede traer varias compras)
+    agr = {}
+    for x in todos:
+        if not valida(x):
+            continue
+        k = (x["t"], x.get("w", ""), x["d"])
+        a = agr.setdefault(k, {"t": x["t"], "w": x.get("w", ""), "r": x.get("r", ""), "d": x["d"], "sh": 0, "v": 0, "p": 0})
+        a["sh"] += x.get("sh") or 0
+        a["v"] += x.get("v") or 0
+        a["p"] = a["p"] or x.get("p", 0)
+    compras = sorted(agr.values(), key=lambda a: -a["v"])
+    if len(compras) < 5:
+        return None
+    grupos = {}
+    for a in compras:
+        grupos.setdefault(a["t"], set()).add(a["w"])
+    varios = sorted(((t, len(w), sum(a["v"] for a in compras if a["t"] == t)) for t, w in grupos.items() if len(w) >= 2), key=lambda z: (-z[1], -z[2]))
+
+    def celda_modelo(t):
+        nom, c = PARES[t]
+        pre = f"/en/intrinsic-value/{t}.html" if en else f"/valor-intrinseco/{t}.html"
+        if c.get("mg") is None:
+            return f'<a href="{pre}">{"See page" if en else "Ver ficha"}</a>'
+        return f'<a href="{pre}">{pc(c["mg"])} · {html.escape(VER.get(c["verdict"], ("-", "-"))[VE])}</a>'
+
+    def rol(r):
+        return html.escape(ROL_EN.get(r, r) if en else r)
+
+    if en:
+        titulo = "Insider buying: latest purchases by executives | Equity Intrinsic"
+        desc = f"Open-market stock purchases by directors and executives (SEC Form 4) from {desde} to {hasta}, in the U.S. companies we analyze, with our model's margin of safety."
+        h1 = "Insider buying: what executives are buying in their own companies"
+        cols = ["Date", "Company · who bought", "Amount", "Margin of safety per our model"]
+    else:
+        titulo = "Compras de directivos (insiders): las últimas | Equity Intrinsic"
+        desc = f"Compras en bolsa de consejeros y directivos (formulario 4 de la SEC) del {desde} al {hasta} en las empresas de EE. UU. que analizamos, con el margen de seguridad del modelo."
+        h1 = "Compras de directivos (insiders): qué compran en su propia empresa"
+        cols = ["Fecha", "Empresa · quién compró", "Importe", "Margen de seguridad según nuestro modelo"]
+    o = cabecera(en, titulo, desc, canon, RUTA_INS_ES, RUTA_INS_EN)
+    o += f"<h1>{html.escape(h1)}</h1>\n"
+    if en:
+        o += f"<p>When a director, an executive or a shareholder with more than 10% buys or sells shares of their own company, they must report it to the SEC on <b>Form 4</b>, generally within two business days. Our model reads every Form 4 each day. From {desde} to {hasta} it found <b>{n(compras_tot, True, 0)} open-market purchases</b> and <b>{n(len(ventas), True, 0)} sales</b> of $50,000 or more across all U.S. companies. Below: the purchases in the companies we analyze, next to the margin of safety our model estimates today.</p>\n"
+        o += '<div class="planbox"><h2>See every executive trade with Premium</h2><p>Free account: verdict and estimated value of every U.S. company, markets, news and up to 5 favorites.</p><p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a></p><p class="sm">Premium (opening soon): all executive purchases and sales by company, 10-year financial statements, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a></p></div>\n'
+        o += "<h2>The largest insider purchases</h2>\n<p>Open-market purchases (code P), adding up the lines of the same person, company and day:</p>\n"
+    else:
+        o += f"<p>Cuando un consejero, un directivo o un accionista con más del 10 % compra o vende acciones de su propia empresa, tiene que comunicarlo a la SEC con el <b>formulario 4</b>, en general en dos días hábiles. Nuestro modelo lee cada día todos los formularios 4. Del {desde} al {hasta} encontró <b>{n(compras_tot, False, 0)} compras en bolsa</b> y <b>{n(len(ventas), False, 0)} ventas</b> de 50.000 $ o más en todas las empresas de EE. UU. Aquí tienes las compras en las empresas que analizamos, junto al margen de seguridad que estima hoy nuestro modelo.</p>\n"
+        o += '<div class="planbox"><h2>Todas las operaciones de directivos, con Premium</h2><p>Cuenta gratis: veredicto y valor estimado de cada empresa de EE. UU., mercados, noticias y hasta 5 favoritas.</p><p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a></p><p class="sm">Premium (abre muy pronto): todas las compras y ventas de directivos por empresa, estados financieros de 10 años, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a></p></div>\n'
+        o += "<h2>Las mayores compras de directivos</h2>\n<p>Compras en bolsa (código P), sumando las líneas de una misma persona, empresa y día:</p>\n"
+    o += '<div style="overflow-x:auto"><table class="tb" style="min-width:520px"><tr>' + "".join(f"<th>{c}</th>" for c in cols) + "</tr>\n"
+    for a in compras[:20]:
+        nom = PARES[a["t"]][0]
+        plan = (" · 10b5-1 plan" if en else " · plan 10b5-1") if a["p"] else ""
+        o += (f'<tr><td style="white-space:nowrap">{a["d"]}</td><td>{html.escape(nom)} ({a["t"]})<br><span class="sm">{html.escape(a["w"])} · {rol(a["r"])}{plan}</span></td>'
+              f'<td style="white-space:nowrap">{usd(a["v"])}<br><span class="sm">{n(a["sh"], en, 0)} {"shares" if en else "acciones"}</span></td><td>{celda_modelo(a["t"])}</td></tr>\n')
+    o += "</table></div>\n"
+    if varios:
+        if en:
+            o += "<h2>Companies where several insiders are buying</h2>\n<p>When more than one person inside the company buys in the same weeks, the signal is usually read as stronger than a single purchase:</p>\n"
+            o += '<div style="overflow-x:auto"><table class="tb"><tr><th>Company</th><th>Insiders buying</th><th>Total bought</th><th>Margin of safety per our model</th></tr>\n'
+        else:
+            o += "<h2>Empresas donde compran varios directivos</h2>\n<p>Cuando compra más de una persona de dentro de la empresa en las mismas semanas, la señal se suele leer como más fuerte que una compra suelta:</p>\n"
+            o += '<div style="overflow-x:auto"><table class="tb"><tr><th>Empresa</th><th>Directivos que compran</th><th>Total comprado</th><th>Margen de seguridad según nuestro modelo</th></tr>\n'
+        for t, k, v in varios[:12]:
+            o += f'<tr><td>{html.escape(PARES[t][0])} ({t})</td><td>{k}</td><td style="white-space:nowrap">{usd(v)}</td><td>{celda_modelo(t)}</td></tr>\n'
+        o += "</table></div>\n"
+    pv = pc(100 * plan_v / len(ventas)) if ventas else "—"
+    if en:
+        o += f"<h2>Why purchases matter more than sales</h2>\n<p>Insiders sell for many reasons: taxes, buying a house, diversifying. They usually buy with their own money for one: they think the share is worth more. In this period, sales outnumbered purchases about {round(len(ventas) / max(compras_tot, 1))} to 1, and {pv} of the sales were scheduled in advance under a 10b5-1 plan.</p>\n"
+        o += "<h2>What Form 4 does not tell you</h2>\n<ul>\n<li>It does not say why they bought.</li>\n<li>Executives can also be wrong: a purchase is a clue, not a guarantee.</li>\n<li>Here we only show purchases whose price matches the company's recent share price, to leave out badly read filings.</li>\n</ul>\n"
+        faq = [("What is insider buying?", "Purchases of a company's shares by its own directors, executives or shareholders with more than 10%, reported to the SEC on Form 4."),
+               ("How quickly is a Form 4 filed?", "In general, within two business days after the trade."),
+               ("What is a 10b5-1 plan?", "A trading plan set up in advance that executes purchases or sales automatically on set dates or prices; trades under a plan say less about what the insider thinks today."),
+               ("Where does this data come from?", "From the official Form 4 filings on the SEC's EDGAR system, read automatically every day by our model. It is general information, not a recommendation; investing involves the risk of losing money.")]
+        o += "<h2>Frequently asked questions</h2>\n"
+    else:
+        o += f"<h2>Por qué importan más las compras que las ventas</h2>\n<p>Un directivo vende por muchos motivos: impuestos, comprarse una casa, diversificar. Cuando compra con su dinero suele ser por uno: cree que la acción vale más. En este periodo hubo unas {round(len(ventas) / max(compras_tot, 1))} ventas por cada compra, y el {pv} de las ventas estaban programadas de antemano con un plan 10b5-1.</p>\n"
+        o += "<h2>Lo que el formulario 4 no cuenta</h2>\n<ul>\n<li>No dice por qué compraron.</li>\n<li>Los directivos también se equivocan: una compra es una pista, no una garantía.</li>\n<li>Aquí solo enseñamos compras cuyo precio cuadra con la cotización reciente de la empresa, para dejar fuera formularios mal leídos.</li>\n</ul>\n"
+        faq = [("¿Qué son las compras de insiders?", "Compras de acciones de una empresa hechas por sus propios consejeros, directivos o accionistas con más del 10 %, comunicadas a la SEC con el formulario 4."),
+               ("¿Cuánto tardan en publicarse?", "En general, el formulario 4 se presenta en los dos días hábiles siguientes a la operación."),
+               ("¿Qué es un plan 10b5-1?", "Un plan de compra o venta fijado de antemano que se ejecuta solo en fechas o precios acordados; esas operaciones dicen menos de lo que piensa hoy el directivo."),
+               ("¿De dónde salen estos datos?", "De los formularios 4 oficiales del sistema EDGAR de la SEC, que nuestro modelo lee cada día de forma automática. Es información general, no una recomendación; invertir conlleva riesgo de perder dinero.")]
+        o += "<h2>Preguntas frecuentes</h2>\n"
+    for qq, a in faq:
+        o += f"<h3>{html.escape(qq)}</h3>\n<p>{html.escape(a)}</p>\n"
+    if en:
+        o += f'<p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="{RUTA_13F_EN}">What the big funds bought (13F)</a></p>\n<p><a href="/en/legends-table/">Legends Table</a> · <a href="/en/intrinsic-value/">All companies</a> · <a href="/en/learn.html">Learn</a> · <a href="{RUTA_INS_ES}">Ver en español</a></p>\n'
+    else:
+        o += f'<p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="{RUTA_13F_ES}">Qué compran los grandes fondos (13F)</a></p>\n<p><a href="/mesa-de-las-leyendas/">Mesa de las Leyendas</a> · <a href="/valor-intrinseco/">Todas las empresas</a> · <a href="/aprender.html">Aprender</a> · <a href="{RUTA_INS_EN}">View in English</a></p>\n'
+    o += pie(en)
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Article", "headline": h1, "url": SITIO + canon, "description": desc, "inLanguage": "en" if en else "es", "dateModified": HOY,
+         "author": {"@type": "Organization", "name": "Equity Intrinsic"},
+         "publisher": {"@type": "Organization", "name": "Equity Intrinsic", "url": SITIO + "/", "parentOrganization": {"@type": "Organization", "name": "Community16 LLC"}}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Equity Intrinsic", "item": SITIO + ("/en/" if en else "/")},
+            {"@type": "ListItem", "position": 2, "name": "Intrinsic value" if en else "Valor intrínseco", "item": SITIO + ("/en/intrinsic-value/" if en else "/valor-intrinseco/")},
+            {"@type": "ListItem", "position": 3, "name": h1, "item": SITIO + canon}]},
+        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": qq, "acceptedAnswer": {"@type": "Answer", "text": a}} for qq, a in faq]}]}
+    o = o.replace("</head>", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n</head>", 1)
+    return o
+
+
 filas = []
 vistos = set()
 for t in lista:
@@ -760,6 +891,11 @@ for t, nom, c in filas:
 F13 = []
 for _en, _ruta in ((False, RUTA_13F_ES), (True, RUTA_13F_EN)):
     _o = fondos_pagina(_en)
+    if _o:
+        (raiz / _ruta.lstrip("/")).write_text(_o, encoding="utf-8")
+        F13.append(_ruta)
+for _en, _ruta in ((False, RUTA_INS_ES), (True, RUTA_INS_EN)):
+    _o = insiders_pagina(_en)
     if _o:
         (raiz / _ruta.lstrip("/")).write_text(_o, encoding="utf-8")
         F13.append(_ruta)

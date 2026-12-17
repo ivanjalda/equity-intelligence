@@ -421,7 +421,7 @@ def methods_page(lg, data):
 <p class="sub">{toc}</p>
 <h2>{'The 13 rule sets' if en else 'Los 13 conjuntos de reglas'}</h2>
 <div class="mgrid2">{''.join(cards)}</div>
-<p class="sub" style="margin-top:20px"><a class="btn2" href="{PATH[lg]['index']}">← {'Back to the Legends Table' if en else 'Volver a la Mesa de las Leyendas'}</a></p>
+<p class="sub" style="margin-top:20px"><a class="btn2 gold" href="{'/en/?cuenta=crear' if en else '/?cuenta=crear'}">{'Create a free account' if en else 'Crear cuenta gratis'}</a> <a class="btn2" href="{PATH[lg]['index']}">← {'Back to the Legends Table' if en else 'Volver a la Mesa de las Leyendas'}</a> <a href="{'/en/?planes=1' if en else '/?planes=1'}" style="color:var(--gold)">{'Join the Premium waitlist' if en else 'Apuntarme a la lista de espera de Premium'}</a></p>
 </main>
 """ + footer(lg))
 
