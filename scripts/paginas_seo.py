@@ -919,6 +919,10 @@ def fundamental_pagina(en):
     sh = u(I, "Acciones (millones)")
     fcf_ps = fcl / sh if sh else None
     pfcf = p / fcf_ps if fcf_ps else None
+    v_mod = ITEMS.get(t, {})            # el modelo (DCF y ficha) usa la media de varios años
+    f_mod = v_mod.get("fcfps")
+    n_mod = 7 if v_mod.get("cyclical") else 3
+    nota_fcf = isinstance(f_mod, (int, float)) and fcf_ps and abs(f_mod - fcf_ps) >= 0.01
     K = lambda x: n(x, en, 0)               # millones de dólares con separador de miles
     D = lambda x: (f"${n(x, True)}" if en else f"{n(x, False)} $")
     X = lambda x: (f"{x:.1f}x" if en else f"{n(x, False, 1)}x")
@@ -980,6 +984,8 @@ def fundamental_pagina(en):
         for a, b, d_ in filas:
             o += f"<tr><td>{a}</td><td>{b}</td><td>{d_}</td></tr>\n"
         o += "</table>\n"
+        if pfcf and nota_fcf:
+            o += f"<p class=\"muted\"><b>Why two free cash flow figures?</b> The P/FCF above uses the last fiscal year only ({D(fcf_ps)} per share). Our DCF model and the free cash flow yield on the <a href=\"{pre}\">{t} page</a> use the average of the last {n_mod} fiscal years ({D(f_mod)} per share), so one unusually good or bad year does not move the valuation too much.</p>\n"
         o += f"<p><b>Reading it:</b> {nm} keeps {PCT(mn)} of every dollar of sales as net profit and turns it into cash (free cash flow of {MM(fcl)}). Its ROE of {PCT(roe)} looks extraordinary but is inflated by a small equity base after years of share buybacks, so do not read it alone. Financial debt is {n(de_f, True)} times equity, and the current ratio is {n(liq, True)}: short-term assets only just cover short-term bills.</p>\n"
         o += f"<p><b>Valuation:</b> our model's methods give {metodos}. Their average, the intrinsic value estimate, is <b>{D(c['iv'])}</b> per share against a close of <b>{D(p)}</b>, a margin of safety of <b>{PCT(c['mg'])}</b>"
         o += (" (negative: the price is above the estimate, so there is no margin of safety under this model)" if c["mg"] < 0 else "") + f". Model label: <b>{html.escape(VER.get(c['verdict'], ('-', '-'))[1])}</b>. A P/E of {X(per)} implies the market expects a lot of growth; the three methods disagree widely, which is itself a warning to read the estimate with caution. <a href=\"{pre}\">See the full {nm} page</a> · <a href=\"/en/?t={t}\">open it in the analysis tool</a>. This is one illustration, not a recommendation.</p>\n"
@@ -997,6 +1003,8 @@ def fundamental_pagina(en):
         for a, b, d_ in filas:
             o += f"<tr><td>{a}</td><td>{b}</td><td>{d_}</td></tr>\n"
         o += "</table>\n"
+        if pfcf and nota_fcf:
+            o += f"<p class=\"muted\"><b>¿Por qué hay dos cifras de flujo de caja libre?</b> El P/FCF de arriba usa solo el último ejercicio ({D(fcf_ps)} por acción). Nuestro modelo DCF y la rentabilidad del flujo de caja libre de la <a href=\"{pre}\">ficha de {t}</a> usan la media de los últimos {n_mod} ejercicios ({D(f_mod)} por acción), para que un año especialmente bueno o malo no mueva demasiado la valoración.</p>\n"
         o += f"<p><b>Cómo leerlo:</b> {nm} conserva el {PCT(mn)} de cada dólar vendido como beneficio neto y lo convierte en caja (flujo de caja libre de {MM(fcl)}). Su ROE del {PCT(roe)} parece extraordinario, pero está inflado por un patrimonio pequeño tras años de recompras de acciones, así que no lo leas solo. La deuda financiera es {n(de_f, False)} veces el patrimonio y la liquidez corriente es {n(liq, False)}: lo que tiene a corto plazo apenas cubre lo que debe a corto plazo.</p>\n"
         o += f"<p><b>Valoración:</b> los métodos de nuestro modelo dan {metodos}. Su media, la estimación del valor intrínseco, es <b>{D(c['iv'])}</b> por acción frente a un cierre de <b>{D(p)}</b>, un margen de seguridad del <b>{PCT(c['mg'])}</b>"
         o += (" (negativo: el precio está por encima de la estimación, así que con este modelo no hay margen de seguridad)" if c["mg"] < 0 else "") + f". Etiqueta del modelo: <b>{html.escape(VER.get(c['verdict'], ('-', '-'))[0])}</b>. Un PER de {X(per)} implica que el mercado espera mucho crecimiento; los tres métodos discrepan mucho entre sí, lo que ya es un aviso para leer la estimación con cautela. <a href=\"{pre}\">Ver la ficha completa de {nm}</a> · <a href=\"/?t={t}\">abrirla en la herramienta de análisis</a>. Es una ilustración, no una recomendación.</p>\n"
