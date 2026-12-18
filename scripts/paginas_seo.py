@@ -245,7 +245,7 @@ def pagina(t, c, en):
 <p>Free account: verdict and estimated value of every company, markets, news and up to 5 favorites.</p>
 <p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/?t={qt}">See the full analysis of {html.escape(t)}</a></p>
 <p class="sm">Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a> · <a href="/en/how-it-works.html">How it works</a></p></div>
-<p><a href="/en/intrinsic-value/">All companies</a> · <a href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a> · <a href="/en/intrinsic-value/discounted-cash-flow.html">How DCF works</a> · <a href="/en/intrinsic-value/margin-of-safety.html">Margin of safety</a> · <a href="/en/intrinsic-value/13f-big-funds.html">Big funds (13F)</a> · <a href="/en/intrinsic-value/insider-buying.html">Insider buying</a> · <a href="/en/intrinsic-value/warren-buffett-portfolio.html">Warren Buffett's portfolio</a> · <a href="{ruta_es}">Ver en español</a></p>
+<p><a href="/en/intrinsic-value/">All companies</a> · <a href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a> · <a href="/en/intrinsic-value/discounted-cash-flow.html">How DCF works</a> · <a href="/en/intrinsic-value/margin-of-safety.html">Margin of safety</a> · <a href="/en/intrinsic-value/13f-big-funds.html">Big funds (13F)</a> · <a href="/en/intrinsic-value/insider-buying.html">Insider buying</a> · <a href="/en/intrinsic-value/warren-buffett-portfolio.html">Warren Buffett's portfolio</a> · <a href="/en/intrinsic-value/fundamental-analysis-for-beginners.html">Fundamental analysis for beginners</a> · <a href="{ruta_es}">Ver en español</a></p>
 '''
     else:
         o += f'''<h2>Cómo leer esto</h2>
@@ -254,7 +254,7 @@ def pagina(t, c, en):
 <p>Cuenta gratis: veredicto y valor estimado de cada empresa, mercados, noticias y hasta 5 favoritas.</p>
 <p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/?t={qt}">Ver el análisis completo de {html.escape(t)}</a></p>
 <p class="sm">Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a> · <a href="/como-funciona.html">Cómo funciona</a></p></div>
-<p><a href="/valor-intrinseco/">Todas las empresas</a> · <a href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a> · <a href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona el DCF</a> · <a href="/valor-intrinseco/margen-de-seguridad.html">Margen de seguridad</a> · <a href="/valor-intrinseco/grandes-fondos-13f.html">Grandes fondos (13F)</a> · <a href="/valor-intrinseco/compras-de-directivos.html">Compras de directivos</a> · <a href="/valor-intrinseco/cartera-de-warren-buffett.html">Cartera de Warren Buffett</a> · <a href="{ruta_en}">View in English</a></p>
+<p><a href="/valor-intrinseco/">Todas las empresas</a> · <a href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a> · <a href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona el DCF</a> · <a href="/valor-intrinseco/margen-de-seguridad.html">Margen de seguridad</a> · <a href="/valor-intrinseco/grandes-fondos-13f.html">Grandes fondos (13F)</a> · <a href="/valor-intrinseco/compras-de-directivos.html">Compras de directivos</a> · <a href="/valor-intrinseco/cartera-de-warren-buffett.html">Cartera de Warren Buffett</a> · <a href="/valor-intrinseco/analisis-fundamental-principiantes.html">Análisis fundamental para principiantes</a> · <a href="{ruta_en}">View in English</a></p>
 '''
     o += pie(en)
     return o
@@ -270,8 +270,8 @@ def indice(en, filas):
     o += f"<h1>{'Intrinsic value of U.S. stocks' if en else 'Valor intrínseco de acciones de EE. UU.'}</h1>\n"
     o += ("<p>Pick a company to see its estimate, the methods behind it and its financial health. Updated with each daily and weekly data run.</p>\n" if en else
           "<p>Elige una empresa para ver su estimación, los métodos que la forman y su salud financiera. Se actualiza con cada cálculo diario y semanal.</p>\n")
-    o += ('<p><a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">See today\'s undervalued stocks</a> <a class="cta cta2" href="/en/intrinsic-value/discounted-cash-flow.html">How a DCF valuation works</a> <a class="cta cta2" href="/en/intrinsic-value/margin-of-safety.html">What is the margin of safety?</a> <a class="cta cta2" href="/en/intrinsic-value/13f-big-funds.html">What the big funds bought (13F)</a> <a class="cta cta2" href="/en/intrinsic-value/insider-buying.html">What executives are buying</a></p>\n' if en else
-          '<p><a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Ver las acciones infravaloradas de hoy</a> <a class="cta cta2" href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona la valoración DCF</a> <a class="cta cta2" href="/valor-intrinseco/margen-de-seguridad.html">¿Qué es el margen de seguridad?</a> <a class="cta cta2" href="/valor-intrinseco/grandes-fondos-13f.html">Qué compran los grandes fondos (13F)</a> <a class="cta cta2" href="/valor-intrinseco/compras-de-directivos.html">Qué compran los directivos</a></p>\n')
+    o += ('<p><a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">See today\'s undervalued stocks</a> <a class="cta cta2" href="/en/intrinsic-value/discounted-cash-flow.html">How a DCF valuation works</a> <a class="cta cta2" href="/en/intrinsic-value/margin-of-safety.html">What is the margin of safety?</a> <a class="cta cta2" href="/en/intrinsic-value/13f-big-funds.html">What the big funds bought (13F)</a> <a class="cta cta2" href="/en/intrinsic-value/insider-buying.html">What executives are buying</a> <a class="cta cta2" href="/en/intrinsic-value/fundamental-analysis-for-beginners.html">Fundamental analysis for beginners</a></p>\n' if en else
+          '<p><a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Ver las acciones infravaloradas de hoy</a> <a class="cta cta2" href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona la valoración DCF</a> <a class="cta cta2" href="/valor-intrinseco/margen-de-seguridad.html">¿Qué es el margen de seguridad?</a> <a class="cta cta2" href="/valor-intrinseco/grandes-fondos-13f.html">Qué compran los grandes fondos (13F)</a> <a class="cta cta2" href="/valor-intrinseco/compras-de-directivos.html">Qué compran los directivos</a> <a class="cta cta2" href="/valor-intrinseco/analisis-fundamental-principiantes.html">Análisis fundamental para principiantes</a></p>\n')
     o += ('<div class="planbox"><h2>Follow your companies for free</h2><p>Free account: verdict and estimated value of every company, markets, news and up to 5 favorites.</p><p><a class="cta" href="/en/?cuenta=crear">Create a free account</a></p><p class="sm">Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a></p></div>\n' if en else
           '<div class="planbox"><h2>Sigue tus empresas gratis</h2><p>Cuenta gratis: veredicto y valor estimado de cada empresa, mercados, noticias y hasta 5 favoritas.</p><p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a></p><p class="sm">Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a></p></div>\n')
     o += '<table class="tb"><tr><th>' + ("Company" if en else "Empresa") + "</th><th>" + ("Last close" if en else "Último cierre") + "</th><th>" + ("Model label" if en else "Etiqueta del modelo") + "</th></tr>\n"
@@ -487,9 +487,9 @@ def dcf_pagina(en, filas):
     for q, a in faq:
         o += f"<h3>{html.escape(q)}</h3>\n<p>{html.escape(a)}</p>\n"
     if en:
-        o += f'<p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a></p>\n<p><a href="/en/intrinsic-value/">All companies</a> · <a href="/en/learn.html">Learn</a> · <a href="{RUTA_DCF_ES}">Ver en español</a></p>\n'
+        o += f'<p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a></p>\n<p><a href="/en/intrinsic-value/">All companies</a> · <a href="/en/learn.html">Learn</a> · <a href="{RUTA_FA_EN}">Fundamental analysis for beginners</a> · <a href="{RUTA_DCF_ES}">Ver en español</a></p>\n'
     else:
-        o += f'<p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a></p>\n<p><a href="/valor-intrinseco/">Todas las empresas</a> · <a href="/aprender.html">Aprender</a> · <a href="{RUTA_DCF_EN}">View in English</a></p>\n'
+        o += f'<p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a></p>\n<p><a href="/valor-intrinseco/">Todas las empresas</a> · <a href="/aprender.html">Aprender</a> · <a href="{RUTA_FA_ES}">Análisis fundamental para principiantes</a> · <a href="{RUTA_DCF_EN}">View in English</a></p>\n'
     o += pie(en)
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Article", "headline": h1, "url": SITIO + canon, "description": desc, "inLanguage": "en" if en else "es", "dateModified": HOY,
@@ -592,9 +592,9 @@ def margen_pagina(en, filas):
     for q, a in faq:
         o += f"<h3>{html.escape(q)}</h3>\n<p>{html.escape(a)}</p>\n"
     if en:
-        o += f'<p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/intrinsic-value/discounted-cash-flow.html">How a DCF valuation works</a></p>\n<p><a href="/en/intrinsic-value/">All {T} companies</a> · <a href="/en/learn.html">Learn</a> · <a href="{RUTA_MS_ES}">Ver en español</a></p>\n'
+        o += f'<p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/intrinsic-value/discounted-cash-flow.html">How a DCF valuation works</a></p>\n<p><a href="/en/intrinsic-value/">All {T} companies</a> · <a href="/en/learn.html">Learn</a> · <a href="{RUTA_FA_EN}">Fundamental analysis for beginners</a> · <a href="{RUTA_MS_ES}">Ver en español</a></p>\n'
     else:
-        o += f'<p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona la valoración DCF</a></p>\n<p><a href="/valor-intrinseco/">Las {T} empresas</a> · <a href="/aprender.html">Aprender</a> · <a href="{RUTA_MS_EN}">View in English</a></p>\n'
+        o += f'<p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona la valoración DCF</a></p>\n<p><a href="/valor-intrinseco/">Las {T} empresas</a> · <a href="/aprender.html">Aprender</a> · <a href="{RUTA_FA_ES}">Análisis fundamental para principiantes</a> · <a href="{RUTA_MS_EN}">View in English</a></p>\n'
     o += pie(en)
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Article", "headline": h1, "url": SITIO + canon, "description": desc, "inLanguage": "en" if en else "es", "dateModified": HOY,
@@ -876,6 +876,169 @@ def buffett_pagina(en):
     return o
 
 
+RUTA_FA_ES, RUTA_FA_EN = "/valor-intrinseco/analisis-fundamental-principiantes.html", "/en/intrinsic-value/fundamental-analysis-for-beginners.html"
+FA_TICKER = "AAPL"
+
+
+def fundamental_pagina(en):
+    """Página «Análisis fundamental para principiantes / Fundamental analysis for beginners»: cómo leer la cuenta de
+    resultados, el balance y el flujo de caja, los ratios clave, valor intrínseco y margen de seguridad, una lista de pasos
+    y errores típicos, con UN ejemplo real calculado con la ficha de FA_TICKER (data/fundamentals/*.json y la valoración
+    del modelo, PARES). Todas las cifras se leen de los datos del repositorio; nada se inventa. Información, no asesoramiento."""
+    t = FA_TICKER
+    fp = raiz / f"data/fundamentals/{t}.json"
+    if not fp.exists() or t not in PARES:
+        return None
+    st = json.loads(fp.read_text(encoding="utf-8")).get("st") or {}
+    I, B, C = st.get("is") or {}, st.get("bs") or {}, st.get("cf") or {}
+    def u(s, k):
+        x = (s.get(k) or [None])[-1]
+        return x
+    need = [u(I, "Ingresos"), u(I, "Beneficio bruto"), u(I, "Resultado operativo"), u(I, "Beneficio neto"), u(I, "Beneficio por acción"),
+            u(B, "Patrimonio neto"), u(B, "Pasivos totales"), u(B, "Deuda a largo plazo"), u(B, "Deuda a corto plazo"), u(B, "Activo corriente"),
+            u(B, "Pasivo corriente"), u(C, "Flujo de caja operativo"), u(C, "Inversión en activos (capex)"), u(C, "Flujo de caja libre")]
+    if any(x is None for x in need) or not st.get("e") or not st.get("src"):
+        return None
+    nom, c = PARES[t]
+    if not c.get("iv"):
+        return None
+    ing, bru, ope, net, eps, pat, pas, dlp, dcp, ac, pc_, cfo, capex, fcl = need
+    fin, src = st["e"][-1], st["src"]
+    dm = M.get(t, {}).get("d", "")
+    pre = f"/en/intrinsic-value/{t}.html" if en else f"/valor-intrinseco/{t}.html"
+    canon = RUTA_FA_EN if en else RUTA_FA_ES
+    ratio = lambda a, b: a / b
+    mb, mo, mn = ratio(bru, ing) * 100, ratio(ope, ing) * 100, ratio(net, ing) * 100
+    roe = ratio(net, pat) * 100
+    de_f = ratio(dlp + dcp, pat)
+    de_t = ratio(pas, pat)
+    liq = ratio(ac, pc_)
+    p = c["p"]
+    per = p / eps
+    acc = st.get("src", {}).get("acc", "")
+    sh = u(I, "Acciones (millones)")
+    fcf_ps = fcl / sh if sh else None
+    pfcf = p / fcf_ps if fcf_ps else None
+    K = lambda x: n(x, en, 0)               # millones de dólares con separador de miles
+    D = lambda x: (f"${n(x, True)}" if en else f"{n(x, False)} $")
+    X = lambda x: (f"{x:.1f}x" if en else f"{n(x, False, 1)}x")
+    PCT = lambda x: (f"{x:.1f}%" if en else f"{n(x, False, 1)} %")
+    MM = (lambda x: "$" + K(x) + " million") if en else (lambda x: K(x) + " millones $")
+    ms = {k: (e if en else s_) for k, s_, e in MET}
+    metodos = ", ".join(f"{ms[k]} {D(x)}" for k, x in c["ms"])
+    if en:
+        titulo = "Fundamental analysis for beginners | Equity Intrinsic"
+        desc = "Fundamental analysis for beginners: income statement, balance sheet, cash flow, key ratios, intrinsic value and margin of safety, with a real example."
+        h1 = "Fundamental analysis for beginners: how to value a stock step by step"
+    else:
+        titulo = "Análisis fundamental para principiantes | Equity Intrinsic"
+        desc = "Análisis fundamental para principiantes: cuenta de resultados, balance, flujo de caja, ratios clave, valor intrínseco y margen de seguridad, con ejemplo real."
+        h1 = "Análisis fundamental para principiantes: cómo valorar una acción paso a paso"
+    o = cabecera(en, titulo, desc, canon, RUTA_FA_ES, RUTA_FA_EN)
+    o += f"<h1>{html.escape(h1)}</h1>\n"
+    if en:
+        o += "<p><b>Fundamental analysis</b> means judging a company by its own numbers (what it sells, earns, owns and owes) instead of by how its share price moves. The goal is to estimate what the business is worth, its <b>intrinsic value</b>, and only then compare it with the price. This guide explains the three financial statements, the handful of ratios worth knowing, a step-by-step checklist and the usual beginner mistakes, with one real company worked through using the data on this site.</p>\n"
+        o += '<div class="planbox"><h2>Practice on real companies, free</h2><p>Free account: verdict and estimated value of every company, markets, news and up to 5 favorites.</p><p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/intrinsic-value/">See the company pages</a></p><p class="sm">Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a></p></div>\n'
+        o += "<h2>Where the numbers come from</h2>\n<p>Listed U.S. companies publish their accounts with the SEC. According to the SEC's investor education site, <b>Form 10-K</b> is the annual report: it gives a comprehensive overview of the company's business and financial condition and includes audited financial statements; <b>Form 10-Q</b> is the quarterly report. Both can be read for free on the SEC's EDGAR system (<a href=\"https://www.investor.gov/introduction-investing/investing-basics/glossary/form-10-k\" rel=\"noopener\">definition of Form 10-K at investor.gov</a>). The company pages on this site are built from those official filings.</p>\n"
+        o += "<h2>The three financial statements</h2>\n<ul>\n"
+        o += "<li><b>Income statement</b>: what happened over a period. It starts with revenue (sales), subtracts the cost of sales to get gross profit, then operating costs to get operating income, and finally interest and taxes to get <b>net income</b>. Look at whether revenue grows and whether profit grows with it.</li>\n"
+        o += "<li><b>Balance sheet</b>: a photo of one day. <b>Assets</b> (what it owns) equal <b>liabilities</b> (what it owes) plus <b>equity</b> (what would be left for shareholders). Look at how much debt there is compared with equity and whether short-term assets cover short-term bills.</li>\n"
+        o += "<li><b>Cash flow statement</b>: where the real money came from and went. Operating cash flow minus capital expenditure (capex) is <b>free cash flow</b>, the cash left after investing in the business. Profit can be shaped by accounting choices; cash is harder to disguise, so check that profit turns into cash.</li>\n</ul>\n"
+        o += "<h2>The key ratios</h2>\n<ul>\n"
+        o += "<li><b>P/E</b> (price ÷ earnings per share): how many dollars you pay for each dollar of yearly profit. High is not wrong by itself, but it needs growth to justify it.</li>\n<li><b>P/FCF</b> (price ÷ free cash flow per share): the same idea using cash. Its inverse is the free cash flow yield.</li>\n"
+        o += "<li><b>Margins</b> (gross, operating, net = each profit ÷ revenue): how much of each dollar of sales stays as profit. Compare with the same company over time and with rivals, not with other industries.</li>\n"
+        o += "<li><b>ROE</b> (net income ÷ equity) and <b>ROIC</b> (operating profit after tax ÷ capital invested in the business, equity plus debt): how well the company turns capital into profit. ROE can look very high when equity is small because of buybacks or debt, which is why ROIC is a useful second look.</li>\n"
+        o += "<li><b>Debt to equity</b> (debt ÷ equity) and <b>current ratio</b> (current assets ÷ current liabilities): how fragile the company is. Always check which debt is included, because definitions differ.</li>\n</ul>\n"
+        o += "<h2>Intrinsic value and margin of safety</h2>\n<p>With the accounts understood, you estimate what the business is worth. Our model averages several methods (discounted cash flow, Graham formula, peer multiples and others when the data allows) because each has blind spots. <a href=\"" + RUTA_DCF_EN + "\">How a DCF valuation works</a>. The <b>margin of safety</b> is (intrinsic value − price) ÷ intrinsic value: the room left in case your estimate is wrong. <a href=\"" + RUTA_MS_EN + "\">What the margin of safety is and which stocks have it today</a>.</p>\n"
+    else:
+        o += "<p>El <b>análisis fundamental</b> consiste en juzgar una empresa por sus propias cifras (lo que vende, gana, posee y debe) en lugar de por cómo se mueve el precio de su acción. El objetivo es estimar cuánto vale el negocio, su <b>valor intrínseco</b>, y solo después compararlo con el precio. Esta guía explica los tres estados financieros, los pocos ratios que conviene conocer, una lista de pasos y los errores típicos de quien empieza, con una empresa real resuelta con los datos de esta web.</p>\n"
+        o += '<div class="planbox"><h2>Practica con empresas reales, gratis</h2><p>Cuenta gratis: veredicto y valor estimado de cada empresa, mercados, noticias y hasta 5 favoritas.</p><p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/valor-intrinseco/">Ver las fichas de empresas</a></p><p class="sm">Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a></p></div>\n'
+        o += "<h2>De dónde salen los números</h2>\n<p>Las empresas de EE. UU. que cotizan publican sus cuentas ante la SEC. Según la web de educación del inversor de la SEC, el <b>formulario 10-K</b> es el informe anual: ofrece una visión completa del negocio y de su situación financiera e incluye estados financieros auditados; el <b>formulario 10-Q</b> es el informe trimestral. Ambos se pueden leer gratis en el sistema EDGAR de la SEC (<a href=\"https://www.investor.gov/introduction-investing/investing-basics/glossary/form-10-k\" rel=\"noopener\">definición del formulario 10-K en investor.gov</a>, en inglés). Las fichas de esta web se construyen con esos informes oficiales.</p>\n"
+        o += "<h2>Los tres estados financieros</h2>\n<ul>\n"
+        o += "<li><b>Cuenta de resultados</b>: lo que pasó durante un periodo. Parte de los ingresos (ventas), resta el coste de ventas para llegar al beneficio bruto, luego los gastos de funcionamiento para llegar al resultado operativo y, por último, intereses e impuestos para llegar al <b>beneficio neto</b>. Mira si las ventas crecen y si el beneficio crece con ellas.</li>\n"
+        o += "<li><b>Balance</b>: una foto de un solo día. Los <b>activos</b> (lo que posee) son iguales a los <b>pasivos</b> (lo que debe) más el <b>patrimonio neto</b> (lo que quedaría para los accionistas). Mira cuánta deuda hay frente al patrimonio y si lo que tiene a corto plazo cubre lo que debe a corto plazo.</li>\n"
+        o += "<li><b>Estado de flujos de caja</b>: de dónde vino y adónde fue el dinero real. El flujo de caja operativo menos las inversiones en activos (capex) es el <b>flujo de caja libre</b>, lo que sobra tras invertir en el negocio. El beneficio puede moldearse con criterios contables; el efectivo es más difícil de disfrazar, así que comprueba que el beneficio se convierta en caja.</li>\n</ul>\n"
+        o += "<h2>Los ratios clave</h2>\n<ul>\n"
+        o += "<li><b>PER</b> (precio ÷ beneficio por acción): cuántos dólares pagas por cada dólar de beneficio anual. Alto no es malo por sí solo, pero necesita crecimiento que lo justifique.</li>\n<li><b>P/FCF</b> (precio ÷ flujo de caja libre por acción): la misma idea con el efectivo. Su inverso es la rentabilidad del flujo de caja libre.</li>\n"
+        o += "<li><b>Márgenes</b> (bruto, operativo y neto = cada beneficio ÷ ingresos): cuánto de cada dólar vendido se queda como beneficio. Compáralos con la misma empresa a lo largo del tiempo y con sus rivales, no con otros sectores.</li>\n"
+        o += "<li><b>ROE</b> (beneficio neto ÷ patrimonio) y <b>ROIC</b> (resultado operativo después de impuestos ÷ capital invertido en el negocio, patrimonio más deuda): con qué eficacia convierte el capital en beneficio. El ROE puede parecer altísimo cuando el patrimonio es pequeño por recompras de acciones o deuda; por eso el ROIC es una segunda mirada útil.</li>\n"
+        o += "<li><b>Deuda sobre patrimonio</b> (deuda ÷ patrimonio) y <b>liquidez corriente</b> (activo corriente ÷ pasivo corriente): lo frágil que es la empresa. Comprueba siempre qué deuda se incluye, porque las definiciones varían.</li>\n</ul>\n"
+        o += "<h2>Valor intrínseco y margen de seguridad</h2>\n<p>Entendidas las cuentas, se estima lo que vale el negocio. Nuestro modelo promedia varios métodos (flujo de caja descontado, fórmula de Graham, múltiplos de empresas parecidas y otros cuando los datos lo permiten) porque cada uno tiene puntos ciegos. <a href=\"" + RUTA_DCF_ES + "\">Cómo funciona la valoración DCF</a>. El <b>margen de seguridad</b> es (valor intrínseco − precio) ÷ valor intrínseco: el espacio que queda por si tu estimación falla. <a href=\"" + RUTA_MS_ES + "\">Qué es el margen de seguridad y qué acciones lo tienen hoy</a>.</p>\n"
+    # ---- ejemplo real
+    nm = html.escape(nom)
+    if en:
+        o += f"<h2>Worked example: {nm} ({t})</h2>\n<p>Figures in millions of dollars from the company's {html.escape(src.get('form', '10-K'))} for the fiscal year ended <b>{fin}</b> (filed {src.get('filed', '')}), as stored in our data; the price is the close of <b>{dm}</b>. Ratios are calculated by us from those figures.</p>\n"
+        o += '<table class="tb"><tr><th>What</th><th>Figure</th><th>How</th></tr>\n'
+        filas = [("Revenue", MM(ing), "income statement"), ("Gross profit", MM(bru), f"gross margin {PCT(mb)}"), ("Operating income", MM(ope), f"operating margin {PCT(mo)}"),
+                 ("Net income", MM(net), f"net margin {PCT(mn)}"), ("Earnings per share", D(eps), "income statement"),
+                 ("Equity", MM(pat), "balance sheet"), ("Financial debt (short + long term)", MM(dlp + dcp), f"debt ÷ equity {n(de_f, True)}"),
+                 ("Total liabilities", MM(pas), f"liabilities ÷ equity {n(de_t, True)}"), ("Current ratio", n(liq, True), "current assets ÷ current liabilities"),
+                 ("Operating cash flow", MM(cfo), "cash flow statement"), ("Capex", MM(capex), "cash flow statement"), ("Free cash flow", MM(fcl), "operating cash flow − capex"),
+                 ("ROE", PCT(roe), "net income ÷ equity"), ("P/E", X(per), f"{D(p)} ÷ {D(eps)}")]
+        if pfcf:
+            filas.append(("P/FCF", X(pfcf), f"{D(p)} ÷ free cash flow per share ({D(fcf_ps)})"))
+        for a, b, d_ in filas:
+            o += f"<tr><td>{a}</td><td>{b}</td><td>{d_}</td></tr>\n"
+        o += "</table>\n"
+        o += f"<p><b>Reading it:</b> {nm} keeps {PCT(mn)} of every dollar of sales as net profit and turns it into cash (free cash flow of {MM(fcl)}). Its ROE of {PCT(roe)} looks extraordinary but is inflated by a small equity base after years of share buybacks, so do not read it alone. Financial debt is {n(de_f, True)} times equity, and the current ratio is {n(liq, True)}: short-term assets only just cover short-term bills.</p>\n"
+        o += f"<p><b>Valuation:</b> our model's methods give {metodos}. Their average, the intrinsic value estimate, is <b>{D(c['iv'])}</b> per share against a close of <b>{D(p)}</b>, a margin of safety of <b>{PCT(c['mg'])}</b>"
+        o += (" (negative: the price is above the estimate, so there is no margin of safety under this model)" if c["mg"] < 0 else "") + f". Model label: <b>{html.escape(VER.get(c['verdict'], ('-', '-'))[1])}</b>. A P/E of {X(per)} implies the market expects a lot of growth; the three methods disagree widely, which is itself a warning to read the estimate with caution. <a href=\"{pre}\">See the full {nm} page</a> · <a href=\"/en/?t={t}\">open it in the analysis tool</a>. This is one illustration, not a recommendation.</p>\n"
+    else:
+        o += f"<h2>Ejemplo real: {nm} ({t})</h2>\n<p>Cifras en millones de dólares del {html.escape(src.get('form', '10-K'))} de la empresa para el ejercicio cerrado el <b>{fin}</b> (presentado el {src.get('filed', '')}), tal como constan en nuestros datos; el precio es el cierre del <b>{dm}</b>. Los ratios los calculamos nosotros con esas cifras.</p>\n"
+        o += '<table class="tb"><tr><th>Concepto</th><th>Cifra</th><th>Cómo</th></tr>\n'
+        filas = [("Ingresos", MM(ing), "cuenta de resultados"), ("Beneficio bruto", MM(bru), f"margen bruto {PCT(mb)}"), ("Resultado operativo", MM(ope), f"margen operativo {PCT(mo)}"),
+                 ("Beneficio neto", MM(net), f"margen neto {PCT(mn)}"), ("Beneficio por acción", D(eps), "cuenta de resultados"),
+                 ("Patrimonio neto", MM(pat), "balance"), ("Deuda financiera (corto + largo plazo)", MM(dlp + dcp), f"deuda ÷ patrimonio {n(de_f, False)}"),
+                 ("Pasivos totales", MM(pas), f"pasivos ÷ patrimonio {n(de_t, False)}"), ("Liquidez corriente", n(liq, False), "activo corriente ÷ pasivo corriente"),
+                 ("Flujo de caja operativo", MM(cfo), "estado de flujos de caja"), ("Capex", MM(capex), "estado de flujos de caja"), ("Flujo de caja libre", MM(fcl), "operativo − capex"),
+                 ("ROE", PCT(roe), "beneficio neto ÷ patrimonio"), ("PER", X(per), f"{D(p)} ÷ {D(eps)}")]
+        if pfcf:
+            filas.append(("P/FCF", X(pfcf), f"{D(p)} ÷ flujo de caja libre por acción ({D(fcf_ps)})"))
+        for a, b, d_ in filas:
+            o += f"<tr><td>{a}</td><td>{b}</td><td>{d_}</td></tr>\n"
+        o += "</table>\n"
+        o += f"<p><b>Cómo leerlo:</b> {nm} conserva el {PCT(mn)} de cada dólar vendido como beneficio neto y lo convierte en caja (flujo de caja libre de {MM(fcl)}). Su ROE del {PCT(roe)} parece extraordinario, pero está inflado por un patrimonio pequeño tras años de recompras de acciones, así que no lo leas solo. La deuda financiera es {n(de_f, False)} veces el patrimonio y la liquidez corriente es {n(liq, False)}: lo que tiene a corto plazo apenas cubre lo que debe a corto plazo.</p>\n"
+        o += f"<p><b>Valoración:</b> los métodos de nuestro modelo dan {metodos}. Su media, la estimación del valor intrínseco, es <b>{D(c['iv'])}</b> por acción frente a un cierre de <b>{D(p)}</b>, un margen de seguridad del <b>{PCT(c['mg'])}</b>"
+        o += (" (negativo: el precio está por encima de la estimación, así que con este modelo no hay margen de seguridad)" if c["mg"] < 0 else "") + f". Etiqueta del modelo: <b>{html.escape(VER.get(c['verdict'], ('-', '-'))[0])}</b>. Un PER de {X(per)} implica que el mercado espera mucho crecimiento; los tres métodos discrepan mucho entre sí, lo que ya es un aviso para leer la estimación con cautela. <a href=\"{pre}\">Ver la ficha completa de {nm}</a> · <a href=\"/?t={t}\">abrirla en la herramienta de análisis</a>. Es una ilustración, no una recomendación.</p>\n"
+    # ---- checklist, errores, FAQ
+    if en:
+        o += "<h2>Step-by-step checklist</h2>\n<ol>\n<li>Understand the business: how does it make money? If you cannot explain it in two sentences, stop.</li>\n<li>Income statement: is revenue growing over 5 to 10 years, and are margins stable or improving?</li>\n<li>Cash flow: does net income turn into free cash flow year after year?</li>\n<li>Balance sheet: is debt manageable and do short-term assets cover short-term bills?</li>\n<li>Returns: are ROE and ROIC good without leaning on debt or buybacks?</li>\n<li>Valuation: estimate intrinsic value with more than one method and see how much they disagree.</li>\n<li>Margin of safety: is the price far enough below your estimate to absorb being wrong?</li>\n<li>Risks: what could break the thesis (competition, regulation, cyclicality)? Write it down before you act.</li>\n</ol>\n"
+        o += "<h2>Common beginner mistakes</h2>\n<ul>\n<li>Looking at one ratio alone, such as a low P/E, and calling a stock cheap. Cheap stocks can be value traps.</li>\n<li>Trusting one year. A single great or terrible year says little; look at several.</li>\n<li>Comparing ratios across different industries (a bank and a software company are not comparable).</li>\n<li>Ignoring debt and cash flow because profit looks good.</li>\n<li>Treating an intrinsic value as a fact. It is an estimate built on assumptions about the future; the margin of safety exists because estimates fail.</li>\n<li>Forgetting that the price already includes what everyone expects. A good company at a high price can still be a poor investment.</li>\n</ul>\n"
+        faq = [("What is fundamental analysis?", "Valuing a company from its own numbers (income statement, balance sheet, cash flow) and its business, to estimate what it is worth, instead of following the price chart."),
+               ("Where can a beginner find a company's financial statements?", "In its annual (Form 10-K) and quarterly (Form 10-Q) reports on the SEC's free EDGAR system. The company pages on this site summarize them."),
+               ("Which ratios should a beginner learn first?", "P/E, P/FCF, gross, operating and net margins, ROE and ROIC, and debt to equity. Use them together and compare a company with itself over time and with rivals in its industry."),
+               ("What is the difference between price and intrinsic value?", "Price is what the market pays today; intrinsic value is an estimate of what the business is worth from its fundamentals. The gap between them, as a percentage of the estimate, is the margin of safety."),
+               ("Is fundamental analysis a guarantee of profit?", "No. Estimates rest on assumptions and public data that can be wrong or out of date. This page is general information, not financial advice, and investing involves the risk of losing money.")]
+        o += "<h2>Frequently asked questions</h2>\n"
+    else:
+        o += "<h2>Lista de pasos</h2>\n<ol>\n<li>Entiende el negocio: ¿cómo gana dinero? Si no puedes explicarlo en dos frases, para.</li>\n<li>Cuenta de resultados: ¿crecen los ingresos a lo largo de 5 a 10 años y los márgenes son estables o mejoran?</li>\n<li>Flujo de caja: ¿el beneficio neto se convierte en flujo de caja libre año tras año?</li>\n<li>Balance: ¿la deuda es manejable y lo que tiene a corto plazo cubre lo que debe a corto plazo?</li>\n<li>Rentabilidad: ¿son buenos el ROE y el ROIC sin apoyarse en deuda o recompras?</li>\n<li>Valoración: estima el valor intrínseco con más de un método y mira cuánto discrepan.</li>\n<li>Margen de seguridad: ¿está el precio lo bastante por debajo de tu estimación como para aguantar un error?</li>\n<li>Riesgos: ¿qué podría romper la tesis (competencia, regulación, ciclos)? Escríbelo antes de actuar.</li>\n</ol>\n"
+        o += "<h2>Errores típicos de principiante</h2>\n<ul>\n<li>Mirar un solo ratio, como un PER bajo, y decir que una acción es barata. Las acciones baratas pueden ser trampas de valor.</li>\n<li>Fiarse de un solo año. Un año muy bueno o muy malo dice poco; mira varios.</li>\n<li>Comparar ratios entre sectores distintos (un banco y una empresa de software no son comparables).</li>\n<li>Ignorar la deuda y el flujo de caja porque el beneficio se ve bien.</li>\n<li>Tratar un valor intrínseco como un hecho. Es una estimación basada en supuestos sobre el futuro; el margen de seguridad existe porque las estimaciones fallan.</li>\n<li>Olvidar que el precio ya incluye lo que todos esperan. Una buena empresa a un precio alto puede ser una mala inversión.</li>\n</ul>\n"
+        faq = [("¿Qué es el análisis fundamental?", "Valorar una empresa por sus propias cifras (cuenta de resultados, balance, flujo de caja) y por su negocio, para estimar cuánto vale, en lugar de seguir el gráfico del precio."),
+               ("¿Dónde puede un principiante encontrar los estados financieros de una empresa?", "En sus informes anuales (formulario 10-K) y trimestrales (formulario 10-Q) en el sistema EDGAR de la SEC, que es gratuito. Las fichas de esta web los resumen."),
+               ("¿Qué ratios debe aprender primero un principiante?", "PER, P/FCF, márgenes bruto, operativo y neto, ROE y ROIC, y deuda sobre patrimonio. Úsalos juntos y compara la empresa consigo misma a lo largo del tiempo y con sus rivales del sector."),
+               ("¿Qué diferencia hay entre precio y valor intrínseco?", "El precio es lo que paga hoy el mercado; el valor intrínseco es una estimación de lo que vale el negocio según sus fundamentos. La distancia entre ambos, en porcentaje de la estimación, es el margen de seguridad."),
+               ("¿Garantiza beneficios el análisis fundamental?", "No. Las estimaciones se apoyan en supuestos y en datos públicos que pueden ser erróneos o estar desfasados. Esta página es información general, no asesoramiento financiero, e invertir conlleva riesgo de perder dinero.")]
+        o += "<h2>Preguntas frecuentes</h2>\n"
+    for qq, a in faq:
+        o += f"<h3>{html.escape(qq)}</h3>\n<p>{html.escape(a)}</p>\n"
+    if en:
+        o += f'<p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a></p>\n<p><a href="/en/intrinsic-value/">All companies</a> · <a href="{RUTA_MS_EN}">Margin of safety</a> · <a href="{RUTA_DCF_EN}">How DCF works</a> · <a href="/en/learn.html">Learn</a> · <a href="{RUTA_FA_ES}">Ver en español</a></p>\n'
+    else:
+        o += f'<p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a></p>\n<p><a href="/valor-intrinseco/">Todas las empresas</a> · <a href="{RUTA_MS_ES}">Margen de seguridad</a> · <a href="{RUTA_DCF_ES}">Cómo funciona el DCF</a> · <a href="/aprender.html">Aprender</a> · <a href="{RUTA_FA_EN}">View in English</a></p>\n'
+    o += pie(en)
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Article", "headline": h1, "url": SITIO + canon, "description": desc, "inLanguage": "en" if en else "es", "dateModified": HOY,
+         "author": {"@type": "Organization", "name": "Equity Intrinsic"},
+         "publisher": {"@type": "Organization", "name": "Equity Intrinsic", "url": SITIO + "/", "parentOrganization": {"@type": "Organization", "name": "Community16 LLC"}}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Equity Intrinsic", "item": SITIO + ("/en/" if en else "/")},
+            {"@type": "ListItem", "position": 2, "name": "Intrinsic value" if en else "Valor intrínseco", "item": SITIO + ("/en/intrinsic-value/" if en else "/valor-intrinseco/")},
+            {"@type": "ListItem", "position": 3, "name": h1, "item": SITIO + canon}]},
+        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": qq, "acceptedAnswer": {"@type": "Answer", "text": a}} for qq, a in faq]}]}
+    o = o.replace("</head>", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n</head>", 1)
+    return o
+
+
 RUTA_INS_ES, RUTA_INS_EN = "/valor-intrinseco/compras-de-directivos.html", "/en/intrinsic-value/insider-buying.html"
 ROL_EN = {"Consejero": "Director", "Accionista >10 %": "10% owner"}
 
@@ -1051,6 +1214,11 @@ for _en, _ruta in ((False, RUTA_13F_ES), (True, RUTA_13F_EN)):
         F13.append(_ruta)
 for _en, _ruta in ((False, RUTA_BRK_ES), (True, RUTA_BRK_EN)):
     _o = buffett_pagina(_en)
+    if _o:
+        (raiz / _ruta.lstrip("/")).write_text(_o, encoding="utf-8")
+        F13.append(_ruta)
+for _en, _ruta in ((False, RUTA_FA_ES), (True, RUTA_FA_EN)):
+    _o = fundamental_pagina(_en)
     if _o:
         (raiz / _ruta.lstrip("/")).write_text(_o, encoding="utf-8")
         F13.append(_ruta)
