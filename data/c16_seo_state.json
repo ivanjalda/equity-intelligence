@@ -27,25 +27,33 @@
   "175a71fe90c4c6191b0450db5b1c2a450bf8fca9",
   "2026-12-17"
  ],
- "https://equityintrinsic.com/en/intrinsic-value/AGX.html": [
-  "c80165f0edce2b16aac243dc133680d85e664b38",
-  "2026-12-15"
+ "https://equityintrinsic.com/en/intrinsic-value/AIZ.html": [
+  "bdfb037d9b270a2ba0fa02065cc3f0b70d1e5c70",
+  "2026-12-18"
+ ],
+ "https://equityintrinsic.com/en/intrinsic-value/ALSN.html": [
+  "c8e338bae9951d751d23a36b331ce075226176fe",
+  "2026-12-18"
+ ],
+ "https://equityintrinsic.com/en/intrinsic-value/ALV.html": [
+  "f748bad51083a2fb77a9604b92a372c03262db79",
+  "2026-12-18"
+ ],
+ "https://equityintrinsic.com/en/intrinsic-value/AMG.html": [
+  "d6c4e4afc43fdf7bcfdfb5d5fdda6a90174958b2",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/en/intrinsic-value/APPF.html": [
   "4e6f3669b7f5c4c3a1d21b0dcf16e2c2d027b4e8",
   "2026-12-17"
  ],
- "https://equityintrinsic.com/en/intrinsic-value/ATEN.html": [
-  "fc00c78ee98d38bf74ad77e7da188510ca101b9c",
-  "2026-12-15"
+ "https://equityintrinsic.com/en/intrinsic-value/ARW.html": [
+  "00a32a617989951fb3b94b8967ad11ea3436f733",
+  "2026-12-18"
  ],
- "https://equityintrinsic.com/en/intrinsic-value/AVY.html": [
-  "ce09cf73067db649eff23ac62c42a438c44bb561",
-  "2026-12-17"
- ],
- "https://equityintrinsic.com/en/intrinsic-value/AXS.html": [
-  "5228860179dc1e7d4016ad4caa2e14275893a3b8",
-  "2026-12-17"
+ "https://equityintrinsic.com/en/intrinsic-value/ASX.html": [
+  "55a1abfb765e73d6271ad686e350a5ab6e22b9e5",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/en/intrinsic-value/BBWI.html": [
   "822c68a47b92a7ba107fd74f9513411bb311c98f",
@@ -59,17 +67,9 @@
   "6ff80e56b75662972f5733b1357ed92aed1c38a1",
   "2026-12-15"
  ],
- "https://equityintrinsic.com/en/intrinsic-value/BIO.html": [
-  "d35e984b9a4903d6d1cbd9d5d02ffc597866ca29",
-  "2026-12-17"
- ],
- "https://equityintrinsic.com/en/intrinsic-value/BLDR.html": [
-  "c9b4e136db773b596a28dcd8481f883b6f21bafa",
-  "2026-12-17"
- ],
- "https://equityintrinsic.com/en/intrinsic-value/BPOP.html": [
-  "2bb56c2291942bfb226b5dfa6465cfaa502c828b",
-  "2026-12-15"
+ "https://equityintrinsic.com/en/intrinsic-value/BSY.html": [
+  "264044bb7635abd3fb76cdd7e2d3d4ccad6ed53d",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/en/intrinsic-value/CE.html": [
   "b606779562bcc35dd74e033aa9f24d344311e512",
@@ -87,9 +87,17 @@
   "56a0266eeada163398b2b93d17a83cd966744771",
   "2026-12-15"
  ],
+ "https://equityintrinsic.com/en/intrinsic-value/CNA.html": [
+  "11294d6298a0346071735cac6ee9395130cae5d2",
+  "2026-12-18"
+ ],
  "https://equityintrinsic.com/en/intrinsic-value/CNM.html": [
   "1ad83981dbe00adce1189c38cc0fbbec533d807a",
   "2026-12-17"
+ ],
+ "https://equityintrinsic.com/en/intrinsic-value/CRTO.html": [
+  "78dc37f6bf3ae3b514e7e0ce3237a39e278ca868",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/en/intrinsic-value/CRUS.html": [
   "4b96796286826d4a781e82fd17e0f24366398650",
@@ -98,6 +106,10 @@
  "https://equityintrinsic.com/en/intrinsic-value/CTVA.html": [
   "8573906cbc8cdadb0df40654efb682fce7ce1055",
   "2026-12-15"
+ ],
+ "https://equityintrinsic.com/en/intrinsic-value/DAR.html": [
+  "1c473b68b08658498bde494a34f17470b2b788c2",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/en/intrinsic-value/DCI.html": [
   "25f202a7223c7bf4e22aa149669a9fac36789842",
@@ -119,13 +131,21 @@
   "7892bb88bd3f385132a09250fc5f70386d613bb5",
   "2026-12-16"
  ],
+ "https://equityintrinsic.com/en/intrinsic-value/EHC.html": [
+  "4cf169fc32e6cc05afbf16b3a0fbd05096fcee8f",
+  "2026-12-18"
+ ],
+ "https://equityintrinsic.com/en/intrinsic-value/EMN.html": [
+  "905a2f8876e303257608cbd6e2a7d8d93991da01",
+  "2026-12-18"
+ ],
  "https://equityintrinsic.com/en/intrinsic-value/ENSG.html": [
   "1f25bfe32c958a70302b396fa049383a830bfd19",
   "2026-12-16"
  ],
- "https://equityintrinsic.com/en/intrinsic-value/FCFS.html": [
-  "c344b174a59a5eeec23880b1370371bbaa1e2fa7",
-  "2026-12-16"
+ "https://equityintrinsic.com/en/intrinsic-value/EQNR.html": [
+  "3549365d54dfa80ae68da2bfa6da0aa2b3e28a4c",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/en/intrinsic-value/FCN.html": [
   "55c210a78443817e9656d5b2e759c683e8cfab91",
@@ -135,33 +155,21 @@
   "54d849dd31c5f1e8ec328a367bdf2ca5a697b449",
   "2026-12-17"
  ],
- "https://equityintrinsic.com/en/intrinsic-value/FUTU.html": [
-  "47f0630d792de58c4b9b6c199adaa85f185ded63",
-  "2026-12-16"
+ "https://equityintrinsic.com/en/intrinsic-value/FNB.html": [
+  "15e18cb586354ba0ce8a915cbb0f268da73ca3a9",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/en/intrinsic-value/GIL.html": [
   "dbcbd30f26993988bb21e71ab93191d837ca7524",
   "2026-12-17"
  ],
- "https://equityintrinsic.com/en/intrinsic-value/GL.html": [
-  "42b0e61a6d485198233b02391ac2586901b9dc58",
-  "2026-12-17"
- ],
- "https://equityintrinsic.com/en/intrinsic-value/HALO.html": [
-  "e9f59c378e3bbbb5f8235ca5811b8e31146eefc1",
-  "2026-12-17"
+ "https://equityintrinsic.com/en/intrinsic-value/GLW.html": [
+  "20c6fabdbf1d79fcc6d83c849b10fa765cc548ba",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/en/intrinsic-value/HBM.html": [
   "a4c2af328cc324b551fb28379d2580d1fd10d6fc",
   "2026-12-15"
- ],
- "https://equityintrinsic.com/en/intrinsic-value/HSIC.html": [
-  "44c7ef73642cd3ef0254b0a2679fa82de83ce162",
-  "2026-12-17"
- ],
- "https://equityintrinsic.com/en/intrinsic-value/IBP.html": [
-  "8907dcfb614af56efd43fd775439e2ab6ce42494",
-  "2026-12-16"
  ],
  "https://equityintrinsic.com/en/intrinsic-value/INGM.html": [
   "eac80eb546128aad57ba3b2c4b6047a5164486ed",
@@ -171,17 +179,13 @@
   "6507fabc956b4be9e68fb8ceaef396c6620110d0",
   "2026-12-16"
  ],
- "https://equityintrinsic.com/en/intrinsic-value/J.html": [
-  "458381963d96d16c420095701d05fe75750f8b62",
-  "2026-12-17"
- ],
- "https://equityintrinsic.com/en/intrinsic-value/KNSL.html": [
-  "56cad9c149b753aec941f6d5c282cbb8196b5944",
-  "2026-12-16"
- ],
  "https://equityintrinsic.com/en/intrinsic-value/KSS.html": [
   "c540d26b0c0dd0c86e13ad689316dee434f11b97",
   "2026-12-16"
+ ],
+ "https://equityintrinsic.com/en/intrinsic-value/LECO.html": [
+  "f386123d069eeb3706901b9c0c552aa0571f91e1",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/en/intrinsic-value/LGND.html": [
   "fcacff04823a9618148388abb481a7a6c7bf26bf",
@@ -195,6 +199,10 @@
   "5255d4f8bf2790a79e58c58a507b2faa270ae3e2",
   "2026-12-16"
  ],
+ "https://equityintrinsic.com/en/intrinsic-value/LRN.html": [
+  "ddf224ff1992e81348cef9d3e7258e3748678142",
+  "2026-12-18"
+ ],
  "https://equityintrinsic.com/en/intrinsic-value/MAMA.html": [
   "093bb0daeaa594a24a47df3ca971dd853967260e",
   "2026-12-15"
@@ -206,6 +214,10 @@
  "https://equityintrinsic.com/en/intrinsic-value/MEDP.html": [
   "264bb19fced44e0d9542eca210962218144c6e13",
   "2026-12-17"
+ ],
+ "https://equityintrinsic.com/en/intrinsic-value/MGA.html": [
+  "6e77b8a43fae3612dff8e3fac6855a528a1ba02f",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/en/intrinsic-value/MLI.html": [
   "1c466fb493a107799a9153671e13208a3cc57dce",
@@ -223,13 +235,29 @@
   "d8611fd9635060e3dbe5d700cec8fb41bf70002f",
   "2026-12-17"
  ],
+ "https://equityintrinsic.com/en/intrinsic-value/NTR.html": [
+  "ce1d813732e16d44a413cf3d99f4443a39954515",
+  "2026-12-18"
+ ],
  "https://equityintrinsic.com/en/intrinsic-value/NXST.html": [
   "fa7d2763d138d58278354f2aee7905b6174da53b",
   "2026-12-16"
  ],
+ "https://equityintrinsic.com/en/intrinsic-value/ONB.html": [
+  "178c4bb3e929d1056c4c0bb1b2ee4bd61933a3c8",
+  "2026-12-18"
+ ],
  "https://equityintrinsic.com/en/intrinsic-value/OPCH.html": [
   "60814ef62264be0424779ad050559881958921ea",
   "2026-12-17"
+ ],
+ "https://equityintrinsic.com/en/intrinsic-value/PAG.html": [
+  "ede23e608400423699a367b338af19cf2338ebfe",
+  "2026-12-18"
+ ],
+ "https://equityintrinsic.com/en/intrinsic-value/PB.html": [
+  "3c7d51a2aa1f2c373513be6c30f6e4a5143a2f13",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/en/intrinsic-value/PCTY.html": [
   "2adb65630d2e2cec07cca9cc6897181d336dce17",
@@ -239,9 +267,9 @@
   "a0e5c4e8398305bb60b2ade3df55b4fa42fb2f3d",
   "2026-12-15"
  ],
- "https://equityintrinsic.com/en/intrinsic-value/PNR.html": [
-  "520222eab2395a81028dc79243b8a9bf0ed0ebfb",
-  "2026-12-17"
+ "https://equityintrinsic.com/en/intrinsic-value/POWL.html": [
+  "1b26383fdcdfafada754b14dcdfa3ba63ef18c26",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/en/intrinsic-value/QGEN.html": [
   "d68ffa9d332359f394d4854ef2d4ed20aec6b172",
@@ -251,9 +279,9 @@
   "d9bd67d4e9582c8d6a93ba2f14500949839c907a",
   "2026-12-16"
  ],
- "https://equityintrinsic.com/en/intrinsic-value/RMBS.html": [
-  "99f686a0c3fcdab7e36eb349b95820178488f3f7",
-  "2026-12-17"
+ "https://equityintrinsic.com/en/intrinsic-value/RHI.html": [
+  "01b97918ef1995d6d3f8878aa1c21ee054fa1d50",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/en/intrinsic-value/SAIC.html": [
   "f659e3726ee692021c8951ebfad270b7d883eb1f",
@@ -267,20 +295,16 @@
   "c417bbc3923b0c1c624b34da91c2cefcdc9dce50",
   "2026-12-15"
  ],
+ "https://equityintrinsic.com/en/intrinsic-value/SF.html": [
+  "562e406b17be07b51c94eac2528e7c29627f83da",
+  "2026-12-18"
+ ],
  "https://equityintrinsic.com/en/intrinsic-value/SFM.html": [
   "a8c70fe0c98317783f632ae3b5ec00287eaf5ce2",
   "2026-12-17"
  ],
  "https://equityintrinsic.com/en/intrinsic-value/SM.html": [
   "72a453f67cc4e0c1479120492169b5964273204e",
-  "2026-12-15"
- ],
- "https://equityintrinsic.com/en/intrinsic-value/SOLV.html": [
-  "14a414a03c042b5b92f1fc0796486989c4222f40",
-  "2026-12-15"
- ],
- "https://equityintrinsic.com/en/intrinsic-value/SPXC.html": [
-  "05bc2218f037794afe35c9da28c293fafa1833aa",
   "2026-12-15"
  ],
  "https://equityintrinsic.com/en/intrinsic-value/STNG.html": [
@@ -307,13 +331,21 @@
   "474b3e9765eb1502ff1e5ee3ba07829f58f6b15b",
   "2026-12-17"
  ],
- "https://equityintrinsic.com/en/intrinsic-value/TKR.html": [
-  "20c88bf2fa8d21fe83240caaeed389035787e4cd",
-  "2026-12-17"
- ],
  "https://equityintrinsic.com/en/intrinsic-value/TREX.html": [
   "224152cda1132084f17712e08bf5d2e655a7ae7c",
   "2026-12-15"
+ ],
+ "https://equityintrinsic.com/en/intrinsic-value/TTEK.html": [
+  "c35aca97becc2f2615e217433c6a2eb68a72927d",
+  "2026-12-18"
+ ],
+ "https://equityintrinsic.com/en/intrinsic-value/UMBF.html": [
+  "eacb7536037acd564803c9359ddd6a6cecbeda1d",
+  "2026-12-18"
+ ],
+ "https://equityintrinsic.com/en/intrinsic-value/URBN.html": [
+  "606666ad3e079072db061879b3f87b83a05ccc16",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/en/intrinsic-value/VCTR.html": [
   "665c88acee587a484fb8fddfc14e19fbf4a9f00f",
@@ -331,14 +363,6 @@
   "d602616f320752b858ab930c27e5ab95fb600b6a",
   "2026-12-15"
  ],
- "https://equityintrinsic.com/en/intrinsic-value/VOYA.html": [
-  "cdee039b1985aa099e87f1894e974337074d8c8a",
-  "2026-12-16"
- ],
- "https://equityintrinsic.com/en/intrinsic-value/VVV.html": [
-  "5e01cd124043f20e2aa5671a49c11328a5b12dfc",
-  "2026-12-16"
- ],
  "https://equityintrinsic.com/en/intrinsic-value/WAL.html": [
   "081b677ce48e900c34019f4cb5d9ceb2e4bfcd2b",
   "2026-12-16"
@@ -350,6 +374,10 @@
  "https://equityintrinsic.com/en/intrinsic-value/WING.html": [
   "c2ee510e9430e2743e2208c0ebdc1b621693a1ae",
   "2026-12-17"
+ ],
+ "https://equityintrinsic.com/en/intrinsic-value/WLK.html": [
+  "f962aa599c56e68e8927363868f6d7ebb0c2e65c",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/en/intrinsic-value/WMS.html": [
   "d40c0cba21090056eae3cfa01bad82d8273d0ce0",
@@ -372,8 +400,8 @@
   "2026-12-15"
  ],
  "https://equityintrinsic.com/en/learn.html": [
-  "45a0e6703d44b67355132ed59e4cd86a84e90176",
-  "2026-12-17"
+  "9a49c9133c34c3e8754496dbb529eb80dc0a2fa9",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/en/legal-notice.html": [
   "802ed29afb74db3f39149d02572586f3a6ea0c97",
@@ -407,25 +435,33 @@
   "990def470051d1b7814a0375af5c17e5087e3c04",
   "2026-12-17"
  ],
- "https://equityintrinsic.com/valor-intrinseco/AGX.html": [
-  "140c292dd793e4ee2941e453fe9aabe20e1c6e2f",
-  "2026-12-15"
+ "https://equityintrinsic.com/valor-intrinseco/AIZ.html": [
+  "0d3dfae6a1d55d9397635cb7a2db8d8adf83efe5",
+  "2026-12-18"
+ ],
+ "https://equityintrinsic.com/valor-intrinseco/ALSN.html": [
+  "b01b772963da262151c86d4d585a6556e48cdd29",
+  "2026-12-18"
+ ],
+ "https://equityintrinsic.com/valor-intrinseco/ALV.html": [
+  "a31804bb6adb23cb76d6c4885f0beb376bdfad2e",
+  "2026-12-18"
+ ],
+ "https://equityintrinsic.com/valor-intrinseco/AMG.html": [
+  "04a084dbe2fb45f8e2ff973d52e6e1af110d1acd",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/valor-intrinseco/APPF.html": [
   "6550d2c7383062101b14b2f5165f64a02266a73f",
   "2026-12-17"
  ],
- "https://equityintrinsic.com/valor-intrinseco/ATEN.html": [
-  "8966f3572bfa9e3480ad1b21d3958518416dea4d",
-  "2026-12-15"
+ "https://equityintrinsic.com/valor-intrinseco/ARW.html": [
+  "746120ee88126a4efbdf30be47aa173f6589025c",
+  "2026-12-18"
  ],
- "https://equityintrinsic.com/valor-intrinseco/AVY.html": [
-  "de58f614cb0e5e009d57e2e7902db0f378c6b7a3",
-  "2026-12-17"
- ],
- "https://equityintrinsic.com/valor-intrinseco/AXS.html": [
-  "e3335a7b05dc6eb467f3b0c3490db36bcfd59d7c",
-  "2026-12-17"
+ "https://equityintrinsic.com/valor-intrinseco/ASX.html": [
+  "95dd68c4c5de1ba05872145a84d6deb2df0bd19f",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/valor-intrinseco/BBWI.html": [
   "d33997b6692fdf766462e730a1d5814e3e9cb0da",
@@ -439,17 +475,9 @@
   "3ce061448d5423977918fdd5e3baf5c4a262dd38",
   "2026-12-15"
  ],
- "https://equityintrinsic.com/valor-intrinseco/BIO.html": [
-  "c39db11a166e9b247a86965b0430726c6094d95f",
-  "2026-12-17"
- ],
- "https://equityintrinsic.com/valor-intrinseco/BLDR.html": [
-  "c3e91cce6accb58342b38f016e58b45bf66d91fb",
-  "2026-12-17"
- ],
- "https://equityintrinsic.com/valor-intrinseco/BPOP.html": [
-  "2345523c0c4eb54fa85f2c7e600a8f01043e6cb4",
-  "2026-12-15"
+ "https://equityintrinsic.com/valor-intrinseco/BSY.html": [
+  "39129c7589be2a0467e500363e8f26bf3d139816",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/valor-intrinseco/CE.html": [
   "e9d0c1b2a228d988ebb6cb62dd29a17ed2cb579c",
@@ -467,9 +495,17 @@
   "d4f05e198d3b277bfc99a7b9a7d2296ecf327180",
   "2026-12-15"
  ],
+ "https://equityintrinsic.com/valor-intrinseco/CNA.html": [
+  "0248bbb2276bba2805a771559d05e69246e3e37d",
+  "2026-12-18"
+ ],
  "https://equityintrinsic.com/valor-intrinseco/CNM.html": [
   "d747b2d74e93878c29ec562f8297c48be4bf1673",
   "2026-12-17"
+ ],
+ "https://equityintrinsic.com/valor-intrinseco/CRTO.html": [
+  "fe061dc3624634a4f7cf38cf423663bb168f1700",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/valor-intrinseco/CRUS.html": [
   "88c18060c17199dabaf88268d4a18bee9e7f3504",
@@ -478,6 +514,10 @@
  "https://equityintrinsic.com/valor-intrinseco/CTVA.html": [
   "6f98781025e915a61e5f35f7de77f44597b4f682",
   "2026-12-15"
+ ],
+ "https://equityintrinsic.com/valor-intrinseco/DAR.html": [
+  "3780afd623eceef74004183e5ef18e93e6adfb8a",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/valor-intrinseco/DCI.html": [
   "e19c70be5d8c4b9f0e5c0853b64429cc1d9fe023",
@@ -499,13 +539,21 @@
   "a3670e7ccf1ff2e7019d4d9c4a4117bacdda9039",
   "2026-12-16"
  ],
+ "https://equityintrinsic.com/valor-intrinseco/EHC.html": [
+  "766d54eae36dd507785f383c2c165f9dc6d4f43e",
+  "2026-12-18"
+ ],
+ "https://equityintrinsic.com/valor-intrinseco/EMN.html": [
+  "fbefee63f086edb73fef4b4151748f4b99e6facc",
+  "2026-12-18"
+ ],
  "https://equityintrinsic.com/valor-intrinseco/ENSG.html": [
   "61a4f4f744bbbf2e0aeac0d1f516b1370c62f1e1",
   "2026-12-16"
  ],
- "https://equityintrinsic.com/valor-intrinseco/FCFS.html": [
-  "58ad521756625bfbb84e0951fdd3d2caaa46fb7d",
-  "2026-12-16"
+ "https://equityintrinsic.com/valor-intrinseco/EQNR.html": [
+  "607aa67e5f4cdcb67d4fd3fa66b38989d571ec88",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/valor-intrinseco/FCN.html": [
   "a5a8daed8748b34b4933d898f96e101b28740f9a",
@@ -515,33 +563,21 @@
   "da0a6ff84ce5b12b7702c0cac4be726c5a248a73",
   "2026-12-17"
  ],
- "https://equityintrinsic.com/valor-intrinseco/FUTU.html": [
-  "88d0f4f08c9a8121dfbc0051612b6017c594bd28",
-  "2026-12-16"
+ "https://equityintrinsic.com/valor-intrinseco/FNB.html": [
+  "aeef5d655a1e3667bf506e9cac676cb9b188fc9b",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/valor-intrinseco/GIL.html": [
   "41d237b60d74741bcce053ec869ca6045c4e8ac7",
   "2026-12-17"
  ],
- "https://equityintrinsic.com/valor-intrinseco/GL.html": [
-  "22e7462b1cb03a3d635123581643d7020e7fc36a",
-  "2026-12-17"
- ],
- "https://equityintrinsic.com/valor-intrinseco/HALO.html": [
-  "5f2db568d72a7f81779fee11690d28b7c3e707fb",
-  "2026-12-17"
+ "https://equityintrinsic.com/valor-intrinseco/GLW.html": [
+  "2fd4e05f8e1bb16002b82a7256da906740da19e6",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/valor-intrinseco/HBM.html": [
   "4df4e2629413ca681697a1b86368471aea3a34bf",
   "2026-12-15"
- ],
- "https://equityintrinsic.com/valor-intrinseco/HSIC.html": [
-  "e7c7c6bc1703f5af538aa173ce9871f6acf78e05",
-  "2026-12-17"
- ],
- "https://equityintrinsic.com/valor-intrinseco/IBP.html": [
-  "d5f53d295168c64bbc8b18323eb8e61db421ab0a",
-  "2026-12-16"
  ],
  "https://equityintrinsic.com/valor-intrinseco/INGM.html": [
   "1330fd6c7af035a137902df0e810ae416ac9e9bc",
@@ -551,17 +587,13 @@
   "02ae7bdfcd9dd08e673f3c9a6ca52b2a21d9ce72",
   "2026-12-16"
  ],
- "https://equityintrinsic.com/valor-intrinseco/J.html": [
-  "112c2130e37078d093a6ec2b0c7a69b8feb7a58a",
-  "2026-12-17"
- ],
- "https://equityintrinsic.com/valor-intrinseco/KNSL.html": [
-  "cc5df7ce590160a0896156f4056345953e9f69b0",
-  "2026-12-16"
- ],
  "https://equityintrinsic.com/valor-intrinseco/KSS.html": [
   "bbc8ba1990fd02fba0ade848b171b0fa51d2c807",
   "2026-12-16"
+ ],
+ "https://equityintrinsic.com/valor-intrinseco/LECO.html": [
+  "172b19a6d9b247d4ec80af2a52946a3517ca0d22",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/valor-intrinseco/LGND.html": [
   "c94e749c26e5cc3aa667b9ca57df0c92a4aa28fe",
@@ -575,6 +607,10 @@
   "847e4a4086be6e974b4cf9f977feabcd0299c058",
   "2026-12-16"
  ],
+ "https://equityintrinsic.com/valor-intrinseco/LRN.html": [
+  "efcb1b48b091db56341bf052d4f9a8b52abd75cf",
+  "2026-12-18"
+ ],
  "https://equityintrinsic.com/valor-intrinseco/MAMA.html": [
   "0f69a1a527910c0d917f767c8dfd985317f87b4d",
   "2026-12-15"
@@ -586,6 +622,10 @@
  "https://equityintrinsic.com/valor-intrinseco/MEDP.html": [
   "08d7e54f824224d3f1157c14395a27c7e6ab83e5",
   "2026-12-17"
+ ],
+ "https://equityintrinsic.com/valor-intrinseco/MGA.html": [
+  "e06d9295a27c5df05c4e31337e6cae73b2ddbb57",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/valor-intrinseco/MLI.html": [
   "e20d393b2bcc901c4ac9499a6434df28dfce4711",
@@ -603,13 +643,29 @@
   "ef040847ec5fc54800a8b1f942eac27fd84d12ab",
   "2026-12-17"
  ],
+ "https://equityintrinsic.com/valor-intrinseco/NTR.html": [
+  "a173760da4d25aeb5d2d2368fd133a1d4005c599",
+  "2026-12-18"
+ ],
  "https://equityintrinsic.com/valor-intrinseco/NXST.html": [
   "dd0f57eae7e854b720d45d86884b951950c5b210",
   "2026-12-16"
  ],
+ "https://equityintrinsic.com/valor-intrinseco/ONB.html": [
+  "1cb969b35ff0842f70077be33cda0f7080470c1b",
+  "2026-12-18"
+ ],
  "https://equityintrinsic.com/valor-intrinseco/OPCH.html": [
   "a942e659e4ab7accaefde56bd870430f726ec002",
   "2026-12-17"
+ ],
+ "https://equityintrinsic.com/valor-intrinseco/PAG.html": [
+  "31f02fdc6845d3352f75a96007ebee9f78c608fe",
+  "2026-12-18"
+ ],
+ "https://equityintrinsic.com/valor-intrinseco/PB.html": [
+  "ce65670d3384a62e3b0f6918988f8e59733b5d9a",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/valor-intrinseco/PCTY.html": [
   "13f5ea43a0518a0632de41ce24cda1db113dbc8d",
@@ -619,9 +675,9 @@
   "3925a6ca9a529b935a4aaa90b2642f98595fe8ea",
   "2026-12-15"
  ],
- "https://equityintrinsic.com/valor-intrinseco/PNR.html": [
-  "dd0b8395eccbbb54ceb1f8e550b2d1bc7c548c00",
-  "2026-12-17"
+ "https://equityintrinsic.com/valor-intrinseco/POWL.html": [
+  "cdd4383ef1f896746c2baeab560a279d71876f5c",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/valor-intrinseco/QGEN.html": [
   "16727bd59f3633e503d27c0f87bf227b49394641",
@@ -631,9 +687,9 @@
   "bdbd8d033cfda87d70dab36e15ee0925fea05e2f",
   "2026-12-16"
  ],
- "https://equityintrinsic.com/valor-intrinseco/RMBS.html": [
-  "2240c35a953428d4084e9fb359f490f39b9302ed",
-  "2026-12-17"
+ "https://equityintrinsic.com/valor-intrinseco/RHI.html": [
+  "54ab69d1ef2da8e88a84a8632c948394f985a9c0",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/valor-intrinseco/SAIC.html": [
   "335ea6d6f22bf9a5fae3fcaf2c1b8e4bab1c8198",
@@ -647,20 +703,16 @@
   "8036b4e3f9ceae9ce248072c11a90c3285e5b830",
   "2026-12-15"
  ],
+ "https://equityintrinsic.com/valor-intrinseco/SF.html": [
+  "6255dc94b8c98ba8ed26a73d9e39009b68be27aa",
+  "2026-12-18"
+ ],
  "https://equityintrinsic.com/valor-intrinseco/SFM.html": [
   "abf23bfeca2ab5b8cc903900ccf861c633b97511",
   "2026-12-17"
  ],
  "https://equityintrinsic.com/valor-intrinseco/SM.html": [
   "2c8fa84342cee359c0e2d58fa007ade43adadebe",
-  "2026-12-15"
- ],
- "https://equityintrinsic.com/valor-intrinseco/SOLV.html": [
-  "9a6a6071f61998d3b571fae2479146da7e097d61",
-  "2026-12-15"
- ],
- "https://equityintrinsic.com/valor-intrinseco/SPXC.html": [
-  "965558e5e57dc82d5320ac7bd12d3790815c082a",
   "2026-12-15"
  ],
  "https://equityintrinsic.com/valor-intrinseco/STNG.html": [
@@ -687,13 +739,21 @@
   "2412acdcc61523c126edcf72af26669fe11c958f",
   "2026-12-17"
  ],
- "https://equityintrinsic.com/valor-intrinseco/TKR.html": [
-  "f7bcf7354d714d68dacde4765b17d46b583172f9",
-  "2026-12-17"
- ],
  "https://equityintrinsic.com/valor-intrinseco/TREX.html": [
   "9d3e100533972be1e468e7f0c9a9c1b4542fb76e",
   "2026-12-15"
+ ],
+ "https://equityintrinsic.com/valor-intrinseco/TTEK.html": [
+  "e51c39d77f56fae016304bbc7cbe469d6571b283",
+  "2026-12-18"
+ ],
+ "https://equityintrinsic.com/valor-intrinseco/UMBF.html": [
+  "898a53f1ec52e6e0e55024c34915ebf9d4dcc392",
+  "2026-12-18"
+ ],
+ "https://equityintrinsic.com/valor-intrinseco/URBN.html": [
+  "7ccfc7744d33e556ce02f83d5b6e6ebe91edf55c",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/valor-intrinseco/VCTR.html": [
   "57cdc42b8a0d902841a9cbe72f311c151addbeb9",
@@ -711,14 +771,6 @@
   "78dd00aceb738b00085c49343d20115af51a8417",
   "2026-12-15"
  ],
- "https://equityintrinsic.com/valor-intrinseco/VOYA.html": [
-  "9d16de13393ca34b51e6fd9b7e9d99b52b256a57",
-  "2026-12-16"
- ],
- "https://equityintrinsic.com/valor-intrinseco/VVV.html": [
-  "95a197b2f93749e5dff1daf632507f2dcf24b5bf",
-  "2026-12-16"
- ],
  "https://equityintrinsic.com/valor-intrinseco/WAL.html": [
   "ec73f12addb892927684087db52699f5157d37e4",
   "2026-12-16"
@@ -730,6 +782,10 @@
  "https://equityintrinsic.com/valor-intrinseco/WING.html": [
   "4e6b9910b2ba0f9b503259d8f528269b0ccdf6bb",
   "2026-12-17"
+ ],
+ "https://equityintrinsic.com/valor-intrinseco/WLK.html": [
+  "968c3a6224aaa0f48a599c56a585026aa20f7d34",
+  "2026-12-18"
  ],
  "https://equityintrinsic.com/valor-intrinseco/WMS.html": [
   "928ab8d61eaa6182963372f6fd8a2c2f0b981176",
