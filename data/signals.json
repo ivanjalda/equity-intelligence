@@ -593,5 +593,26 @@
   "verdict": "COMPRAR",
   "price": 169.42,
   "spy": 703.5
+ },
+ {
+  "date": "2026-12-18",
+  "ticker": "WEAT",
+  "verdict": "COMPRAR",
+  "price": 20.03,
+  "spy": 719.14
+ },
+ {
+  "date": "2026-12-18",
+  "ticker": "DBA",
+  "verdict": "COMPRAR",
+  "price": 26.05,
+  "spy": 719.14
+ },
+ {
+  "date": "2026-12-18",
+  "ticker": "CORN",
+  "verdict": "COMPRAR",
+  "price": 16.72,
+  "spy": 719.14
  }
 ]
