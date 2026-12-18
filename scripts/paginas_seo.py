@@ -245,7 +245,7 @@ def pagina(t, c, en):
 <p>Free account: verdict and estimated value of every company, markets, news and up to 5 favorites.</p>
 <p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/?t={qt}">See the full analysis of {html.escape(t)}</a></p>
 <p class="sm">Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a> · <a href="/en/how-it-works.html">How it works</a></p></div>
-<p><a href="/en/intrinsic-value/">All companies</a> · <a href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a> · <a href="/en/intrinsic-value/discounted-cash-flow.html">How DCF works</a> · <a href="/en/intrinsic-value/margin-of-safety.html">Margin of safety</a> · <a href="/en/intrinsic-value/13f-big-funds.html">Big funds (13F)</a> · <a href="/en/intrinsic-value/insider-buying.html">Insider buying</a> · <a href="{ruta_es}">Ver en español</a></p>
+<p><a href="/en/intrinsic-value/">All companies</a> · <a href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a> · <a href="/en/intrinsic-value/discounted-cash-flow.html">How DCF works</a> · <a href="/en/intrinsic-value/margin-of-safety.html">Margin of safety</a> · <a href="/en/intrinsic-value/13f-big-funds.html">Big funds (13F)</a> · <a href="/en/intrinsic-value/insider-buying.html">Insider buying</a> · <a href="/en/intrinsic-value/warren-buffett-portfolio.html">Warren Buffett's portfolio</a> · <a href="{ruta_es}">Ver en español</a></p>
 '''
     else:
         o += f'''<h2>Cómo leer esto</h2>
@@ -254,7 +254,7 @@ def pagina(t, c, en):
 <p>Cuenta gratis: veredicto y valor estimado de cada empresa, mercados, noticias y hasta 5 favoritas.</p>
 <p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/?t={qt}">Ver el análisis completo de {html.escape(t)}</a></p>
 <p class="sm">Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a> · <a href="/como-funciona.html">Cómo funciona</a></p></div>
-<p><a href="/valor-intrinseco/">Todas las empresas</a> · <a href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a> · <a href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona el DCF</a> · <a href="/valor-intrinseco/margen-de-seguridad.html">Margen de seguridad</a> · <a href="/valor-intrinseco/grandes-fondos-13f.html">Grandes fondos (13F)</a> · <a href="/valor-intrinseco/compras-de-directivos.html">Compras de directivos</a> · <a href="{ruta_en}">View in English</a></p>
+<p><a href="/valor-intrinseco/">Todas las empresas</a> · <a href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a> · <a href="/valor-intrinseco/flujo-de-caja-descontado.html">Cómo funciona el DCF</a> · <a href="/valor-intrinseco/margen-de-seguridad.html">Margen de seguridad</a> · <a href="/valor-intrinseco/grandes-fondos-13f.html">Grandes fondos (13F)</a> · <a href="/valor-intrinseco/compras-de-directivos.html">Compras de directivos</a> · <a href="/valor-intrinseco/cartera-de-warren-buffett.html">Cartera de Warren Buffett</a> · <a href="{ruta_en}">View in English</a></p>
 '''
     o += pie(en)
     return o
@@ -687,6 +687,8 @@ def fondos_pagina(en):
         nota = (" (older filing)" if en else " (informe antiguo)") if m.get("stale") else ""
         o += f'<tr><td>{html.escape(m.get("who", ""))}</td><td>{html.escape(m.get("name", ""))}</td><td>{m.get("period", "")}{nota}</td><td>{m.get("count", 0)}</td><td>{my}</td></tr>\n'
     o += "</table></div>\n"
+    o += (f'<p><a href="{RUTA_BRK_EN}">See every holding in Warren Buffett\'s portfolio (Berkshire Hathaway) →</a></p>\n' if en else
+          f'<p><a href="{RUTA_BRK_ES}">Ver todas las posiciones de la cartera de Warren Buffett (Berkshire Hathaway) →</a></p>\n')
     if en:
         o += "<h2>What a 13F does not tell you</h2>\n<ul>\n<li>It arrives late: up to 45 days after the quarter ends, so the fund may have already sold.</li>\n<li>It only shows long positions in U.S.-listed stocks and some other securities: no short positions, no cash, no bonds and no foreign shares.</li>\n<li>It does not say why they bought or at what price.</li>\n</ul>\n<p>That is why copying a fund blindly is risky. A better use: take its ideas as a starting point and check if the price still leaves a margin of safety. <a href=\"/en/intrinsic-value/margin-of-safety.html\">How the margin of safety is calculated</a>.</p>\n"
         faq = [("What is a 13F filing?", "A quarterly report that investment managers with more than $100 million in qualifying U.S. securities must file with the SEC, listing their long positions at the end of the quarter."),
@@ -707,6 +709,159 @@ def fondos_pagina(en):
         o += f'<p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a></p>\n<p><a href="/en/legends-table/">Legends Table</a> · <a href="/en/intrinsic-value/">All companies</a> · <a href="/en/learn.html">Learn</a> · <a href="{RUTA_13F_ES}">Ver en español</a></p>\n'
     else:
         o += f'<p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a></p>\n<p><a href="/mesa-de-las-leyendas/">Mesa de las Leyendas</a> · <a href="/valor-intrinseco/">Todas las empresas</a> · <a href="/aprender.html">Aprender</a> · <a href="{RUTA_13F_EN}">View in English</a></p>\n'
+    o += pie(en)
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "Article", "headline": h1, "url": SITIO + canon, "description": desc, "inLanguage": "en" if en else "es", "dateModified": HOY,
+         "author": {"@type": "Organization", "name": "Equity Intrinsic"},
+         "publisher": {"@type": "Organization", "name": "Equity Intrinsic", "url": SITIO + "/", "parentOrganization": {"@type": "Organization", "name": "Community16 LLC"}}},
+        {"@type": "BreadcrumbList", "itemListElement": [
+            {"@type": "ListItem", "position": 1, "name": "Equity Intrinsic", "item": SITIO + ("/en/" if en else "/")},
+            {"@type": "ListItem", "position": 2, "name": "Intrinsic value" if en else "Valor intrínseco", "item": SITIO + ("/en/intrinsic-value/" if en else "/valor-intrinseco/")},
+            {"@type": "ListItem", "position": 3, "name": h1, "item": SITIO + canon}]},
+        {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": qq, "acceptedAnswer": {"@type": "Answer", "text": a}} for qq, a in faq]}]}
+    o = o.replace("</head>", '<script type="application/ld+json">' + json.dumps(ld, ensure_ascii=False) + "</script>\n</head>", 1)
+    return o
+
+
+RUTA_BRK_ES, RUTA_BRK_EN = "/valor-intrinseco/cartera-de-warren-buffett.html", "/en/intrinsic-value/warren-buffett-portfolio.html"
+# Nombres del 13F que el lector de tickers de funds.py no reconoce (abreviaturas de la SEC). Solo tickers comprobados.
+TICKER_13F = {"Bank Of Amer Corp": "BAC", "Occidental Pete Corp": "OXY", "Verisign Inc": "VRSN", "Ally Finl Inc": "ALLY",
+              "Capital One Finl Corp": "COF", "Macys Inc": "M", "D R Horton Inc": "DHI", "Louisiana Pac Corp": "LPX"}
+
+
+def buffett_pagina(en):
+    """Página «Cartera de Warren Buffett / Warren Buffett's portfolio»: las posiciones que Berkshire Hathaway declaró en
+    su último 13F (data/13f.json, motor funds.py), juntando las líneas de un mismo emisor con varias clases de acciones
+    (p. ej. Alphabet A y C), qué compró, vendió o abrió frente al informe anterior y, al lado, el margen de seguridad
+    del modelo cuando la empresa tiene ficha (PARES). Información, no asesoramiento."""
+    p13 = raiz / "data/13f.json"
+    if not p13.exists():
+        return None
+    F = json.loads(p13.read_text(encoding="utf-8"))
+    brk = next((m for m in F.get("managers") or [] if m.get("id") == 1067983 and not m.get("stale")), None)
+    if not brk or not brk.get("positions"):
+        return None
+    canon = RUTA_BRK_EN if en else RUTA_BRK_ES
+    VE = 1 if en else 0
+    pc = (lambda x: f"{x:.1f}%") if en else (lambda x: f"{n(x, False, 1)} %")
+    def mil(x):
+        if x >= 1e9:
+            return ("$" + n(x / 1e9, True, 1) + " billion") if en else (n(x / 1e9, False, 1) + " mil millones $")
+        if x >= 1e6:
+            return ("$" + n(x / 1e6, True, 0) + " million") if en else (n(x / 1e6, False, 0) + " millones $")
+        return "< $1 million" if en else "< 1 millón $"
+    per, filed = brk.get("period", ""), brk.get("filed", "")
+    # una fila por emisor (las clases de acciones distintas tienen CUSIP distinto en el 13F)
+    filas, idx = [], {}
+    for p in brk["positions"]:
+        k = p.get("name", "")
+        if k in idx:
+            f = filas[idx[k]]
+            f["pct"] += p.get("pct", 0)
+            f["value"] += p.get("value", 0)
+            f["clases"] += 1
+            f["acciones"].add(p.get("action"))
+            if p.get("delta") is not None:
+                f["deltas"].append(p["delta"])
+            continue
+        idx[k] = len(filas)
+        filas.append({"name": k, "ticker": p.get("ticker") or TICKER_13F.get(k), "pct": p.get("pct", 0), "value": p.get("value", 0),
+                      "clases": 1, "acciones": {p.get("action")}, "deltas": [p["delta"]] if p.get("delta") is not None else []})
+    filas.sort(key=lambda f: -f["value"])
+    top5 = sum(f["pct"] for f in filas[:5])
+    nuevas = [f for f in filas if f["acciones"] == {"nuevo"}]
+    compras = [f for f in filas if "compra" in f["acciones"]]
+    ventas = [f for f in filas if "venta" in f["acciones"]]
+    cerradas = brk.get("sold") or []
+
+    def accion(f):
+        a = f["acciones"]
+        if len(a) != 1:
+            return "Mixed" if en else "Mixto"
+        a = next(iter(a))
+        d = f["deltas"]
+        rango = ""
+        if d and a in ("compra", "venta"):
+            lo, hi = min(d), max(d)
+            sg = "+" if a == "compra" else ""
+            rango = f" ({sg}{lo}%)" if lo == hi else f" ({sg}{lo} to {sg}{hi}%)" if en else f" ({sg}{lo} a {sg}{hi} %)"
+            if not en and lo == hi:
+                rango = f" ({sg}{lo} %)"
+        return {"igual": ("Sin cambios", "No change"), "nuevo": ("Nueva", "New"), "compra": ("Compra", "Bought more"),
+                "venta": ("Venta", "Sold some")}.get(a, ("—", "—"))[VE] + rango
+
+    def celda_modelo(t):
+        if t and t in PARES:
+            nom, c = PARES[t]
+            pre = f"/en/intrinsic-value/{t}.html" if en else f"/valor-intrinseco/{t}.html"
+            if c.get("mg") is None:
+                return f'<a href="{pre}">{"See page" if en else "Ver ficha"}</a>'
+            return f'<a href="{pre}">{pc(c["mg"])} · {html.escape(VER.get(c["verdict"], ("-", "-"))[VE])}</a>'
+        return "—"
+
+    def nombre(f):
+        s = html.escape(f["name"]) + (f" ({f['ticker']})" if f.get("ticker") else "")
+        if f["clases"] > 1:
+            s += f' <span class="sm">({f["clases"]} {"share classes" if en else "clases de acciones"})</span>'
+        return s
+
+    def lista(fs):
+        return ", ".join(f"{html.escape(f['name'])}{' (' + f['ticker'] + ')' if f.get('ticker') else ''}" for f in fs)
+
+    if en:
+        titulo = "Warren Buffett's Portfolio (Berkshire 13F) | Equity Intrinsic"
+        desc = f"Every stock Berkshire Hathaway reported in its latest 13F (quarter ending {per}): weights, what it bought and sold, and our model's margin of safety."
+        h1 = f"Warren Buffett's portfolio: what Berkshire Hathaway owns ({per})"
+        cols = ["#", "Company", "Weight", "Value", "Change vs. previous filing", "Margin of safety per our model"]
+    else:
+        titulo = "Cartera de Warren Buffett: el 13F de Berkshire | Equity Intrinsic"
+        desc = f"Todas las acciones que declaró Berkshire Hathaway en su último 13F (trimestre cerrado el {per}): peso, qué compró y vendió y el margen de seguridad del modelo."
+        h1 = f"Cartera de Warren Buffett: qué tiene Berkshire Hathaway ({per})"
+        cols = ["#", "Empresa", "Peso", "Valor", "Cambio frente al informe anterior", "Margen de seguridad según nuestro modelo"]
+    o = cabecera(en, titulo, desc, canon, RUTA_BRK_ES, RUTA_BRK_EN)
+    o += f"<h1>{html.escape(h1)}</h1>\n"
+    if en:
+        o += f"<p>Warren Buffett's company, <b>Berkshire Hathaway</b>, filed its latest <b>Form 13F</b> with the SEC on {filed}, for the quarter ending {per}. It lists {brk.get('count', 0)} lines of U.S.-listed stocks ({len(filas)} companies) worth <b>{mil(brk.get('value', 0))}</b>. The five largest holdings make up <b>{pc(top5)}</b> of that portfolio. Below: every holding, how it changed against the previous filing and, next to each one, the margin of safety our model estimates today.</p>\n"
+        o += '<div class="planbox"><h2>Check any of these companies, free</h2><p>Free account: verdict and estimated value of every U.S. company, markets, news and up to 5 favorites.</p><p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/legends-table/">Value them like Buffett: Legends Table</a></p><p class="sm">Premium (opening soon): 10-year financial statements, executive trades, company comparison, daily email and Telegram alerts. <a href="/en/?planes=1">Join the Premium waitlist</a></p></div>\n'
+        o += "<h2>What changed in the latest filing</h2>\n<ul>\n"
+        o += f"<li><b>New positions:</b> {lista(nuevas) or 'none'}.</li>\n<li><b>Bought more:</b> {lista(compras) or 'none'}.</li>\n<li><b>Sold part:</b> {lista(ventas) or 'none'}.</li>\n"
+        o += f"<li><b>Sold completely:</b> {lista(cerradas) or 'none, compared with the previous filing'}.</li>\n</ul>\n"
+        o += "<h2>Every holding in Berkshire's 13F</h2>\n<p>Share classes of the same company are added together. Weight = share of the value reported in the 13F.</p>\n"
+    else:
+        o += f"<p>La empresa de Warren Buffett, <b>Berkshire Hathaway</b>, presentó a la SEC su último <b>formulario 13F</b> el {filed}, con el trimestre cerrado el {per}. Declara {brk.get('count', 0)} líneas de acciones que cotizan en EE. UU. ({len(filas)} empresas) por valor de <b>{mil(brk.get('value', 0))}</b>. Las cinco mayores posiciones suman el <b>{pc(top5)}</b> de esa cartera. Aquí tienes todas, cómo cambiaron frente al informe anterior y, al lado de cada una, el margen de seguridad que estima hoy nuestro modelo.</p>\n"
+        o += '<div class="planbox"><h2>Consulta gratis cualquiera de estas empresas</h2><p>Cuenta gratis: veredicto y valor estimado de cada empresa de EE. UU., mercados, noticias y hasta 5 favoritas.</p><p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/mesa-de-las-leyendas/">Valóralas como Buffett: Mesa de las Leyendas</a></p><p class="sm">Premium (abre muy pronto): estados financieros de 10 años, compras y ventas de directivos, comparador, correo diario y avisos por Telegram. <a href="/?planes=1">Apuntarme a la lista de espera de Premium</a></p></div>\n'
+        o += "<h2>Qué cambió en el último informe</h2>\n<ul>\n"
+        o += f"<li><b>Posiciones nuevas:</b> {lista(nuevas) or 'ninguna'}.</li>\n<li><b>Compró más:</b> {lista(compras) or 'nada'}.</li>\n<li><b>Vendió una parte:</b> {lista(ventas) or 'nada'}.</li>\n"
+        o += f"<li><b>Vendió entera:</b> {lista(cerradas) or 'ninguna, frente al informe anterior'}.</li>\n</ul>\n"
+        o += "<h2>Todas las posiciones del 13F de Berkshire</h2>\n<p>Las distintas clases de acciones de una misma empresa se suman. Peso = parte del valor declarado en el 13F.</p>\n"
+    o += '<div style="overflow-x:auto"><table class="tb"><tr>' + "".join(f"<th>{c}</th>" for c in cols) + "</tr>\n"
+    for i, f in enumerate(filas, 1):
+        o += f'<tr><td>{i}</td><td>{nombre(f)}</td><td>{pc(f["pct"])}</td><td>{mil(f["value"])}</td><td>{accion(f)}</td><td>{celda_modelo(f.get("ticker"))}</td></tr>\n'
+    o += "</table></div>\n"
+    if en:
+        o += "<h2>What this list does not tell you</h2>\n<ul>\n<li>It arrives late: up to 45 days after the quarter ends, so Berkshire may have already changed it.</li>\n<li>It is not all of Berkshire: the 13F only covers U.S.-listed stocks. It leaves out the companies Berkshire owns outright, its cash and Treasury bills, and its shares listed outside the U.S.</li>\n<li>It does not say at what price they bought or why.</li>\n</ul>\n"
+        o += f'<p>Buffett\'s own rule is to buy a good business only when the price leaves a margin of safety. That is what the last column measures: if it is negative, the price today is above the value our model estimates. <a href="/en/intrinsic-value/margin-of-safety.html">How the margin of safety is calculated</a> · <a href="{RUTA_13F_EN}">What 23 big funds own (13F)</a>.</p>\n'
+        faq = [("What stocks does Warren Buffett own?", f"In its latest 13F (quarter ending {per}), Berkshire Hathaway's largest holdings were {lista(filas[:5])}, which together make up {pc(top5)} of the reported portfolio."),
+               ("How often is Berkshire's portfolio updated?", "Every quarter, through Form 13F, within 45 days after the quarter ends: around mid-February, mid-May, mid-August and mid-November. This page updates when the new filing appears on the SEC's EDGAR system."),
+               ("Should I copy Buffett's portfolio?", "You can use it as a source of ideas, but the data is up to 45 days old and does not show the purchase price. It is general information, not a recommendation; investing involves the risk of losing money."),
+               ("Where does this data come from?", "From Berkshire Hathaway's official 13F filings on the SEC's EDGAR system, read automatically by our model.")]
+        o += "<h2>Frequently asked questions</h2>\n"
+    else:
+        o += "<h2>Lo que esta lista no te cuenta</h2>\n<ul>\n<li>Llega tarde: hasta 45 días después de cerrar el trimestre, así que Berkshire puede haberla cambiado ya.</li>\n<li>No es todo Berkshire: el 13F solo recoge acciones que cotizan en EE. UU. Deja fuera las empresas que Berkshire posee enteras, su efectivo y letras del Tesoro y sus acciones que cotizan fuera de EE. UU.</li>\n<li>No dice a qué precio compraron ni por qué.</li>\n</ul>\n"
+        o += f'<p>La regla de Buffett es comprar un buen negocio solo cuando el precio deja margen de seguridad. Eso es lo que mide la última columna: si es negativo, el precio de hoy está por encima del valor que estima nuestro modelo. <a href="/valor-intrinseco/margen-de-seguridad.html">Cómo se calcula el margen de seguridad</a> · <a href="{RUTA_13F_ES}">Qué tienen 23 grandes fondos (13F)</a>.</p>\n'
+        faq = [("¿Qué acciones tiene Warren Buffett?", f"En su último 13F (trimestre cerrado el {per}), las mayores posiciones de Berkshire Hathaway eran {lista(filas[:5])}, que suman el {pc(top5)} de la cartera declarada."),
+               ("¿Cada cuánto se actualiza la cartera de Berkshire?", "Cada trimestre, con el formulario 13F, como mucho 45 días después del cierre: hacia mediados de febrero, mayo, agosto y noviembre. Esta página se actualiza cuando el informe nuevo aparece en el sistema EDGAR de la SEC."),
+               ("¿Conviene copiar la cartera de Buffett?", "Puedes usarla como fuente de ideas, pero los datos tienen hasta 45 días de retraso y no dicen el precio de compra. Es información general, no una recomendación; invertir conlleva riesgo de perder dinero."),
+               ("¿De dónde salen estos datos?", "De los informes 13F oficiales de Berkshire Hathaway en el sistema EDGAR de la SEC, que nuestro modelo lee de forma automática.")]
+        o += "<h2>Preguntas frecuentes</h2>\n"
+    if en:
+        faq = [(q, a.replace(" ,", ",")) for q, a in faq]
+    for qq, a in faq:
+        o += f"<h3>{html.escape(qq)}</h3>\n<p>{html.escape(a)}</p>\n"
+    if en:
+        o += f'<p><a class="cta" href="/en/?cuenta=crear">Create a free account</a> <a class="cta cta2" href="/en/intrinsic-value/undervalued-stocks.html">Undervalued stocks today</a></p>\n<p><a href="/en/legends-table/">Legends Table</a> · <a href="{RUTA_13F_EN}">Big funds (13F)</a> · <a href="/en/intrinsic-value/">All companies</a> · <a href="/en/learn.html">Learn</a> · <a href="{RUTA_BRK_ES}">Ver en español</a></p>\n'
+    else:
+        o += f'<p><a class="cta" href="/?cuenta=crear">Crear cuenta gratis</a> <a class="cta cta2" href="/valor-intrinseco/acciones-infravaloradas.html">Acciones infravaloradas hoy</a></p>\n<p><a href="/mesa-de-las-leyendas/">Mesa de las Leyendas</a> · <a href="{RUTA_13F_ES}">Grandes fondos (13F)</a> · <a href="/valor-intrinseco/">Todas las empresas</a> · <a href="/aprender.html">Aprender</a> · <a href="{RUTA_BRK_EN}">View in English</a></p>\n'
     o += pie(en)
     ld = {"@context": "https://schema.org", "@graph": [
         {"@type": "Article", "headline": h1, "url": SITIO + canon, "description": desc, "inLanguage": "en" if en else "es", "dateModified": HOY,
@@ -891,6 +1046,11 @@ for t, nom, c in filas:
 F13 = []
 for _en, _ruta in ((False, RUTA_13F_ES), (True, RUTA_13F_EN)):
     _o = fondos_pagina(_en)
+    if _o:
+        (raiz / _ruta.lstrip("/")).write_text(_o, encoding="utf-8")
+        F13.append(_ruta)
+for _en, _ruta in ((False, RUTA_BRK_ES), (True, RUTA_BRK_EN)):
+    _o = buffett_pagina(_en)
     if _o:
         (raiz / _ruta.lstrip("/")).write_text(_o, encoding="utf-8")
         F13.append(_ruta)
