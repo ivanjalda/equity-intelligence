@@ -1,10 +1,8 @@
 {
- "fecha": "2026-12-17",
- "hora": "22:00 UTC",
+ "fecha": "2026-12-18",
+ "hora": "05:15 UTC",
  "revisadas": 47,
- "arreglado": [
-  "«Mesa de las Leyendas (Legends Table)» había fallado: la he vuelto a lanzar."
- ],
+ "arreglado": [],
  "pendiente": [
   "«Mesa de las Leyendas (Legends Table)» falló otra vez tras repetirla.",
   "Sin análisis en la lista principal: ABBV, BA"
