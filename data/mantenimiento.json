@@ -1,10 +1,11 @@
 {
  "fecha": "2026-12-18",
- "hora": "12:38 UTC",
- "revisadas": 47,
- "arreglado": [],
+ "hora": "21:55 UTC",
+ "revisadas": 49,
+ "arreglado": [
+  "«Mesa de las Leyendas (Legends Table)» había fallado: la he vuelto a lanzar."
+ ],
  "pendiente": [
-  "«Mesa de las Leyendas (Legends Table)» falló otra vez tras repetirla.",
   "Sin análisis en la lista principal: ABBV, BA"
  ],
  "ok": [
@@ -34,7 +35,8 @@
   "49174934920",
   "49456170659",
   "49865473955",
-  "50074049419"
+  "50074049419",
+  "50308730970"
  ],
- "resumen": "2 cosas por revisar"
+ "resumen": "1 cosas por revisar"
 }
