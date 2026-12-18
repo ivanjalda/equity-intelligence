@@ -3,7 +3,7 @@
  "repo": "equity-intelligence",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-18T09:28:57+00:00",
+ "actualizado": "2026-12-18T17:41:05+00:00",
  "dominio": "equityintrinsic.com",
  "web": {
   "responde": true,
@@ -107,87 +107,87 @@
  "ejecuciones": {
   "paginas.yml": {
    "resultado": "success",
-   "fecha": "2026-12-18T07:09:00Z",
-   "fallos_recientes": 0
-  },
-  "social-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T06:33:31Z",
+   "fecha": "2026-12-18T16:56:40Z",
    "fallos_recientes": 0
   },
   "engine.yml": {
    "resultado": "success",
-   "fecha": "2026-12-18T07:08:41Z",
+   "fecha": "2026-12-18T16:56:20Z",
+   "fallos_recientes": 0
+  },
+  "motores80.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T16:53:52Z",
+   "fallos_recientes": 0
+  },
+  "auditoria.yml": {
+   "resultado": "failure",
+   "fecha": "2026-12-18T16:52:33Z",
+   "fallos_recientes": 2
+  },
+  "c16-seo-diario.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T16:29:11Z",
+   "fallos_recientes": 0
+  },
+  "enlaces.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T15:52:15Z",
+   "fallos_recientes": 0
+  },
+  "insiders.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T15:23:25Z",
+   "fallos_recientes": 0
+  },
+  "correo.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T15:14:46Z",
+   "fallos_recientes": 0
+  },
+  "mejora.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T14:19:54Z",
+   "fallos_recientes": 0
+  },
+  "social-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T13:50:54Z",
+   "fallos_recientes": 0
+  },
+  "legends.yml": {
+   "resultado": "failure",
+   "fecha": "2026-12-18T13:50:55Z",
+   "fallos_recientes": 2
+  },
+  "motores-diarios.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T13:24:17Z",
    "fallos_recientes": 0
   },
   "mantenimiento.yml": {
    "resultado": "success",
-   "fecha": "2026-12-18T05:15:28Z",
+   "fecha": "2026-12-18T12:38:15Z",
+   "fallos_recientes": 0
+  },
+  "asistente.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T11:34:10Z",
+   "fallos_recientes": 0
+  },
+  "noticias.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T09:40:41Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T09:29:03Z",
    "fallos_recientes": 0
   },
   "tesoreria.yml": {
    "resultado": "success",
    "fecha": "2026-12-18T01:46:58Z",
-   "fallos_recientes": 0
-  },
-  "noticias.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T00:39:15Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T00:30:34Z",
-   "fallos_recientes": 0
-  },
-  "motores80.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T17:19:03Z",
-   "fallos_recientes": 0
-  },
-  "auditoria.yml": {
-   "resultado": "failure",
-   "fecha": "2026-12-17T17:17:07Z",
-   "fallos_recientes": 2
-  },
-  "c16-seo-diario.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T16:54:39Z",
-   "fallos_recientes": 0
-  },
-  "enlaces.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T15:53:30Z",
-   "fallos_recientes": 0
-  },
-  "insiders.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T15:25:27Z",
-   "fallos_recientes": 0
-  },
-  "correo.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T15:17:40Z",
-   "fallos_recientes": 0
-  },
-  "mejora.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T14:34:42Z",
-   "fallos_recientes": 0
-  },
-  "legends.yml": {
-   "resultado": "failure",
-   "fecha": "2026-12-17T22:01:45Z",
-   "fallos_recientes": 1
-  },
-  "motores-diarios.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T13:48:05Z",
-   "fallos_recientes": 0
-  },
-  "asistente.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T11:52:51Z",
    "fallos_recientes": 0
   }
  },
