@@ -3,7 +3,7 @@
  "repo": "equity-intelligence",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-17T19:42:51+00:00",
+ "actualizado": "2026-12-18T00:30:27+00:00",
  "dominio": "equityintrinsic.com",
  "web": {
   "responde": true,
@@ -105,14 +105,34 @@
   ]
  },
  "ejecuciones": {
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T22:00:52Z",
+   "fallos_recientes": 0
+  },
+  "social-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T21:12:04Z",
+   "fallos_recientes": 0
+  },
   "paginas.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T17:21:13Z",
+   "fecha": "2026-12-17T20:39:24Z",
    "fallos_recientes": 0
   },
   "engine.yml": {
    "resultado": "success",
-   "fecha": "2026-12-17T17:20:58Z",
+   "fecha": "2026-12-17T20:39:12Z",
+   "fallos_recientes": 0
+  },
+  "noticias.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T19:45:35Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-17T19:42:57Z",
    "fallos_recientes": 0
   },
   "motores80.yml": {
@@ -128,11 +148,6 @@
   "c16-seo-diario.yml": {
    "resultado": "success",
    "fecha": "2026-12-17T16:54:39Z",
-   "fallos_recientes": 0
-  },
-  "social-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T16:32:11Z",
    "fallos_recientes": 0
   },
   "enlaces.yml": {
@@ -157,27 +172,12 @@
   },
   "legends.yml": {
    "resultado": "failure",
-   "fecha": "2026-12-17T14:20:15Z",
+   "fecha": "2026-12-17T22:01:45Z",
    "fallos_recientes": 2
   },
   "motores-diarios.yml": {
    "resultado": "success",
    "fecha": "2026-12-17T13:48:05Z",
-   "fallos_recientes": 0
-  },
-  "noticias.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T13:11:40Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T12:56:50Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-17T12:55:35Z",
    "fallos_recientes": 0
   },
   "asistente.yml": {
