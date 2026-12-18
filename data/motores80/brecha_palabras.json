@@ -10,7 +10,7 @@
    "idioma": "es",
    "k": "cómo calcular el valor intrínseco",
    "mejor": 0.75,
-   "pagina": "valor-intrinseco/acciones-infravaloradas.html"
+   "pagina": "valor-intrinseco/analisis-fundamental-principiantes.html"
   },
   {
    "idioma": "es",
@@ -35,6 +35,24 @@
    "k": "grandes fondos 13F",
    "mejor": 1.0,
    "pagina": "valor-intrinseco/grandes-fondos-13f.html"
+  },
+  {
+   "idioma": "es",
+   "k": "compras de directivos insiders",
+   "mejor": 1.0,
+   "pagina": "valor-intrinseco/compras-de-directivos.html"
+  },
+  {
+   "idioma": "es",
+   "k": "cartera de Warren Buffett",
+   "mejor": 1.0,
+   "pagina": "valor-intrinseco/cartera-de-warren-buffett.html"
+  },
+  {
+   "idioma": "es",
+   "k": "análisis fundamental para principiantes",
+   "mejor": 1.0,
+   "pagina": "valor-intrinseco/analisis-fundamental-principiantes.html"
   },
   {
    "idioma": "en",
@@ -65,27 +83,21 @@
    "k": "discounted cash flow valuation",
    "mejor": 1.0,
    "pagina": "en/intrinsic-value/discounted-cash-flow.html"
+  },
+  {
+   "idioma": "en",
+   "k": "Warren Buffett portfolio",
+   "mejor": 1.0,
+   "pagina": "en/intrinsic-value/warren-buffett-portfolio.html"
+  },
+  {
+   "idioma": "en",
+   "k": "fundamental analysis for beginners",
+   "mejor": 1.0,
+   "pagina": "en/intrinsic-value/fundamental-analysis-for-beginners.html"
   }
  ],
  "gaps": [
-  {
-   "idioma": "es",
-   "k": "compras de directivos insiders",
-   "mejor": 0.0,
-   "pagina": "valor-intrinseco/margen-de-seguridad.html"
-  },
-  {
-   "idioma": "es",
-   "k": "cartera de Warren Buffett",
-   "mejor": 0.0,
-   "pagina": "valor-intrinseco/margen-de-seguridad.html"
-  },
-  {
-   "idioma": "es",
-   "k": "análisis fundamental para principiantes",
-   "mejor": 0.3333333333333333,
-   "pagina": "aprender.html"
-  },
   {
    "idioma": "es",
    "k": "calculadora de valor intrínseco",
@@ -101,26 +113,14 @@
   {
    "idioma": "en",
    "k": "insider buying signals",
-   "mejor": 0.0,
-   "pagina": "valor-intrinseco/margen-de-seguridad.html"
-  },
-  {
-   "idioma": "en",
-   "k": "Warren Buffett portfolio",
-   "mejor": 0.0,
-   "pagina": "valor-intrinseco/margen-de-seguridad.html"
-  },
-  {
-   "idioma": "en",
-   "k": "fundamental analysis for beginners",
-   "mejor": 0.3333333333333333,
-   "pagina": "en/learn.html"
+   "mejor": 0.6666666666666666,
+   "pagina": "en/intrinsic-value/insider-buying.html"
   },
   {
    "idioma": "en",
    "k": "intrinsic value calculator",
    "mejor": 0.6666666666666666,
-   "pagina": "en/intrinsic-value/undervalued-stocks.html"
+   "pagina": "en/intrinsic-value/warren-buffett-portfolio.html"
   }
  ]
 }

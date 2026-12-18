@@ -1,10 +1,10 @@
 # Datos estructurados que faltan
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-17
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Article (57)
+## Article (226)
 - aprender.html
 - aviso-legal.html
 - como-funciona.html
@@ -19,35 +19,36 @@
 - mesa-de-las-leyendas/index.html
 - mesa-de-las-leyendas/metodos.html
 - privacidad.html
+- valor-intrinseco/AAPL.html
+- valor-intrinseco/ABT.html
 - valor-intrinseco/ADBE.html
+- valor-intrinseco/ADSK.html
+- valor-intrinseco/AEM.html
+- valor-intrinseco/AEP.html
+- valor-intrinseco/ALSN.html
+- valor-intrinseco/ALV.html
+- valor-intrinseco/AMD.html
+- valor-intrinseco/AMG.html
+- valor-intrinseco/AMP.html
 - valor-intrinseco/AMZN.html
+- valor-intrinseco/APA.html
+- valor-intrinseco/APO.html
+- valor-intrinseco/APP.html
+- valor-intrinseco/ARMK.html
 - valor-intrinseco/ASO.html
-- valor-intrinseco/BR.html
-- valor-intrinseco/BWA.html
-- valor-intrinseco/CAT.html
-- valor-intrinseco/CDNS.html
-- valor-intrinseco/CDW.html
-- valor-intrinseco/CHD.html
-- valor-intrinseco/CHKP.html
-- valor-intrinseco/COST.html
-- valor-intrinseco/CRL.html
-- valor-intrinseco/CRM.html
-- valor-intrinseco/CVS.html
-- valor-intrinseco/DKS.html
-- valor-intrinseco/DOW.html
-- valor-intrinseco/EMN.html
-- valor-intrinseco/GM.html
-- valor-intrinseco/GOOGL.html
-- valor-intrinseco/GPN.html
-- valor-intrinseco/GTX.html
-- valor-intrinseco/JD.html
-- valor-intrinseco/JNJ.html
-- valor-intrinseco/KO.html
-- valor-intrinseco/LLY.html
-- valor-intrinseco/LNT.html
+- valor-intrinseco/AU.html
+- valor-intrinseco/AVGO.html
+- valor-intrinseco/AZN.html
+- valor-intrinseco/B.html
+- valor-intrinseco/BABA.html
+- valor-intrinseco/BAH.html
+- valor-intrinseco/BEN.html
+- valor-intrinseco/BHP.html
+- valor-intrinseco/BJ.html
 
-## HowTo (4)
+## HowTo (5)
 - aviso-legal.html
+- en/intrinsic-value/fundamental-analysis-for-beginners.html
 - en/legal-notice.html
 - en/privacy.html
 - privacidad.html

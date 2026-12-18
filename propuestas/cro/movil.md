@@ -1,6 +1,6 @@
 # Conversión en móvil
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-17
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -24,6 +24,7 @@
 - en/intrinsic-value/AGCO.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/AGI.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/ALC.html: sin botón de conversión entre los primeros enlaces
+- en/intrinsic-value/ALGM.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/ALGN.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/ALLE.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/ALSN.html: sin botón de conversión entre los primeros enlaces
@@ -47,10 +48,11 @@
 - en/intrinsic-value/ARW.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/ASO.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/ASX.html: sin botón de conversión entre los primeros enlaces
+- en/intrinsic-value/ATEN.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/AU.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/AVGO.html: sin botón de conversión entre los primeros enlaces
+- en/intrinsic-value/AWI.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/AZN.html: sin botón de conversión entre los primeros enlaces
-- en/intrinsic-value/AZO.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/B.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/BABA.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/BAH.html: sin botón de conversión entre los primeros enlaces
@@ -75,7 +77,6 @@
 - en/intrinsic-value/CACI.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/CAKE.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/CARR.html: sin botón de conversión entre los primeros enlaces
-- en/intrinsic-value/CASY.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/CAT.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/CCK.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/CDNS.html: sin botón de conversión entre los primeros enlaces
@@ -100,11 +101,12 @@
 - en/intrinsic-value/COST.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/CPAY.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/CPB.html: sin botón de conversión entre los primeros enlaces
-- en/intrinsic-value/CPRT.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/CRL.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/CRM.html: sin botón de conversión entre los primeros enlaces
+- en/intrinsic-value/CROX.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/CRTO.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/CSCO.html: sin botón de conversión entre los primeros enlaces
+- en/intrinsic-value/CSL.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/CTSH.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/CVS.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/CVX.html: sin botón de conversión entre los primeros enlaces
@@ -112,8 +114,10 @@
 - en/intrinsic-value/D.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/DAR.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/DE.html: sin botón de conversión entre los primeros enlaces
+- en/intrinsic-value/DECK.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/DELL.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/DG.html: sin botón de conversión entre los primeros enlaces
+- en/intrinsic-value/DHI.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/DHR.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/DKS.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/DOV.html: sin botón de conversión entre los primeros enlaces
@@ -130,9 +134,12 @@
 - en/intrinsic-value/EFX.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/EMN.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/EMR.html: sin botón de conversión entre los primeros enlaces
+- en/intrinsic-value/ENTG.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/EOG.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/EPAM.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/EQNR.html: sin botón de conversión entre los primeros enlaces
+- en/intrinsic-value/ESE.html: sin botón de conversión entre los primeros enlaces
+- en/intrinsic-value/ESI.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/ETN.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/EVR.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/EW.html: sin botón de conversión entre los primeros enlaces
@@ -153,12 +160,14 @@
 - en/intrinsic-value/FNV.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/FTNT.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/FTV.html: sin botón de conversión entre los primeros enlaces
+- en/intrinsic-value/FUTU.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/G.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/GD.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/GDDY.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/GE.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/GEHC.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/GEN.html: sin botón de conversión entre los primeros enlaces
+- en/intrinsic-value/GEO.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/GEV.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/GGG.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/GILD.html: sin botón de conversión entre los primeros enlaces
@@ -176,6 +185,7 @@
 - en/intrinsic-value/HD.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/HEI.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/HII.html: sin botón de conversión entre los primeros enlaces
+- en/intrinsic-value/HLI.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/HOG.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/HON.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/HPQ.html: sin botón de conversión entre los primeros enlaces
@@ -183,6 +193,7 @@
 - en/intrinsic-value/HSIC.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/HUBB.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/IBM.html: sin botón de conversión entre los primeros enlaces
+- en/intrinsic-value/IBP.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/ICE.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/ICLR.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/IDXX.html: sin botón de conversión entre los primeros enlaces
@@ -212,6 +223,7 @@
 - en/intrinsic-value/KSS.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/LDOS.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/LECO.html: sin botón de conversión entre los primeros enlaces
+- en/intrinsic-value/LEN.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/LGND.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/LHX.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/LII.html: sin botón de conversión entre los primeros enlaces
@@ -249,12 +261,12 @@
 - en/intrinsic-value/MTCH.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/MTSI.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/MU.html: sin botón de conversión entre los primeros enlaces
-- en/intrinsic-value/MUSA.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/NBIX.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/NDAQ.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/NDSN.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/NEE.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/NEM.html: sin botón de conversión entre los primeros enlaces
+- en/intrinsic-value/NKE.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/NOC.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/NOW.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/NRG.html: sin botón de conversión entre los primeros enlaces
@@ -271,7 +283,6 @@
 - en/intrinsic-value/OMC.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/ONTO.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/ORCL.html: sin botón de conversión entre los primeros enlaces
-- en/intrinsic-value/ORLY.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/OTIS.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/OVV.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/PAAS.html: sin botón de conversión entre los primeros enlaces
@@ -287,20 +298,9 @@
 - en/intrinsic-value/PFGC.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/PG.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/PH.html: sin botón de conversión entre los primeros enlaces
+- en/intrinsic-value/PHM.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/PNR.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/PODD.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/POOL.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/POWL.html: sin botón de conversión entre los primeros enlaces
 - en/intrinsic-value/PPG.html: sin botón de conversión entre los primeros enlaces
-- en/intrinsic-value/PSX.html: sin botón de conversión entre los primeros enlaces
-- en/intrinsic-value/PTC.html: sin botón de conversión entre los primeros enlaces
-- en/intrinsic-value/PYPL.html: sin botón de conversión entre los primeros enlaces
-- en/intrinsic-value/Q.html: sin botón de conversión entre los primeros enlaces
-- en/intrinsic-value/QCOM.html: sin botón de conversión entre los primeros enlaces
-- en/intrinsic-value/QGEN.html: sin botón de conversión entre los primeros enlaces
-- en/intrinsic-value/QLYS.html: sin botón de conversión entre los primeros enlaces
-- en/intrinsic-value/QSR.html: sin botón de conversión entre los primeros enlaces
-- en/intrinsic-value/RBC.html: sin botón de conversión entre los primeros enlaces
-- en/intrinsic-value/RDDT.html: sin botón de conversión entre los primeros enlaces
-- en/intrinsic-value/REGN.html: sin botón de conversión entre los primeros enlaces
-- en/intrinsic-value/RHI.html: sin botón de conversión entre los primeros enlaces

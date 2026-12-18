@@ -5,8 +5,8 @@
    2
   ],
   "Revisión automática de datos y cálculos": [
-   3,
-   3
+   2,
+   2
   ]
  },
  "resumen": {
@@ -27,7 +27,7 @@
    0
   ],
   "Mantenimiento automático": [
-   3,
+   4,
    0
   ],
   "Mejora diaria automática": [
@@ -47,7 +47,7 @@
    0
   ],
   "Motores80 (Equity Intrinsic) · 80 motores diarios con autoaprendizaje": [
-   2,
+   1,
    0
   ],
   "Noticias de mercado": [
@@ -55,11 +55,11 @@
    0
   ],
   "Publicación en redes con veto de 2 horas": [
-   4,
+   5,
    0
   ],
   "Páginas de búsqueda por empresa": [
-   8,
+   7,
    0
   ],
   "Resumen diario por correo": [
@@ -67,11 +67,11 @@
    0
   ],
   "Revisión automática de datos y cálculos": [
-   3,
-   3
+   2,
+   2
   ],
   "Tesorería de prueba (dinero ficticio)": [
-   2,
+   1,
    0
   ],
   "Vigilante de enlaces": [
@@ -79,7 +79,7 @@
    0
   ],
   "pages build and deployment": [
-   46,
+   48,
    0
   ]
  }

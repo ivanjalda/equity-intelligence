@@ -1,6 +1,6 @@
 # Imágenes og pequeñas
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-17
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -31,6 +31,7 @@
 - en/intrinsic-value/AIZ.html: 620x650
 - en/intrinsic-value/AJG.html: 620x650
 - en/intrinsic-value/ALC.html: 620x650
+- en/intrinsic-value/ALGM.html: 620x650
 - en/intrinsic-value/ALGN.html: 620x650
 - en/intrinsic-value/ALLE.html: 620x650
 - en/intrinsic-value/ALLY.html: 620x650
@@ -63,6 +64,7 @@
 - en/intrinsic-value/AU.html: 620x650
 - en/intrinsic-value/AVGO.html: 620x650
 - en/intrinsic-value/AVY.html: 620x650
+- en/intrinsic-value/AWI.html: 620x650
 - en/intrinsic-value/AXP.html: 620x650
 - en/intrinsic-value/AXS.html: 620x650
 - en/intrinsic-value/AZN.html: 620x650
@@ -193,6 +195,8 @@
 - en/intrinsic-value/EOG.html: 620x650
 - en/intrinsic-value/EPAM.html: 620x650
 - en/intrinsic-value/EQNR.html: 620x650
+- en/intrinsic-value/ESE.html: 620x650
+- en/intrinsic-value/ESI.html: 620x650
 - en/intrinsic-value/ETN.html: 620x650
 - en/intrinsic-value/EVR.html: 620x650
 - en/intrinsic-value/EW.html: 620x650
@@ -200,7 +204,3 @@
 - en/intrinsic-value/EXEL.html: 620x650
 - en/intrinsic-value/EXPD.html: 620x650
 - en/intrinsic-value/F.html: 620x650
-- en/intrinsic-value/FANG.html: 620x650
-- en/intrinsic-value/FAST.html: 620x650
-- en/intrinsic-value/FBIN.html: 620x650
-- en/intrinsic-value/FCFS.html: 620x650

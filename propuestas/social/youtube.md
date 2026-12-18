@@ -1,60 +1,60 @@
 # YouTube
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-17
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-18
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Graco Inc (GGG): intrinsic value estimate
-GGG intrinsic value estimate: $70.42 per share against a last close of $68.82, from 2 valuation methods and official SEC accounts. Information, not advice.
+## Alamos Gold Inc (AGI): intrinsic value estimate
+AGI intrinsic value estimate: $5.27 per share against a last close of $27.32, from 2 valuation methods and official SEC accounts. Information, not advice.
 
 Capítulos:
 00:00 Financial health and key ratios
 02:00 Similar companies
 04:00 How to read this
-06:00 Follow GGG for free
+06:00 Follow AGI for free
 
-Más: https://equityintrinsic.com/en/intrinsic-value/GGG.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://equityintrinsic.com/en/intrinsic-value/AGI.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Gilead Sciences, Inc. (GILD): intrinsic value estimate
-GILD intrinsic value estimate: $70.31 per share against a last close of $155.24, from 2 valuation methods and official SEC accounts. Information, not advice.
-
-Capítulos:
-00:00 Financial health and key ratios
-02:00 Similar companies
-04:00 How to read this
-06:00 Follow GILD for free
-
-Más: https://equityintrinsic.com/en/intrinsic-value/GILD.html?utm_source=youtube&utm_medium=social&utm_campaign=video
-
-## Harley-Davidson, Inc. (HOG): intrinsic value estimate
-HOG intrinsic value estimate: $59.34 per share against a last close of $28.25, from 2 valuation methods and official SEC accounts. Information, not advice.
+## Autozone Inc (AZO): intrinsic value estimate
+AZO intrinsic value estimate: $2,996.34 per share against a last close of $2,962.94, from 2 valuation methods and official SEC accounts. Information, not advice.
 
 Capítulos:
 00:00 Financial health and key ratios
 02:00 Similar companies
 04:00 How to read this
-06:00 Follow HOG for free
+06:00 Follow AZO for free
 
-Más: https://equityintrinsic.com/en/intrinsic-value/HOG.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://equityintrinsic.com/en/intrinsic-value/AZO.html?utm_source=youtube&utm_medium=social&utm_campaign=video
 
-## Mckesson Corp (MCK): intrinsic value estimate
-MCK intrinsic value estimate: $1,008.85 per share against a last close of $1,036.58, from 2 valuation methods and official SEC accounts. Information, not advice.
-
-Capítulos:
-00:00 Financial health and key ratios
-02:00 Similar companies
-04:00 How to read this
-06:00 Follow MCK for free
-
-Más: https://equityintrinsic.com/en/intrinsic-value/MCK.html?utm_source=youtube&utm_medium=social&utm_campaign=video
-
-## Neurocrine Biosciences Inc (NBIX): intrinsic value estimat
-NBIX intrinsic value estimate: $62.45 per share against a last close of $160.06, from 2 valuation methods and official SEC accounts. Information, not advice.
+## Nucor Corp (NUE): intrinsic value estimate
+NUE intrinsic value estimate: $162.29 per share against a last close of $253.73, from 3 valuation methods and official SEC accounts. Information, not advice.
 
 Capítulos:
 00:00 Financial health and key ratios
 02:00 Similar companies
 04:00 How to read this
-06:00 Follow NBIX for free
+06:00 Follow NUE for free
 
-Más: https://equityintrinsic.com/en/intrinsic-value/NBIX.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+Más: https://equityintrinsic.com/en/intrinsic-value/NUE.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+
+## Bath & Body Works, Inc. (BBWI): intrinsic value estimate
+BBWI intrinsic value estimate: $50.25 per share against a last close of $15.69, from 2 valuation methods and official SEC accounts. Information, not advice.
+
+Capítulos:
+00:00 Financial health and key ratios
+02:00 Similar companies
+04:00 How to read this
+06:00 Follow BBWI for free
+
+Más: https://equityintrinsic.com/en/intrinsic-value/BBWI.html?utm_source=youtube&utm_medium=social&utm_campaign=video
+
+## V F Corp (VFC): intrinsic value estimate
+VFC intrinsic value estimate: $14.99 per share against a last close of $18.01, from 2 valuation methods and official SEC accounts. Information, not advice.
+
+Capítulos:
+00:00 Financial health and key ratios
+02:00 Similar companies
+04:00 How to read this
+06:00 Follow VFC for free
+
+Más: https://equityintrinsic.com/en/intrinsic-value/VFC.html?utm_source=youtube&utm_medium=social&utm_campaign=video
