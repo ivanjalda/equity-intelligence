@@ -1,21 +1,11 @@
 # Búsquedas de cola larga sin página
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-18
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Cada día rota 40 combinaciones; crear solo las que tengan algo útil propio que decir.
 
 | Búsqueda | Idioma | Cobertura |
 |---|---|---|
-| 13F hedge fund holdings for beginners | en | 20 % |
-| insider buying signals for beginners | en | 50 % |
-| acciones infravaloradas para principiantes | es | 66 % |
-| undervalued stocks for beginners | en | 66 % |
-| 13F hedge fund holdings step by step | en | 20 % |
-| insider buying signals step by step | en | 50 % |
-| acciones infravaloradas paso a paso | es | 66 % |
-| undervalued stocks step by step | en | 66 % |
-| 13F hedge fund holdings example | en | 20 % |
-| insider buying signals example | en | 50 % |
 | acciones infravaloradas ejemplo | es | 66 % |
 | undervalued stocks example | en | 66 % |
 | 13F hedge fund holdings calculator | en | 20 % |
@@ -46,3 +36,13 @@
 | acciones infravaloradas guía completa | es | 50 % |
 | undervalued stocks complete guide | en | 50 % |
 | valor intrínseco de una acción guía completa | es | 60 % |
+| margen de seguridad en inversión guía completa | es | 60 % |
+| grandes fondos 13F guía completa | es | 60 % |
+| compras de directivos insiders guía completa | es | 60 % |
+| cartera de Warren Buffett guía completa | es | 60 % |
+| análisis fundamental para principiantes guía completa | es | 60 % |
+| intrinsic value of a stock complete guide | en | 60 % |
+| how to calculate intrinsic value complete guide | en | 60 % |
+| margin of safety investing complete guide | en | 60 % |
+| Warren Buffett portfolio complete guide | en | 60 % |
+| fundamental analysis for beginners complete guide | en | 60 % |

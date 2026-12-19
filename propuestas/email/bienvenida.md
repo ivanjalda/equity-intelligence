@@ -1,26 +1,26 @@
 # Secuencia de bienvenida (5 correos)
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-18
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Remitente: contacto@equityintrinsic.com. Incluir enlace de baja y dirección postal de la empresa.
 
 ## Correo 1 (día 0)
 Asunto: Bienvenido a Equity Intrinsic: empieza por aquí
-Cuerpo: saludo breve, 1 idea útil sacada de la página, botón a https://equityintrinsic.com/valor-intrinseco/ESE.html?utm_source=email&utm_medium=social&utm_campaign=bienvenida. Cierre firmado por Equity Intrinsic.
+Cuerpo: saludo breve, 1 idea útil sacada de la página, botón a https://equityintrinsic.com/valor-intrinseco/AIG.html?utm_source=email&utm_medium=social&utm_campaign=bienvenida. Cierre firmado por Equity Intrinsic.
 
 ## Correo 2 (día 1)
-Asunto: Valor intrínseco de General Dynamics Cor: lo más leído
-Cuerpo: saludo breve, 1 idea útil sacada de la página, botón a https://equityintrinsic.com/valor-intrinseco/GD.html?utm_source=email&utm_medium=social&utm_campaign=bienvenida. Cierre firmado por Equity Intrinsic.
+Asunto: Valor intrínseco de Axis Capital Holding: lo más leído
+Cuerpo: saludo breve, 1 idea útil sacada de la página, botón a https://equityintrinsic.com/valor-intrinseco/AXS.html?utm_source=email&utm_medium=social&utm_campaign=bienvenida. Cierre firmado por Equity Intrinsic.
 
 ## Correo 3 (día 3)
 Asunto: Un error común y cómo evitarlo
-Cuerpo: saludo breve, 1 idea útil sacada de la página, botón a https://equityintrinsic.com/valor-intrinseco/GIS.html?utm_source=email&utm_medium=social&utm_campaign=bienvenida. Cierre firmado por Equity Intrinsic.
+Cuerpo: saludo breve, 1 idea útil sacada de la página, botón a https://equityintrinsic.com/valor-intrinseco/CFG.html?utm_source=email&utm_medium=social&utm_campaign=bienvenida. Cierre firmado por Equity Intrinsic.
 
 ## Correo 4 (día 6)
-Asunto: Valor intrínseco de Generac Holdings Inc: guía paso a paso
-Cuerpo: saludo breve, 1 idea útil sacada de la página, botón a https://equityintrinsic.com/valor-intrinseco/GNRC.html?utm_source=email&utm_medium=social&utm_campaign=bienvenida. Cierre firmado por Equity Intrinsic.
+Asunto: Valor intrínseco de Capital One Financia: guía paso a paso
+Cuerpo: saludo breve, 1 idea útil sacada de la página, botón a https://equityintrinsic.com/valor-intrinseco/COF.html?utm_source=email&utm_medium=social&utm_campaign=bienvenida. Cierre firmado por Equity Intrinsic.
 
 ## Correo 5 (día 10)
 Asunto: ¿Qué te falta para dar el siguiente paso?
-Cuerpo: saludo breve, 1 idea útil sacada de la página, botón a https://equityintrinsic.com/valor-intrinseco/ESE.html?utm_source=email&utm_medium=social&utm_campaign=bienvenida. Cierre firmado por Equity Intrinsic.
+Cuerpo: saludo breve, 1 idea útil sacada de la página, botón a https://equityintrinsic.com/valor-intrinseco/AIG.html?utm_source=email&utm_medium=social&utm_campaign=bienvenida. Cierre firmado por Equity Intrinsic.
 

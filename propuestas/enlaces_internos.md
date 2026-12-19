@@ -1,6 +1,6 @@
 # Enlaces internos sugeridos
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-18
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -60,8 +60,8 @@
 | en/intrinsic-value/AFL.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |
 | en/intrinsic-value/AGCO.html | en/intrinsic-value/ZBRA.html | Zebra Technologies Corp (ZBRA): intrinsic value estimate |
 | en/intrinsic-value/AGCO.html | en/intrinsic-value/XOM.html | Exxonmobil Holdings Corp (XOM): intrinsic value estimate |
+| en/intrinsic-value/AGI.html | en/intrinsic-value/KGC.html | Kinross Gold Corp (KGC): intrinsic value estimate |
 | en/intrinsic-value/AGI.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
-| en/intrinsic-value/AGI.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |
 | en/intrinsic-value/AGX.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
 | en/intrinsic-value/AGX.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |
 | en/intrinsic-value/AIG.html | en/intrinsic-value/WEC.html | Wec Energy Group, Inc. (WEC): intrinsic value estimate |
@@ -84,6 +84,8 @@
 | en/intrinsic-value/ALSN.html | en/intrinsic-value/YUMC.html | Yum China Holdings, Inc. (YUMC): intrinsic value estimate |
 | en/intrinsic-value/ALV.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
 | en/intrinsic-value/ALV.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |
+| en/intrinsic-value/AM.html | en/intrinsic-value/ZBRA.html | Zebra Technologies Corp (ZBRA): intrinsic value estimate |
+| en/intrinsic-value/AM.html | en/intrinsic-value/XOM.html | Exxonmobil Holdings Corp (XOM): intrinsic value estimate |
 | en/intrinsic-value/AMAT.html | en/intrinsic-value/VMC.html | Vulcan Materials Co (VMC): intrinsic value estimate |
 | en/intrinsic-value/AMAT.html | en/intrinsic-value/MLM.html | Martin Marietta Materials Inc (MLM): intrinsic value estimate |
 | en/intrinsic-value/AMCR.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
@@ -144,6 +146,8 @@
 | en/intrinsic-value/AXP.html | en/intrinsic-value/PAAS.html | Pan American Silver Corp (PAAS): intrinsic value estimate |
 | en/intrinsic-value/AXS.html | en/intrinsic-value/VCTR.html | Victory Capital Holdings, Inc. (VCTR): intrinsic value estimate |
 | en/intrinsic-value/AXS.html | en/intrinsic-value/ZBH.html | Zimmer Biomet Holdings, Inc. (ZBH): intrinsic value estimate |
+| en/intrinsic-value/AYI.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
+| en/intrinsic-value/AYI.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |
 | en/intrinsic-value/AZN.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
 | en/intrinsic-value/AZN.html | en/intrinsic-value/ZTO.html | Zto Express (Cayman) Inc. (ZTO): intrinsic value estimate |
 | en/intrinsic-value/AZO.html | en/intrinsic-value/ZTS.html | Zoetis Inc. (ZTS): intrinsic value estimate |
@@ -152,7 +156,3 @@
 | en/intrinsic-value/B.html | en/intrinsic-value/XOM.html | Exxonmobil Holdings Corp (XOM): intrinsic value estimate |
 | en/intrinsic-value/BABA.html | en/intrinsic-value/WEC.html | Wec Energy Group, Inc. (WEC): intrinsic value estimate |
 | en/intrinsic-value/BABA.html | en/intrinsic-value/USFD.html | Us Foods Holding Corp. (USFD): intrinsic value estimate |
-| en/intrinsic-value/BAC.html | en/intrinsic-value/PKG.html | Packaging Corp Of America (PKG): intrinsic value estimate |
-| en/intrinsic-value/BAC.html | en/intrinsic-value/MTB.html | M&T Bank Corp (MTB): intrinsic value estimate |
-| en/intrinsic-value/BAH.html | en/intrinsic-value/USFD.html | Us Foods Holding Corp. (USFD): intrinsic value estimate |
-| en/intrinsic-value/BAH.html | en/intrinsic-value/PCTY.html | Paylocity Holding Corp (PCTY): intrinsic value estimate |

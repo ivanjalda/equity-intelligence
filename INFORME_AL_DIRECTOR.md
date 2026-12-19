@@ -1,13 +1,13 @@
 # Informe diario al director · Equity Intrinsic
 
 — Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR)
-Fecha: 2026-12-18 · Para: ALTAIR
+Fecha: 2026-12-19 · Para: ALTAIR
 Motores: **177** (existentes 24 + nuevos 153) · de ventas: 82
 
 ## 1. Ventas y clientes nuevos
 
 - viralidad.json.pesos.visitas: 8.0
-- Motores de ventas que hoy dejaron trabajo listo: 41 de 82 (propuestas en `propuestas/`).
+- Motores de ventas que hoy dejaron trabajo listo: 39 de 82 (propuestas en `propuestas/`).
 
 ## 2. Las 5 acciones principales para ALTAIR
 
@@ -23,7 +23,7 @@ Motores: **177** (existentes 24 + nuevos 153) · de ventas: 82
 
 ## 4. Estado de los motores nuevos
 
-- Ejecutados hoy: 134 · bien: 134 · con aviso: 0 · con error: 0
+- Ejecutados hoy: 130 · bien: 130 · con aviso: 0 · con error: 0
 - Cambios aplicados hoy en la web (seguros, sin tocar precios ni pagos): 0
 
 ## 5. Autoaprendizaje

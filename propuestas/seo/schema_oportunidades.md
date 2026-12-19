@@ -1,10 +1,10 @@
 # Datos estructurados que faltan
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-18
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
-## Article (226)
+## Article (243)
 - aprender.html
 - aviso-legal.html
 - como-funciona.html
@@ -21,12 +21,16 @@
 - privacidad.html
 - valor-intrinseco/AAPL.html
 - valor-intrinseco/ABT.html
+- valor-intrinseco/ACM.html
+- valor-intrinseco/ACN.html
 - valor-intrinseco/ADBE.html
 - valor-intrinseco/ADSK.html
 - valor-intrinseco/AEM.html
 - valor-intrinseco/AEP.html
+- valor-intrinseco/AGI.html
 - valor-intrinseco/ALSN.html
 - valor-intrinseco/ALV.html
+- valor-intrinseco/AM.html
 - valor-intrinseco/AMD.html
 - valor-intrinseco/AMG.html
 - valor-intrinseco/AMP.html
@@ -34,17 +38,13 @@
 - valor-intrinseco/APA.html
 - valor-intrinseco/APO.html
 - valor-intrinseco/APP.html
+- valor-intrinseco/APTV.html
 - valor-intrinseco/ARMK.html
 - valor-intrinseco/ASO.html
 - valor-intrinseco/AU.html
 - valor-intrinseco/AVGO.html
 - valor-intrinseco/AZN.html
 - valor-intrinseco/B.html
-- valor-intrinseco/BABA.html
-- valor-intrinseco/BAH.html
-- valor-intrinseco/BEN.html
-- valor-intrinseco/BHP.html
-- valor-intrinseco/BJ.html
 
 ## HowTo (5)
 - aviso-legal.html

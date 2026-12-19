@@ -1,6 +1,6 @@
 # Imágenes og pequeñas
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-18
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. 
 
@@ -37,6 +37,7 @@
 - en/intrinsic-value/ALLY.html: 620x650
 - en/intrinsic-value/ALSN.html: 620x650
 - en/intrinsic-value/ALV.html: 620x650
+- en/intrinsic-value/AM.html: 620x650
 - en/intrinsic-value/AMAT.html: 620x650
 - en/intrinsic-value/AMCR.html: 620x650
 - en/intrinsic-value/AMD.html: 620x650
@@ -67,6 +68,7 @@
 - en/intrinsic-value/AWI.html: 620x650
 - en/intrinsic-value/AXP.html: 620x650
 - en/intrinsic-value/AXS.html: 620x650
+- en/intrinsic-value/AYI.html: 620x650
 - en/intrinsic-value/AZN.html: 620x650
 - en/intrinsic-value/AZO.html: 620x650
 - en/intrinsic-value/B.html: 620x650
@@ -130,6 +132,7 @@
 - en/intrinsic-value/CNA.html: 620x650
 - en/intrinsic-value/CNH.html: 620x650
 - en/intrinsic-value/CNM.html: 620x650
+- en/intrinsic-value/CNX.html: 620x650
 - en/intrinsic-value/COF.html: 620x650
 - en/intrinsic-value/COIN.html: 620x650
 - en/intrinsic-value/COLB.html: 620x650
@@ -139,6 +142,7 @@
 - en/intrinsic-value/CPAY.html: 620x650
 - en/intrinsic-value/CPB.html: 620x650
 - en/intrinsic-value/CPRT.html: 620x650
+- en/intrinsic-value/CR.html: 620x650
 - en/intrinsic-value/CRH.html: 620x650
 - en/intrinsic-value/CRL.html: 620x650
 - en/intrinsic-value/CRM.html: 620x650
@@ -190,6 +194,7 @@
 - en/intrinsic-value/EME.html: 620x650
 - en/intrinsic-value/EMN.html: 620x650
 - en/intrinsic-value/EMR.html: 620x650
+- en/intrinsic-value/ENS.html: 620x650
 - en/intrinsic-value/ENSG.html: 620x650
 - en/intrinsic-value/ENTG.html: 620x650
 - en/intrinsic-value/EOG.html: 620x650
@@ -199,8 +204,3 @@
 - en/intrinsic-value/ESI.html: 620x650
 - en/intrinsic-value/ETN.html: 620x650
 - en/intrinsic-value/EVR.html: 620x650
-- en/intrinsic-value/EW.html: 620x650
-- en/intrinsic-value/EWBC.html: 620x650
-- en/intrinsic-value/EXEL.html: 620x650
-- en/intrinsic-value/EXPD.html: 620x650
-- en/intrinsic-value/F.html: 620x650

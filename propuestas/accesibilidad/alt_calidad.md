@@ -1,6 +1,6 @@
 # Calidad del texto alternativo
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-18
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Describir lo que muestra la imagen en una frase.
 

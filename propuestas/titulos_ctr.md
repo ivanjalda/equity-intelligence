@@ -1,6 +1,6 @@
 # Títulos propuestos
 
-— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-18
+— Equipo Atalaya, Equity Intrinsic (reporta a ALTAIR) · 2026-12-19
 
 > PROPUESTA: nada de esto se publica ni se envía solo. Revisar y aplicar a mano o con el revisor.
 
@@ -38,6 +38,7 @@
 | en/intrinsic-value/ALLY.html | largo (92) | Ally Financial Inc. (ALLY) intrinsic value: estimate and | Equity |
 | en/intrinsic-value/ALSN.html | largo (106) | Allison Transmission Holdings Inc (ALSN) intrinsic value: | Equit |
 | en/intrinsic-value/ALV.html | largo (83) | Autoliv Inc (ALV) intrinsic value: estimate and margin of | Equit |
+| en/intrinsic-value/AM.html | largo (92) | Antero Midstream Corp (AM) intrinsic value: estimate and | Equity |
 | en/intrinsic-value/AMAT.html | largo (98) | Applied Materials Inc /De (AMAT) intrinsic value: | Equity Intrin |
 | en/intrinsic-value/AMCR.html | largo (82) | Amcor Plc (AMCR) intrinsic value: estimate and margin of | Equity |
 | en/intrinsic-value/AMD.html | largo (98) | Advanced Micro Devices Inc (AMD) intrinsic value: | Equity Intrin |
@@ -68,6 +69,7 @@
 | en/intrinsic-value/AWI.html | largo (102) | Armstrong World Industries Inc (AWI) intrinsic value: | Equity In |
 | en/intrinsic-value/AXP.html | largo (91) | American Express Co (AXP) intrinsic value: estimate and | Equity  |
 | en/intrinsic-value/AXS.html | largo (97) | Axis Capital Holdings Ltd (AXS) intrinsic value: estimate | Equit |
+| en/intrinsic-value/AYI.html | largo (88) | Acuity Inc. (De) (AYI) intrinsic value: estimate and | Equity Int |
 | en/intrinsic-value/AZN.html | largo (87) | Astrazeneca Plc (AZN) intrinsic value: estimate and | Equity Intr |
 | en/intrinsic-value/AZO.html | largo (84) | Autozone Inc (AZO) intrinsic value: estimate and margin | Equity  |
 | en/intrinsic-value/B.html | largo (89) | Barrick Mining Corp (B) intrinsic value: estimate and | Equity In |
@@ -124,5 +126,3 @@
 | en/intrinsic-value/CLH.html | largo (89) | Clean Harbors Inc (CLH) intrinsic value: estimate and | Equity In |
 | en/intrinsic-value/CLX.html | largo (86) | Clorox Co /De/ (CLX) intrinsic value: estimate and margin | Equit |
 | en/intrinsic-value/CMCSA.html | largo (86) | Comcast Corp (CMCSA) intrinsic value: estimate and margin | Equit |
-| en/intrinsic-value/CME.html | largo (86) | Cme Group Inc. (CME) intrinsic value: estimate and margin | Equit |
-| en/intrinsic-value/CMG.html | largo (98) | Chipotle Mexican Grill Inc (CMG) intrinsic value: | Equity Intrin |
