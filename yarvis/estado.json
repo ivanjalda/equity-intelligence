@@ -3,7 +3,7 @@
  "repo": "equity-intelligence",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-19T05:03:07+00:00",
+ "actualizado": "2026-12-19T11:57:03+00:00",
  "dominio": "equityintrinsic.com",
  "web": {
   "responde": true,
@@ -105,39 +105,44 @@
   ]
  },
  "ejecuciones": {
+  "asistente.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T10:57:30Z",
+   "fallos_recientes": 0
+  },
   "social-publicar.yml": {
    "resultado": "success",
-   "fecha": "2026-12-19T02:07:36Z",
+   "fecha": "2026-12-19T07:53:30Z",
+   "fallos_recientes": 0
+  },
+  "paginas.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T06:44:50Z",
+   "fallos_recientes": 0
+  },
+  "engine.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T06:44:31Z",
+   "fallos_recientes": 0
+  },
+  "noticias.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T05:17:03Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T05:04:24Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T05:03:15Z",
    "fallos_recientes": 0
   },
   "tesoreria.yml": {
    "resultado": "success",
    "fecha": "2026-12-19T01:42:11Z",
-   "fallos_recientes": 0
-  },
-  "noticias.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T22:01:55Z",
-   "fallos_recientes": 0
-  },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T21:55:42Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T21:54:49Z",
-   "fallos_recientes": 0
-  },
-  "paginas.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T20:38:06Z",
-   "fallos_recientes": 0
-  },
-  "engine.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T20:37:47Z",
    "fallos_recientes": 0
   },
   "motores80.yml": {
@@ -183,11 +188,6 @@
   "motores-diarios.yml": {
    "resultado": "success",
    "fecha": "2026-12-18T13:24:17Z",
-   "fallos_recientes": 0
-  },
-  "asistente.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T11:34:10Z",
    "fallos_recientes": 0
   }
  },
