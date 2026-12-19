@@ -3,7 +3,7 @@
  "repo": "equity-intelligence",
  "director": "comun",
  "director_version": 1,
- "actualizado": "2026-12-18T21:54:42+00:00",
+ "actualizado": "2026-12-19T05:03:07+00:00",
  "dominio": "equityintrinsic.com",
  "web": {
   "responde": true,
@@ -105,6 +105,31 @@
   ]
  },
  "ejecuciones": {
+  "social-publicar.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T02:07:36Z",
+   "fallos_recientes": 0
+  },
+  "tesoreria.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-19T01:42:11Z",
+   "fallos_recientes": 0
+  },
+  "noticias.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T22:01:55Z",
+   "fallos_recientes": 0
+  },
+  "mantenimiento.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T21:55:42Z",
+   "fallos_recientes": 0
+  },
+  "director-yarvis.yml": {
+   "resultado": "success",
+   "fecha": "2026-12-18T21:54:49Z",
+   "fallos_recientes": 0
+  },
   "paginas.yml": {
    "resultado": "success",
    "fecha": "2026-12-18T20:38:06Z",
@@ -113,21 +138,6 @@
   "engine.yml": {
    "resultado": "success",
    "fecha": "2026-12-18T20:37:47Z",
-   "fallos_recientes": 0
-  },
-  "social-publicar.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T18:52:47Z",
-   "fallos_recientes": 0
-  },
-  "noticias.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T17:44:25Z",
-   "fallos_recientes": 0
-  },
-  "director-yarvis.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T17:41:12Z",
    "fallos_recientes": 0
   },
   "motores80.yml": {
@@ -167,27 +177,17 @@
   },
   "legends.yml": {
    "resultado": "failure",
-   "fecha": "2026-12-18T13:50:55Z",
-   "fallos_recientes": 2
+   "fecha": "2026-12-18T21:56:39Z",
+   "fallos_recientes": 1
   },
   "motores-diarios.yml": {
    "resultado": "success",
    "fecha": "2026-12-18T13:24:17Z",
    "fallos_recientes": 0
   },
-  "mantenimiento.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T12:38:15Z",
-   "fallos_recientes": 0
-  },
   "asistente.yml": {
    "resultado": "success",
    "fecha": "2026-12-18T11:34:10Z",
-   "fallos_recientes": 0
-  },
-  "tesoreria.yml": {
-   "resultado": "success",
-   "fecha": "2026-12-18T01:46:58Z",
    "fallos_recientes": 0
   }
  },
